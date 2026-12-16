@@ -242,7 +242,16 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <label>Paper Type<select id="pactaType" onchange="pactaChapters()"><option value="full">Full Paper — all chapters, PECTAA pattern</option><option value="chapter">Chapter Paper — one chapter</option></select></label>
 <label>Chapter (only for Chapter Paper)<select id="pactaChapter"></select></label>
 <label>Date<input id="pactaDate" type="date"></label>
-<button class="bigbtn" onclick="addPactaPaper()">➕ Add PECTAA Paper</button>
+<input type="hidden" id="pactaId">
+<label>🖼 Paper Picture — upload (optional)<input id="pactaPicFile" type="file" accept="image/*" onchange="paperPicChosen('pacta',this)"></label>
+<label>🖼 Or Picture Link (URL)<input id="pactaPicUrl" placeholder="https://... picture link" oninput="paperPicUrl('pacta')"></label>
+<div id="pactaPicPrev"></div>
+<label>📄 Paper PDF — upload (optional, max 500 KB)<input id="pactaPdfFile" type="file" accept="application/pdf,.pdf" onchange="paperPdfChosen('pacta',this)"></label>
+<label>📄 Or PDF Link (URL) — for big PDF<input id="pactaPdfUrl" placeholder="https://... paper.pdf link" oninput="paperPdfUrl('pacta')"></label>
+<div id="pactaPdfPrev" class="note"></div>
+<p class="note">Picture will show on the paper page. PDF will show as <b>⬇ Download PDF</b> button for students. PDF bigger than 500 KB: upload it anywhere (e.g. Google Drive) and paste its link above.</p>
+<button class="bigbtn" id="pactaSaveBtn" onclick="addPactaPaper()">➕ Add PECTAA Paper</button>
+<button class="alt bigbtn" onclick="clearPactaForm()">Clear / New Paper</button>
 <p id="pactaMsg" class="note"></p>
 <h3>Added PECTAA Papers</h3><div id="pactaList">Loading...</div>
 <div class="pagenav" data-for="pactaPage"></div></section>
@@ -256,6 +265,13 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <label>Subject<select id="termSubject"></select></label>
 <label>Date<input id="termDate" type="date"></label>
 <label>Paper Questions / Text — Admin writes himself (optional)<textarea id="termText" rows="8" placeholder="Write full paper questions here..."></textarea></label>
+<label>🖼 Paper Picture — upload (optional)<input id="termPicFile" type="file" accept="image/*" onchange="paperPicChosen('term',this)"></label>
+<label>🖼 Or Picture Link (URL)<input id="termPicUrl" placeholder="https://... picture link" oninput="paperPicUrl('term')"></label>
+<div id="termPicPrev"></div>
+<label>📄 Paper PDF — upload (optional, max 500 KB)<input id="termPdfFile" type="file" accept="application/pdf,.pdf" onchange="paperPdfChosen('term',this)"></label>
+<label>📄 Or PDF Link (URL) — for big PDF<input id="termPdfUrl" placeholder="https://... paper.pdf link" oninput="paperPdfUrl('term')"></label>
+<div id="termPdfPrev" class="note"></div>
+<p class="note">Picture will show on the paper page. PDF will show as <b>⬇ Download PDF</b> button for students. PDF bigger than 500 KB: upload it anywhere (e.g. Google Drive) and paste its link above.</p>
 <button class="bigbtn" id="termSaveBtn" onclick="addTermPaper()">➕ Add Term Paper</button>
 <button class="alt bigbtn" onclick="clearTermForm()">Clear / New Paper</button>
 <p id="termMsg" class="note"></p>
@@ -463,33 +479,55 @@ async function qInit(){
  try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];PACTA=(QOVR.pacta_papers&&QOVR.pacta_papers.list)||[];TERM=(QOVR.term_papers&&QOVR.term_papers.list)||[];ADS=[].concat((QOVR.home_ads&&QOVR.home_ads.list)||[],Object.keys(QOVR).filter(k=>k.indexOf('home_ad_')===0).map(k=>QOVR[k]).filter(a=>a&&!a.deleted))}catch(e){}renderWeeklyList();renderAds();qSubjects();pactaSubjects();renderPactaList();termSubjects();renderTermList();
 }
 
+let PAPERFILE={pacta:{img:'',pdf:'',pdfName:''},term:{img:'',pdf:'',pdfName:''}};
+function paperPrev(k){let f=PAPERFILE[k];el(k+'PicPrev').innerHTML=f.img?'<img src="'+f.img+'" style="max-width:220px;max-height:220px;border-radius:10px;border:2px solid #0b2a5b"><br><button type="button" class="del" onclick="paperClearFile(\''+k+'\',\'img\')">Remove Picture</button>':'';
+ el(k+'PdfPrev').innerHTML=f.pdf?'📄 PDF ready: <b>'+esc(f.pdfName||'paper.pdf')+'</b> — students will get Download PDF button. <button type="button" class="del" onclick="paperClearFile(\''+k+'\',\'pdf\')">Remove PDF</button>':''}
+function paperClearFile(k,w){if(w==='img'){PAPERFILE[k].img='';el(k+'PicFile').value='';el(k+'PicUrl').value=''}else{PAPERFILE[k].pdf='';PAPERFILE[k].pdfName='';el(k+'PdfFile').value='';el(k+'PdfUrl').value=''}paperPrev(k)}
+function paperPicChosen(k,inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,1000/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);PAPERFILE[k].img=c.toDataURL('image/jpeg',0.72);el(k+'PicUrl').value='';paperPrev(k);URL.revokeObjectURL(img.src)};img.onerror=function(){el(k+'Msg').textContent='Picture could not be read. Choose another picture.'};img.src=URL.createObjectURL(f)}
+function paperPicUrl(k){let u=el(k+'PicUrl').value.trim();if(u&&!/^https?:\/\//i.test(u)){el(k+'Msg').textContent='Picture link must start with https://';return}PAPERFILE[k].img=u;paperPrev(k)}
+function paperPdfChosen(k,inp){let f=inp.files&&inp.files[0];if(!f)return;
+ if(f.size>500*1024){el(k+'Msg').textContent='PDF is too big ('+Math.round(f.size/1024)+' KB). Max 500 KB — upload big PDF anywhere and paste its link in PDF Link box.';inp.value='';return}
+ let r=new FileReader();r.onload=function(){PAPERFILE[k].pdf=r.result;PAPERFILE[k].pdfName=f.name;el(k+'PdfUrl').value='';paperPrev(k)};r.readAsDataURL(f)}
+function paperPdfUrl(k){let u=el(k+'PdfUrl').value.trim();if(u&&!/^https?:\/\//i.test(u)){el(k+'Msg').textContent='PDF link must start with https://';return}PAPERFILE[k].pdf=u;PAPERFILE[k].pdfName=u?u.split('/').pop().split('?')[0]||'paper.pdf':'';paperPrev(k)}
+function paperFilesInto(k,paper){paper.img=PAPERFILE[k].img||'';paper.pdf=PAPERFILE[k].pdf||'';paper.pdfName=PAPERFILE[k].pdfName||'';return paper}
+function paperFilesLoad(k,x){PAPERFILE[k]={img:(x&&x.img)||'',pdf:(x&&x.pdf)||'',pdfName:(x&&x.pdfName)||''};
+ el(k+'PicFile').value='';el(k+'PdfFile').value='';
+ el(k+'PicUrl').value=PAPERFILE[k].img.indexOf('data:')===0?'':PAPERFILE[k].img;
+ el(k+'PdfUrl').value=PAPERFILE[k].pdf.indexOf('data:')===0?'':PAPERFILE[k].pdf;paperPrev(k)}
+
 let PACTA=[];
 function pactaSubjects(){if(!QDATA||!QDATA[el('pactaClass').value])return;el('pactaSubject').innerHTML=Object.keys(QDATA[el('pactaClass').value]).map(s=>`<option>${s}</option>`).join('');pactaChapters()}
 function pactaChapters(){let cls=el('pactaClass').value,sub=el('pactaSubject').value;if(!QDATA||!QDATA[cls]||!QDATA[cls][sub])return;
  el('pactaChapter').innerHTML=QDATA[cls][sub].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');
  el('pactaChapter').disabled=el('pactaType').value==='full'}
 function renderPactaList(){let d=el('pactaList');if(el('cPacta'))el('cPacta').textContent=PACTA.length;if(!d)return;
- d.innerHTML=PACTA.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Type</th><th>Date</th><th></th></tr>'+PACTA.map(x=>`<tr><td>${esc(x.title)}</td><td>${x.cls}</td><td>${esc(x.subject)}</td><td>${x.full?'Full Paper':'Chapter '+(+x.chapterIdx+1)}</td><td>${esc(x.date||'')}</td><td><button class="del" onclick="delPactaPaper(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No PECTAA paper added yet. Add first paper above.</p>'}
+ d.innerHTML=PACTA.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Type</th><th>Date</th><th></th></tr>'+PACTA.map(x=>`<tr><td>${x.img?'<img src="'+x.img+'" style="width:44px;height:44px;object-fit:cover;border-radius:8px;vertical-align:middle"> ':''}${esc(x.title)}${x.pdf?' 📄':''}</td><td>${x.cls}</td><td>${esc(x.subject)}</td><td>${x.full?'Full Paper':'Chapter '+(+x.chapterIdx+1)}</td><td>${esc(x.date||'')}</td><td><button class="alt" onclick="editPactaPaper(${x.id})">Edit</button><button class="del" onclick="delPactaPaper(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No PECTAA paper added yet. Add first paper above.</p>'}
 async function savePactaList(msg){if(!TOKEN){el('pactaMsg').textContent='Login first, then add paper.';return false}
  try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'pacta_papers',value:{list:PACTA}})});
   let j={};try{j=await r.json()}catch(e){}
   el('pactaMsg').textContent=r.ok?msg:('Save failed: '+(j.error||r.status));renderPactaList();return r.ok}
  catch(e){el('pactaMsg').textContent='Save failed. Check internet.';return false}}
+function clearPactaForm(){el('pactaId').value='';el('pactaTitle').value='';el('pactaDate').value='';paperFilesLoad('pacta',null);el('pactaSaveBtn').textContent='➕ Add PECTAA Paper'}
 async function addPactaPaper(){let title=el('pactaTitle').value.trim();
  if(!title){el('pactaMsg').textContent='Write paper title first.';el('pactaTitle').focus();return}
  let full=el('pactaType').value==='full';
- PACTA.unshift({id:Date.now(),title:title,cls:el('pactaClass').value,subject:el('pactaSubject').value,full:full,chapterIdx:full?-1:+el('pactaChapter').value,date:el('pactaDate').value,variant:1});
- if(await savePactaList('✔ PECTAA paper added. Students will see it in PECTAA Papers.'))el('pactaTitle').value=''}
+ let id=el('pactaId').value?+el('pactaId').value:Date.now();
+ let paper=paperFilesInto('pacta',{id:id,title:title,cls:el('pactaClass').value,subject:el('pactaSubject').value,full:full,chapterIdx:full?-1:+el('pactaChapter').value,date:el('pactaDate').value,variant:1});
+ let i=PACTA.findIndex(x=>String(x.id)===String(id));if(i>=0)PACTA[i]=paper;else PACTA.unshift(paper);
+ if(await savePactaList('✔ PECTAA paper saved. Students will see it in PECTAA Papers'+(paper.pdf?' with Download PDF button':'')+'.'))clearPactaForm()}
+function editPactaPaper(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;
+ el('pactaId').value=x.id;el('pactaTitle').value=x.title;el('pactaClass').value=String(x.cls);pactaSubjects();el('pactaSubject').value=x.subject;pactaChapters();el('pactaType').value=x.full?'full':'chapter';pactaChapters();if(!x.full)el('pactaChapter').value=String(x.chapterIdx);el('pactaDate').value=x.date||'';paperFilesLoad('pacta',x);
+ el('pactaSaveBtn').textContent='✔ Save Changes — This Paper';el('pactaTitle').focus();window.scrollTo(0,0)}
 async function delPactaPaper(id){if(!confirm('Delete this PECTAA paper?'))return;PACTA=PACTA.filter(x=>String(x.id)!==String(id));await savePactaList('PECTAA paper deleted.')}
 
 let TERM=[];
 function termNameA(t){return ['','1st Term','2nd Term','3rd Term'][+t]||t}
 function termSubjects(){let cur=el('termSubject').value;let subs=(QDATA&&QDATA[el('termClass').value])?Object.keys(QDATA[el('termClass').value]):['English','Urdu','Maths','Science','General Knowledge','Islamiat','Computer','Social Studies'];el('termSubject').innerHTML=subs.map(s=>`<option>${s}</option>`).join('');if(cur)el('termSubject').value=cur}
-function clearTermForm(){el('termId').value='';el('termTitle').value='';el('termDate').value='';el('termText').value='';el('termSaveBtn').textContent='➕ Add Term Paper'}
+function clearTermForm(){el('termId').value='';el('termTitle').value='';el('termDate').value='';el('termText').value='';paperFilesLoad('term',null);el('termSaveBtn').textContent='➕ Add Term Paper'}
 function renderTermList(){let d=el('termList');if(el('cTerm'))el('cTerm').textContent=TERM.length;if(!d)return;
  let ft=el('termFilterTerm')?el('termFilterTerm').value:'all',fc=el('termFilterClass')?el('termFilterClass').value:'all';
  let list=TERM.filter(x=>(ft==='all'||String(x.term)===ft)&&(fc==='all'||String(x.cls)===fc));
- d.innerHTML=list.length?'<table><tr><th>Title</th><th>Term</th><th>Class</th><th>Subject</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${esc(x.title)}</td><td>${termNameA(x.term)}</td><td>${x.cls}</td><td>${esc(x.subject)}</td><td>${esc(x.date||'')}</td><td><button class="alt" onclick="editTermPaper(${x.id})">Edit</button><button class="del" onclick="delTermPaper(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No term paper here yet. Add paper above — every paper separate.</p>'}
+ d.innerHTML=list.length?'<table><tr><th>Title</th><th>Term</th><th>Class</th><th>Subject</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.img?'<img src="'+x.img+'" style="width:44px;height:44px;object-fit:cover;border-radius:8px;vertical-align:middle"> ':''}${esc(x.title)}${x.pdf?' 📄':''}</td><td>${termNameA(x.term)}</td><td>${x.cls}</td><td>${esc(x.subject)}</td><td>${esc(x.date||'')}</td><td><button class="alt" onclick="editTermPaper(${x.id})">Edit</button><button class="del" onclick="delTermPaper(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No term paper here yet. Add paper above — every paper separate.</p>'}
 async function saveTermList(msg){if(!TOKEN){el('termMsg').textContent='Login first, then add paper.';return false}
  try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'term_papers',value:{list:TERM}})});
   let j={};try{j=await r.json()}catch(e){}
@@ -498,11 +536,11 @@ async function saveTermList(msg){if(!TOKEN){el('termMsg').textContent='Login fir
 async function addTermPaper(){let title=el('termTitle').value.trim();
  if(!title){el('termMsg').textContent='Write paper title first.';el('termTitle').focus();return}
  let id=el('termId').value?+el('termId').value:Date.now();
- let paper={id:id,title:title,term:+el('termTerm').value,cls:el('termClass').value,subject:el('termSubject').value,date:el('termDate').value,text:el('termText').value.trim()};
+ let paper=paperFilesInto('term',{id:id,title:title,term:+el('termTerm').value,cls:el('termClass').value,subject:el('termSubject').value,date:el('termDate').value,text:el('termText').value.trim()});
  let i=TERM.findIndex(x=>String(x.id)===String(id));if(i>=0)TERM[i]=paper;else TERM.unshift(paper);
  if(await saveTermList('✔ Term paper saved. Students will see it in Term Papers — '+termNameA(paper.term)+', Class '+paper.cls+', '+paper.subject+'.'))clearTermForm()}
 function editTermPaper(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;
- el('termId').value=x.id;el('termTitle').value=x.title;el('termTerm').value=String(x.term);el('termClass').value=String(x.cls);termSubjects();el('termSubject').value=x.subject;el('termDate').value=x.date||'';el('termText').value=x.text||'';
+ el('termId').value=x.id;el('termTitle').value=x.title;el('termTerm').value=String(x.term);el('termClass').value=String(x.cls);termSubjects();el('termSubject').value=x.subject;el('termDate').value=x.date||'';el('termText').value=x.text||'';paperFilesLoad('term',x);
  el('termSaveBtn').textContent='✔ Save Changes — This Paper';el('termTitle').focus();window.scrollTo(0,0)}
 async function delTermPaper(id){if(!confirm('Delete this term paper?'))return;TERM=TERM.filter(x=>String(x.id)!==String(id));await saveTermList('Term paper deleted.')}
 

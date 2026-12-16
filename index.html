@@ -276,6 +276,12 @@ function weeklyChapterIdx(cls,subj,wi){let n=DATA[cls][subj].length;return ((wi*
 
 function pactaPatternText(c){let pat=patternFor(c,'Science');return (c==8?'PECTAA Grade 8':'PECTAA SBA Class '+c)+' pattern — Total '+pat.total+' marks, '+pat.time+', Part-A '+pat.obj+' MCQs, Part-B short '+pat.short+'×'+pat.shortMarks+' + long '+pat.long+'×'+pat.longMarks}
 function showPactaPage(cls){if(cls)selClass=String(cls);renderPacta();showPage('pactaPage')}
+
+function paperImgHtml(x){return x&&x.img?'<img src="'+x.img+'" alt="Paper picture" style="width:100%;max-width:640px;max-height:520px;object-fit:contain;border-radius:14px;border:2px solid #0b2a5b;display:block;margin:10px auto">':''}
+function paperPdfHtml(x){if(!x||!x.pdf)return'';let nm=escH(x.pdfName||'paper.pdf');if(!/\.pdf$/i.test(nm))nm+='.pdf';
+ return '<a href="'+x.pdf+'" download="'+nm+'" target="_blank" rel="noopener" style="display:block;text-align:center;background:#0a7a42;color:#fff;font-weight:bold;font-size:19px;padding:15px;border-radius:12px;margin:12px 0;text-decoration:none">⬇ Download PDF — '+nm+'</a>'}
+function paperCardHtml(x,fn){return '<div class="groupbox" style="text-align:left">'+(x.img?'<img src="'+x.img+'" alt="" style="width:100%;max-height:240px;object-fit:cover;border-radius:10px">':'')
+ +'<button onclick="'+fn+'('+x.id+')" style="width:100%">📄 '+escH(x.title)+(x.date?' ('+escH(x.date)+')':'')+'</button>'+paperPdfHtml(x)+'</div>'}
 function renderPacta(){let b=el('pactaBody');if(!b)return;
  let h='<h2>🏫 PECTAA Papers — Punjab Schools</h2>'
  +'<p class="big">Class-wise PECTAA pattern practice papers for Punjab school students. Class 8 papers first, Classes 5–7 SBA pattern also.</p>'
@@ -284,7 +290,7 @@ function renderPacta(){let b=el('pactaBody');if(!b)return;
  let c=selClass; if(![5,6,7,8].includes(+c))c='8';
  h+='<p class="big">👥 Class '+c+' — '+pactaPatternText(c)+'</p>';
  let admin=PACTA.filter(x=>String(x.cls)===String(c));
- if(admin.length)h+='<p class="big">📌 Papers added by Admin — Class '+c+'</p>'+admin.map(x=>'<button class="sres" onclick="choosePactaEntry('+x.id+')">🏫 '+escH(x.title)+' — '+subjName(x.subject)+' ('+(x.full?'Full Paper':'Chapter Paper')+(x.date?', '+escH(x.date):'')+')</button>').join('');
+ if(admin.length)h+='<p class="big">📌 Papers added by Admin — Class '+c+'</p>'+admin.map(x=>paperCardHtml(x,'choosePactaEntry')).join('');
  h+='<p class="big">📝 Full Paper Practice — all chapters, PECTAA pattern</p>';
  Object.keys(DATA[c]||{}).forEach(sub=>{h+='<div class="groupbox"><div class="grouphead">Class '+c+' — '+subjName(sub)+'</div>'
   +[1,2,3].map(v=>'<button onclick="startPactaFull(\''+c+'\',\''+sub.replace(/'/g,"\\'")+'\','+v+')">🏫 PECTAA Pattern Full Paper '+v+' — '+escH(sub)+'</button>').join('')
@@ -296,6 +302,13 @@ function startPactaChapter(c,sub){let acc=requireAccount();if(!acc)return;selCla
  pactaEntry={id:'chap'+c+sub,cls:String(c),subject:sub,title:'Class '+c+' '+sub+' Chapter Practice',full:false,chapterIdx:0};pactaMode=true;weeklyMode=false;weeklyEntry=null;choose(sub);
  el('chapterSel').innerHTML=DATA[selClass][subject].map((ch,i)=>'<option value="'+i+'">🏫 PECTAA Pattern — '+t('chapter')+' '+(i+1)+': '+chName(ch.ch,ch)+'</option>').join('')}
 function choosePactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
+ selClass=String(x.cls);
+ if(x.img||x.pdf){hideAll();let b=el('pactaBody');b.innerHTML='<h2>🏫 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+(x.full?'Full Paper':'Chapter Paper')+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+paperPdfHtml(x)
+  +'<button style="width:100%" onclick="startPactaEntry('+x.id+')">✔ Start Paper</button>'
+  +'<button class="alt" style="width:100%" onclick="showPactaPage('+x.cls+')">⬅ Back: PECTAA Papers</button>';
+  el('pactaPage').classList.remove('hide');navPush({v:'pacta',c:selClass,label:x.title});window.scrollTo(0,0);return}
+ startPactaEntry(id)}
+function startPactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
  selClass=String(x.cls);pactaEntry=x;pactaMode=true;pactaVariant=x.variant||1;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
 function buildPactaFullPaper(){let pat=patternFor(selClass,subject);
  let rnd=seedRand('pacta'+selClass+subject+pactaVariant+(pactaEntry?pactaEntry.title:''));
@@ -324,14 +337,16 @@ function renderTerm(){let b=el('termBody');if(!b)return;let c=[1,2,3,4,5,6,7,8].
  h+='<p class="big">👥 Class '+c+' — '+termName(termSel)+' — Total '+pat.total+' marks, '+pat.time+', Part-A '+pat.obj+' MCQs, Part-B short '+pat.short+'×'+pat.shortMarks+' + long '+pat.long+'×'+pat.longMarks+'</p>';
  let admin=TERM.filter(x=>String(x.cls)===c&&+x.term===termSel);
  if(!admin.length)h+='<div class="groupbox"><div class="grouphead">Class '+c+' — '+termName(termSel)+'</div><p>No paper added yet. Admin will add '+termName(termSel)+' papers for Class '+c+' here — every paper separate.</p></div>';
- else{let subs=[...new Set(admin.map(x=>x.subject))];subs.forEach(sub=>{h+='<div class="groupbox"><div class="grouphead">Class '+c+' — '+subjName(sub)+' — '+termName(termSel)+'</div>'+admin.filter(x=>x.subject===sub).map(x=>'<button onclick="chooseTermEntry('+x.id+')">📅 '+escH(x.title)+(x.date?' ('+escH(x.date)+')':'')+'</button>').join('')+'</div>'})}
+ else{let subs=[...new Set(admin.map(x=>x.subject))];subs.forEach(sub=>{h+='<div class="groupbox"><div class="grouphead">Class '+c+' — '+subjName(sub)+' — '+termName(termSel)+'</div>'+admin.filter(x=>x.subject===sub).map(x=>paperCardHtml(x,'chooseTermEntry')).join('')+'</div>'})}
  b.innerHTML=h}
 function startTermPaper(c,sub,t){let acc=requireAccount();if(!acc)return;selClass=String(c);termSel=+t;
  termEntry={id:'term'+c+sub+t,cls:String(c),subject:sub,term:+t,title:'Class '+c+' '+sub+' '+termName(t)+' Paper'};termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(sub)}
 function chooseTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
  selClass=String(x.cls);termSel=+x.term||1;termEntry=x;
- if(x.text||!DATA[x.cls]||!DATA[x.cls][x.subject]){hideAll();let b=el('termBody');b.innerHTML='<h2>📅 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+termName(x.term)+(x.date?' — '+escH(x.date):'')+'</p>'+(x.text?'<div class="preview" style="white-space:pre-wrap;text-align:left">'+escH(x.text)+'</div>':'<p>No questions added in this paper yet. Admin will add them.</p>')+'<button class="alt" style="width:100%" onclick="showTermPage('+x.cls+','+x.term+')">⬅ Back: Term Papers</button>';el('termPage').classList.remove('hide');navPush({v:'term',c:selClass,term:termSel,label:x.title});window.scrollTo(0,0);return}
+ if(x.text||x.img||x.pdf||!DATA[x.cls]||!DATA[x.cls][x.subject]){hideAll();let b=el('termBody');b.innerHTML='<h2>📅 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+termName(x.term)+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+paperPdfHtml(x)+(x.text?'<div class="preview" style="white-space:pre-wrap;text-align:left">'+escH(x.text)+'</div>':(x.img||x.pdf?'':'<p>No questions added in this paper yet. Admin will add them.</p>'))+((DATA[x.cls]&&DATA[x.cls][x.subject]&&!x.text)?'<button style="width:100%" onclick="startTermEntry('+x.id+')">✔ Start Paper</button>':'')+'<button class="alt" style="width:100%" onclick="showTermPage('+x.cls+','+x.term+')">⬅ Back: Term Papers</button>';el('termPage').classList.remove('hide');navPush({v:'term',c:selClass,term:termSel,label:x.title});window.scrollTo(0,0);return}
  termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
+function startTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
+ selClass=String(x.cls);termSel=+x.term||1;termEntry=x;termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
 function buildTermPaper(){let pat=patternFor(selClass,subject);let t=termEntry?+termEntry.term:termSel;
  let rnd=seedRand('term'+selClass+subject+t+(termEntry?termEntry.title:''));
  let chapters=shuffled(termChapters(selClass,subject,t).slice(),rnd);

@@ -449,7 +449,7 @@ if(st.v==='profile')return showProfilePage();
 if(st.v==='search'){el('searchInput').value=st.q||'';return doSearch(true)}
 if(st.v==='records')return showRecords();
 if(st.v==='form'){subject=st.subject;selClass=String(st.c||selClass);weeklyMode=!!st.weekly;weeklyEntry=null;if(st.weeklyId){let x=WEEKLY.find(y=>y.id===st.weeklyId);if(x)weeklyEntry=x}hideAll();el('form').classList.remove('hide');applyLang();fillForm(false);let acc=getAccount();if(acc){el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}window.scrollTo(0,0);return}
-if(st.v==='paper'){if(current){showPaper();window.scrollTo(0,0)}else back();return}
+if(st.v==='paper'){if(current&&current._submitted&&window.ONE_ATTEMPT!==false){showAlreadyGiven(current.ch)}else if(current){showPaper();window.scrollTo(0,0)}else back();return}
 if(st.v==='result'){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');window.scrollTo(0,0)}else back();return}
 back()}
 navUpdateBtns();
@@ -467,7 +467,7 @@ function renderNavs(){if(el('navHome'))el('navHome').innerHTML=navRow('showRecor
 if(el('navForm'))el('navForm').innerHTML=navRow('back()',t('navHome'),'startPaper()',t('navPaper'))}
 function nextFromHome(){if(!subject){alert(t('chooseSubjectFirst'));return}choose(subject)}
 function backToForm(){hideAll();el('form').classList.remove('hide');applyLang();navPush({v:'form',subject:subject,c:selClass,weekly:weeklyMode,weeklyId:weeklyEntry?weeklyEntry.id:null,label:subject+' — Class '+selClass})}
-function backToPaper(){if(current){showPaper();navPush({v:'paper',label:'Paper — '+subject})}else back()}
+function backToPaper(){if(current&&current._submitted&&window.ONE_ATTEMPT!==false){showAlreadyGiven(current.ch)}else if(current){showPaper();navPush({v:'paper',label:'Paper — '+subject})}else back()}
 
 function choose(s){let acc=requireAccount();if(!acc)return;subject=s;selClass=String(DATA[selClass]&&DATA[selClass][s]?selClass:(acc.class||selClass)); /* logged-in student can give any class 1-10 test */
 hideAll();el('form').classList.remove('hide');applyLang();fillForm(true);
@@ -538,12 +538,46 @@ function buildFullPaper(base){let pat=patternFor(selClass,subject);
  let long=(base.written||[]).slice(2,3);
  pat=Object.assign({},pat,{obj:mcqs.length,short:short.length,long:long.length,total:mcqs.length+short.length*pat.shortMarks+long.length*pat.longMarks});
  let wu=base.wu||[];return{ch:base.ch,chu:base.chu,mcqs:mcqs,written:[...short,...long],writtenUr:[...wu.slice(0,2),...wu.slice(2,3)],_short:short,_long:long,_pat:pat}}
-function startPaper(){if(!requireAccount())return;if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
+window.ONE_ATTEMPT=true; /* Admin setting, default ON: one account opens one paper only once */
+function paperKeyNow(){
+ if(weeklyMode&&weeklyEntry)return 'weekly:'+weeklyEntry.id;
+ if(termMode&&termEntry)return 'term:'+termEntry.id;
+ if(pactaMode&&pactaEntry)return 'pacta:'+pactaEntry.id+':'+el('chapterSel').value;
+ return 'chapter:'+selClass+':'+subject+':'+el('chapterSel').value}
+function openedList(acc){try{return JSON.parse(localStorage.getItem('openedPapers_'+acc.id)||'[]')}catch(e){return[]}}
+function alreadyGivenLocal(acc,key,title){
+ if(openedList(acc).includes(key))return true;
+ try{let recs=JSON.parse(localStorage.getItem('records')||'[]');
+  return recs.some(r=>(r.paperKey===key&&String(r.accountId)===String(acc.id))||
+   (!r.paperKey&&r.chapter===title&&r.subject===subject&&String(r.cls)===String(selClass)&&r.name===acc.name))}catch(e){return false}}
+function showAlreadyGiven(title){
+ hideAll();let r=el('result');r.classList.remove('hide');r.dir='ltr';
+ r.innerHTML='<div style="text-align:center;padding:24px 8px"><div style="font-size:64px">🚫</div>'
+ +'<h2>Already Given</h2><p class="big">This paper is already opened / given from your account.</p>'
+ +'<p class="big">یہ پیپر آپ اپنے اکاؤنٹ سے پہلے کھول چکے ہیں۔ ایک اکاؤنٹ سے ایک پیپر صرف ایک بار کھلتا ہے۔</p>'
+ +(title?'<p><b>'+escH(title)+'</b></p>':'')
+ +'<button onclick="back()">🏠 Home</button> <button class="alt" onclick="showRecords()">📊 View Record</button></div>'
+ +navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
+ navPush({v:'result',label:'Already Given'});window.scrollTo(0,0)}
+async function startPaper(){let acc=requireAccount();if(!acc)return;if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
 let base=DATA[selClass][subject][Math.max(0,+el('chapterSel').value)];
 current=termMode?buildTermPaper():(pactaMode&&pactaEntry&&pactaEntry.full)?buildPactaFullPaper():buildFullPaper(base);
 if(pactaMode&&pactaEntry&&!pactaEntry.full)current.ch=base.ch+' — PECTAA Pattern Practice Paper: '+pactaEntry.title;
 if(weeklyMode&&weeklyEntry){current.ch=base.ch+' — Weekly Test: '+weeklyEntry.title+' ('+weeklyEntry.date+')';current._weekDate=weeklyEntry.date}
+current._paperKey=paperKeyNow();
+if(window.ONE_ATTEMPT!==false){
+ if(alreadyGivenLocal(acc,current._paperKey,current.ch)){showAlreadyGiven(current.ch);return}
+ /* Mark opened on this device first, then on the server (same account, any device). */
+ let list=openedList(acc);list.push(current._paperKey);
+ try{localStorage.setItem('openedPapers_'+acc.id,JSON.stringify(list))}catch(e){}
+ try{
+  let r=await fetch(API+'/api/test-paper-open',{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({student_id:acc.id,token:acc.token||'',paper_key:current._paperKey,paper_title:current.ch,subject:subject})});
+  if(r.status===409){showAlreadyGiven(current.ch);return}
+  /* Other errors (old session / network): local mark above still blocks reopening here. */
+ }catch(e){}
+}
 current._submitted=false;showPaper();renderPaper(false);navPush({v:'paper',label:'Paper — '+subject});window.scrollTo(0,0)}
 function renderPaper(preserve){let ch=current,pl=paperLang(),p=el('paper'),T=k=>UI[pl][k],pat=ch._pat||patternFor(selClass,subject);
 let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelector(`input[name=q${i}]:checked`);if(s)sel[i]=s.value});ch.written.forEach((w,i)=>{if(el('w'+i))wr[i]=el('w'+i).value})}
@@ -574,7 +608,7 @@ let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('corre
 return `<div class="detail ${cls}"><p class="badge"><span class="qnum">${i+1}</span> ${badge}</p><p class="big">${trQ(m.q,m)}</p><p><b>${T('yourAnswer')}:</b> ${chosen<0?T('notAnswered'):'ABCD'[chosen]+'. '+trO(m.o[chosen],m,chosen)}</p>${ok?'':`<p><b>${T('correctAnswer')}:</b> ${'ABCD'[m.a]}. ${trO(m.o[m.a],m,m.a)}</p>`}</div>`}).join('');
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?v.replace(/</g,'&lt;'):T('blank')}</p></div>`}).join('');
 let now=new Date();let late=(weeklyMode&&current._weekDate&&current._weekDate<now.toISOString().slice(0,10))?t('late'):t('onTime');
-let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,lang:pl,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
+let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,lang:pl,paperKey:current._paperKey||'',accountId:(getAccount()||{}).id||null,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})}).then(r=>r.json()).then(j=>{let n=document.getElementById('emailNote');if(n)n.textContent=j.email_queued?'📧 Your result will be emailed to your account email.':'📧 Login with your account so your result can be emailed to you.'}).catch(()=>{})}catch(e){}
 hideAll();let r=el('result');r.classList.remove('hide');r.dir=pl==='ur'?'rtl':'ltr';
 let pct=current.mcqs.length?Math.round(score*100/current.mcqs.length):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
@@ -742,6 +776,7 @@ function applyDesign(d){if(!d)return;try{
  var mo=document.getElementById('maintOverlay');
  if(mo){mo.style.display=d.maintenanceOn?'block':'none';setT('maintText',d.maintenanceText)}
  window.REGISTRATION_OFF=!!d.registrationOff;
+ window.ONE_ATTEMPT=d.oneAttempt!==false;
  var af=document.getElementById('accForm'),as=document.getElementById('accStatus');
  if(d.registrationOff){if(af)af.style.display='none';if(as)as.textContent='🔒 Registration is closed by Admin. If you already have an account, please Login.'}
  else{if(af)af.style.display='';}

@@ -1,0 +1,80 @@
+{
+ "6": {
+  "Computer Science": [
+   "Introduction to Computer",
+   "Hardware and Software",
+   "Operating System",
+   "Word Processing",
+   "Spreadsheet Basics",
+   "Internet and Email",
+   "Programming Basics",
+   "Digital Citizenship"
+  ]
+ },
+ "7": {
+  "Computer Science": [
+   "Introduction to Computer",
+   "Hardware and Software",
+   "Operating System",
+   "Word Processing",
+   "Spreadsheet Basics",
+   "Internet and Email",
+   "Programming Basics",
+   "Digital Citizenship"
+  ]
+ },
+ "5": {
+  "Computer": [
+   "Parts of a Computer",
+   "Keyboard and Mouse",
+   "MS Paint / Drawing",
+   "Word Processing Basics",
+   "Internet Safety",
+   "Files and Folders"
+  ],
+  "Social Studies": [
+   "Our Country Pakistan",
+   "Provinces of Pakistan",
+   "Maps and Directions",
+   "Our Culture",
+   "Famous Places of Pakistan",
+   "Rights and Duties",
+   "Government and Citizens",
+   "Environment and Society"
+  ]
+ },
+ "10": {
+  "Computer Science": [
+   "Introduction to Computer",
+   "Hardware and Software",
+   "Operating System",
+   "Word Processing",
+   "Spreadsheet Basics",
+   "Internet and Email",
+   "Programming Basics",
+   "Digital Citizenship"
+  ],
+  "Pakistan Studies": [
+   "History of Pakistan",
+   "Land and People",
+   "Government of Pakistan",
+   "Economy of Pakistan",
+   "Culture of Pakistan",
+   "Foreign Policy",
+   "Population and Society",
+   "National Heroes"
+  ]
+ },
+ "9": {
+  "Computer Science": [
+   "Introduction to Computer",
+   "Hardware and Software",
+   "Operating System",
+   "Word Processing",
+   "Spreadsheet Basics",
+   "Internet and Email",
+   "Programming Basics",
+   "Digital Citizenship"
+  ]
+ }
+}

@@ -1,0 +1,7798 @@
+{
+ "9": {
+  "Physics": {
+   "Physical Quantities and Measurements": {
+    "mcqs": [
+     {
+      "q": "Which is an SI base unit?",
+      "o": [
+       "newton",
+       "watt",
+       "joule",
+       "metre"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SI unit of electric current is",
+      "o": [
+       "ampere",
+       "volt",
+       "ohm",
+       "coulomb"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which quantity is a vector?",
+      "o": [
+       "temperature",
+       "speed",
+       "mass",
+       "velocity"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Least count of a metre rule with mm divisions is",
+      "o": [
+       "0.1 mm",
+       "1 cm",
+       "1 mm",
+       "10 mm"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A physical quantity with magnitude only is called",
+      "o": [
+       "scalar",
+       "vector",
+       "base quantity",
+       "derived unit"
+      ],
+      "a": 0
+     },
+     {
+      "q": "SI unit of amount of substance is",
+      "o": [
+       "kelvin",
+       "candela",
+       "kilogram",
+       "mole"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which instrument measures very small thickness accurately?",
+      "o": [
+       "measuring tape",
+       "screw gauge",
+       "stopwatch",
+       "metre rule"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prefix 'kilo' means a factor of",
+      "o": [
+       "10^-3",
+       "10^-6",
+       "10^6",
+       "10^3"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SI unit of time is",
+      "o": [
+       "minute",
+       "second",
+       "hour",
+       "day"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which pair contains only scalar quantities?",
+      "o": [
+       "mass and temperature",
+       "displacement and momentum",
+       "acceleration and weight",
+       "force and velocity"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Define scalar and vector quantities with two examples each.",
+     "State SI base quantities and their units."
+    ]
+   },
+   "Kinematics": {
+    "mcqs": [
+     {
+      "q": "Distance travelled in a given direction is",
+      "o": [
+       "displacement",
+       "acceleration",
+       "speed",
+       "distance only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Slope of distance-time graph gives",
+      "o": [
+       "force",
+       "acceleration",
+       "momentum",
+       "speed"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A car moves 100 m in 5 s at uniform speed; its speed is",
+      "o": [
+       "5 m/s",
+       "50 m/s",
+       "500 m/s",
+       "20 m/s"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Acceleration is rate of change of",
+      "o": [
+       "velocity",
+       "mass",
+       "distance",
+       "force"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Object at rest has velocity",
+      "o": [
+       "constant non-zero",
+       "infinite",
+       "zero",
+       "maximum"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Unit of acceleration is",
+      "o": [
+       "km/h",
+       "m/s",
+       "m/s^2",
+       "m^2/s"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If velocity increases uniformly, motion is",
+      "o": [
+       "uniform velocity",
+       "rest",
+       "uniformly accelerated",
+       "circular only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Area under velocity-time graph gives",
+      "o": [
+       "speed",
+       "displacement",
+       "acceleration",
+       "force"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A ball thrown upward at highest point has",
+      "o": [
+       "velocity zero, acceleration g downward",
+       "maximum velocity",
+       "velocity zero, acceleration zero",
+       "acceleration upward"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Free fall acceleration near Earth is approximately",
+      "o": [
+       "100 m/s^2",
+       "0 m/s^2",
+       "1 m/s^2",
+       "10 m/s^2"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Derive s=ut+1/2at^2 using velocity-time graph.",
+     "Distinguish distance and displacement with a diagram example."
+    ]
+   },
+   "Dynamics": {
+    "mcqs": [
+     {
+      "q": "Newton's first law is also called law of",
+      "o": [
+       "inertia",
+       "momentum",
+       "gravitation",
+       "action-reaction"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Force equals",
+      "o": [
+       "mass x acceleration",
+       "velocity x time",
+       "mass / acceleration",
+       "weight / mass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "SI unit of force is",
+      "o": [
+       "pascal",
+       "watt",
+       "joule",
+       "newton"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mass 5 kg, acceleration 2 m/s^2; force is",
+      "o": [
+       "7 N",
+       "2.5 N",
+       "25 N",
+       "10 N"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Momentum equals",
+      "o": [
+       "mass x velocity",
+       "force x time only as definition",
+       "mass x acceleration",
+       "velocity / mass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Action and reaction forces act on",
+      "o": [
+       "different bodies",
+       "same point only",
+       "same body",
+       "no body"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Weight of 10 kg mass (g=10) is",
+      "o": [
+       "10 N",
+       "1 N",
+       "100 N",
+       "1000 N"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Friction always opposes",
+      "o": [
+       "inertia",
+       "gravity",
+       "mass",
+       "relative motion"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Impulse equals change in",
+      "o": [
+       "energy",
+       "mass",
+       "momentum",
+       "velocity only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Inertia depends on",
+      "o": [
+       "mass",
+       "force",
+       "shape only",
+       "velocity"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "State Newton's three laws with one example each.",
+     "Prove F=ma from rate of change of momentum."
+    ]
+   },
+   "Turning Effects of Force": {
+    "mcqs": [
+     {
+      "q": "Moment of force equals",
+      "o": [
+       "force x time",
+       "force / distance",
+       "force x perpendicular distance from pivot",
+       "mass x velocity"
+      ],
+      "a": 2
+     },
+     {
+      "q": "SI unit of torque is",
+      "o": [
+       "kg/m",
+       "N m",
+       "J/s",
+       "N/m"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A seesaw balances when clockwise moment equals",
+      "o": [
+       "friction",
+       "anticlockwise moment",
+       "weight only",
+       "mass only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Centre of gravity is point where",
+      "o": [
+       "pivot must be",
+       "whole weight acts",
+       "force is maximum",
+       "mass is zero"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Longer spanner makes turning easier because it increases",
+      "o": [
+       "weight",
+       "friction",
+       "force mass",
+       "moment arm"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Couple consists of two equal opposite parallel forces producing",
+      "o": [
+       "rotation only",
+       "linear acceleration",
+       "no effect",
+       "translation only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Stable equilibrium occurs when centre of gravity is",
+      "o": [
+       "outside base",
+       "low and base wide",
+       "high and base narrow",
+       "at pivot"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Moment of 10 N at 0.5 m from pivot is",
+      "o": [
+       "20 N m",
+       "10.5 N m",
+       "5 N m",
+       "0.05 N m"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Line of action of weight passing outside base causes body to",
+      "o": [
+       "topple",
+       "float",
+       "remain stable",
+       "rotate upward"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Principle of moments applies in",
+      "o": [
+       "uniform acceleration",
+       "collision",
+       "free fall",
+       "equilibrium"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "State principle of moments and solve a balance problem.",
+     "Explain stable, unstable and neutral equilibrium."
+    ]
+   },
+   "Work, Energy and Power": {
+    "mcqs": [
+     {
+      "q": "Work is done when force causes",
+      "o": [
+       "heating only",
+       "displacement in direction of force",
+       "no movement",
+       "mass change"
+      ],
+      "a": 1
+     },
+     {
+      "q": "SI unit of work is",
+      "o": [
+       "joule",
+       "watt",
+       "newton",
+       "pascal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Work = force x",
+      "o": [
+       "mass",
+       "displacement",
+       "time",
+       "velocity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Kinetic energy formula is",
+      "o": [
+       "1/2 mv",
+       "1/2 mv^2",
+       "mgh",
+       "mv"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Potential energy near Earth is",
+      "o": [
+       "mgh",
+       "1/2mv^2",
+       "power x mass",
+       "F x t"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Power is rate of doing",
+      "o": [
+       "force",
+       "momentum",
+       "displacement",
+       "work"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SI unit of power is",
+      "o": [
+       "horsepower only",
+       "joule",
+       "watt",
+       "newton metre"
+      ],
+      "a": 2
+     },
+     {
+      "q": "1 kWh equals",
+      "o": [
+       "3.6 x 10^6 J",
+       "3.6 x 10^3 J",
+       "60 J",
+       "1000 J"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Energy can neither be created nor destroyed: this is",
+      "o": [
+       "Newton law",
+       "conservation of energy",
+       "Ohm law",
+       "Hooke law"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A 10 N force moves object 3 m; work done is",
+      "o": [
+       "13 J",
+       "3.3 J",
+       "30 J",
+       "0 J"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "State work-energy principle with an example.",
+     "Calculate efficiency of a machine and explain energy losses."
+    ]
+   },
+   "Mechanical Properties of Matter": {
+    "mcqs": [
+     {
+      "q": "Pressure equals",
+      "o": [
+       "mass / volume",
+       "force x area",
+       "weight x height",
+       "force / area"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SI unit of pressure is",
+      "o": [
+       "pascal",
+       "bar only",
+       "newton",
+       "joule"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Density equals",
+      "o": [
+       "mass x volume",
+       "volume / mass",
+       "mass / volume",
+       "force / area"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Water density is approximately",
+      "o": [
+       "100 kg/m^3",
+       "10000 kg/m^3",
+       "1000 kg/m^3",
+       "1 kg/m^3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sharp knife cuts easily because small area gives",
+      "o": [
+       "less pressure",
+       "greater pressure",
+       "less force always",
+       "more mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Hooke's law: extension is proportional to",
+      "o": [
+       "applied force within elastic limit",
+       "area",
+       "mass only",
+       "temperature"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Elastic limit is point beyond which material",
+      "o": [
+       "breaks instantly always",
+       "melts",
+       "becomes gas",
+       "does not return to original shape"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Spring constant unit is",
+      "o": [
+       "J/m",
+       "N/m",
+       "kg/m",
+       "N m"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Hydraulic press works on",
+      "o": [
+       "Hooke law",
+       "Archimedes principle",
+       "Bernoulli only",
+       "Pascal's law"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Upthrust equals weight of",
+      "o": [
+       "container",
+       "air only",
+       "displaced fluid",
+       "object always"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain pressure and why snowshoes prevent sinking.",
+     "State Hooke's law and describe spring experiment."
+    ]
+   },
+   "Thermal Properties of Matter": {
+    "mcqs": [
+     {
+      "q": "Temperature measures average",
+      "o": [
+       "potential energy",
+       "volume",
+       "mass",
+       "kinetic energy of particles"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SI unit of temperature is",
+      "o": [
+       "degree Celsius only",
+       "kelvin",
+       "fahrenheit",
+       "joule"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Heat is energy transferred due to",
+      "o": [
+       "mass difference",
+       "pressure only",
+       "colour",
+       "temperature difference"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Specific heat capacity of water is high, so water",
+      "o": [
+       "heats and cools slowly",
+       "expands most",
+       "heats instantly",
+       "never boils"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Latent heat is heat for change of",
+      "o": [
+       "colour",
+       "state without temperature change",
+       "temperature only",
+       "mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Melting point of ice at standard pressure is",
+      "o": [
+       "0 C",
+       "100 C",
+       "273 C",
+       "-10 C"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Boiling point of water at sea level is",
+      "o": [
+       "50 C",
+       "0 C",
+       "212 C as Celsius",
+       "100 C"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Conduction is fastest in",
+      "o": [
+       "wood",
+       "air",
+       "plastic",
+       "metals"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Convection occurs mainly in",
+      "o": [
+       "liquids and gases",
+       "solids only",
+       "vacuum",
+       "metals only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Radiation can travel through",
+      "o": [
+       "gases only",
+       "vacuum",
+       "solids only",
+       "liquids only"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Distinguish heat and temperature.",
+     "Explain conduction, convection and radiation with examples."
+    ]
+   },
+   "Magnetism": {
+    "mcqs": [
+     {
+      "q": "Like magnetic poles",
+      "o": [
+       "repel",
+       "neutralise",
+       "melt",
+       "attract"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Magnetic field lines go from",
+      "o": [
+       "south to north outside",
+       "east to west",
+       "north to south outside magnet",
+       "centre outward"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Earth's magnetic field causes compass needle to point roughly",
+      "o": [
+       "toward Sun",
+       "upward",
+       "east-west",
+       "north-south"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Material strongly attracted by magnet is",
+      "o": [
+       "iron",
+       "copper",
+       "wood",
+       "plastic"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Magnetisation by stroking uses",
+      "o": [
+       "hammering only",
+       "one pole repeatedly same direction",
+       "heating",
+       "both poles randomly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Demagnetisation can be done by",
+      "o": [
+       "keeping in pairs",
+       "heating strongly",
+       "painting",
+       "cooling"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Magnetic field strength is greatest near",
+      "o": [
+       "poles",
+       "equator of bar",
+       "far away",
+       "centre"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Soft iron is used for electromagnet core because it",
+      "o": [
+       "is insulator",
+       "is light",
+       "is permanent",
+       "magnetises and demagnetises easily"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Electromagnet strength increases with",
+      "o": [
+       "less current",
+       "more current / more turns",
+       "longer wire only",
+       "wood core"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Magnetic domains align in",
+      "o": [
+       "plastic",
+       "water",
+       "magnetised material",
+       "unmagnetised always"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Draw magnetic field lines of a bar magnet and state properties.",
+     "How can a steel needle be magnetised and demagnetised?"
+    ]
+   },
+   "Nature of Science": {
+    "mcqs": [
+     {
+      "q": "First step of scientific method is usually",
+      "o": [
+       "observation / question",
+       "experiment without hypothesis",
+       "publishing",
+       "conclusion"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A hypothesis is a",
+      "o": [
+       "testable explanation",
+       "proven law",
+       "final theory",
+       "guess that cannot be tested"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Variable changed deliberately in experiment is",
+      "o": [
+       "independent variable",
+       "constant",
+       "control result",
+       "dependent variable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Variable measured is",
+      "o": [
+       "constant",
+       "hypothesis",
+       "dependent variable",
+       "independent variable"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Keeping other factors same ensures a",
+      "o": [
+       "biased test",
+       "random result",
+       "fair test",
+       "larger error"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A scientific law describes",
+      "o": [
+       "observed pattern, often mathematical",
+       "why it happens fully",
+       "opinion",
+       "untestable idea"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Theory in science is",
+      "o": [
+       "mere guess",
+       "well-supported explanation",
+       "single observation",
+       "law"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Repeat experiment improves",
+      "o": [
+       "cost only",
+       "error size",
+       "bias",
+       "reliability"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Physics is study of",
+      "o": [
+       "Earth only",
+       "matter, energy and their interactions",
+       "living things only",
+       "chemicals only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "SI system helps scientists by",
+      "o": [
+       "using guesswork",
+       "no units",
+       "different units each country",
+       "common standard units"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Describe steps of scientific method with an example.",
+     "Distinguish hypothesis, theory and law."
+    ]
+   }
+  },
+  "Chemistry": {
+   "Introduction to Chemistry": {
+    "mcqs": [
+     {
+      "q": "Chemistry is study of",
+      "o": [
+       "motion only",
+       "Earth only",
+       "matter and its changes",
+       "living things only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a chemical change?",
+      "o": [
+       "dissolving sugar",
+       "cutting paper",
+       "burning wood",
+       "melting ice"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Element consists of only one type of",
+      "o": [
+       "mixture",
+       "molecule compound",
+       "ion pair",
+       "atom"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Compound contains elements chemically combined in",
+      "o": [
+       "any ratio",
+       "separate layers",
+       "solution only",
+       "fixed ratio"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mixture can be separated by",
+      "o": [
+       "chemical reaction only",
+       "electrolysis only",
+       "burning",
+       "physical methods"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Symbol for sodium is",
+      "o": [
+       "N",
+       "S",
+       "Na",
+       "So"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Symbol for iron is",
+      "o": [
+       "Fe",
+       "In",
+       "F",
+       "Ir"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Water formula H2O shows ratio H:O is",
+      "o": [
+       "1:1",
+       "1:2",
+       "2:1",
+       "2:2 as simplest"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a pure substance?",
+      "o": [
+       "sea water",
+       "distilled water",
+       "soil",
+       "air"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Physical change example is",
+      "o": [
+       "burning",
+       "digestion",
+       "evaporation",
+       "rusting"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Distinguish element, compound and mixture with examples.",
+     "Distinguish physical and chemical changes."
+    ]
+   },
+   "Atomic Structure": {
+    "mcqs": [
+     {
+      "q": "Proton charge is",
+      "o": [
+       "variable",
+       "positive",
+       "neutral",
+       "negative"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Electron mass is approximately",
+      "o": [
+       "greater than neutron",
+       "1/1836 of proton",
+       "equal to proton",
+       "zero exactly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Atomic number equals number of",
+      "o": [
+       "electrons plus neutrons",
+       "shells",
+       "neutrons",
+       "protons"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mass number equals protons plus",
+      "o": [
+       "shells",
+       "neutrons",
+       "electrons",
+       "charges"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Isotopes have same protons but different",
+      "o": [
+       "chemical symbol",
+       "neutrons",
+       "atomic number",
+       "electrons in neutral atom count"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Nucleus contains",
+      "o": [
+       "electrons only",
+       "protons and neutrons",
+       "protons only",
+       "neutrons only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "First electron shell holds maximum",
+      "o": [
+       "8 electrons",
+       "18 electrons",
+       "1 electron",
+       "2 electrons"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Electronic configuration of oxygen (8) is",
+      "o": [
+       "2,6",
+       "8",
+       "2,8",
+       "2,4,2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ion formed by losing electrons is",
+      "o": [
+       "isotope",
+       "negative anion",
+       "neutral atom",
+       "positive cation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Chloride ion Cl- has gained",
+      "o": [
+       "one neutron",
+       "two electrons",
+       "one proton",
+       "one electron"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Describe structure of atom with relative masses and charges.",
+     "Define isotopes and give carbon examples."
+    ]
+   },
+   "Periodic Table": {
+    "mcqs": [
+     {
+      "q": "Elements in same group have similar",
+      "o": [
+       "neutron number",
+       "chemical properties",
+       "atomic mass",
+       "density always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Period number indicates number of",
+      "o": [
+       "protons only",
+       "valence electrons",
+       "electron shells",
+       "isotopes"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Group 1 elements are called",
+      "o": [
+       "halogens",
+       "noble gases",
+       "transition metals",
+       "alkali metals"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Group 17 elements are",
+      "o": [
+       "alkali metals",
+       "alkaline earth",
+       "noble gases",
+       "halogens"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Noble gases are unreactive because",
+      "o": [
+       "no electrons",
+       "full outer shell",
+       "large mass",
+       "metallic"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Atomic radius generally decreases across a period because",
+      "o": [
+       "shells increase",
+       "mass decreases",
+       "electrons decrease",
+       "nuclear charge increases"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Reactivity of alkali metals increases down group because",
+      "o": [
+       "melting point rises",
+       "shells decrease",
+       "protons decrease",
+       "outer electron farther / easier lost"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Halogen reactivity decreases down group because",
+      "o": [
+       "gaining electron harder farther from nucleus",
+       "shells decrease",
+       "they become metals",
+       "atomic number decreases"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Transition metals often form",
+      "o": [
+       "noble gases",
+       "only white salts",
+       "coloured compounds",
+       "acids only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Element with atomic number 17 is in group",
+      "o": [
+       "18",
+       "2",
+       "17 (VII)",
+       "1"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain trends in atomic radius and reactivity in Group 1 and 17.",
+     "Why do elements in same group have similar properties?"
+    ]
+   },
+   "Chemical Bonding": {
+    "mcqs": [
+     {
+      "q": "Ionic bond forms by",
+      "o": [
+       "transfer of electrons",
+       "sharing protons",
+       "sharing electrons",
+       "neutron exchange"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Covalent bond forms by",
+      "o": [
+       "transferring protons",
+       "losing neutrons",
+       "metallic lattice",
+       "sharing electron pair"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sodium chloride lattice held by",
+      "o": [
+       "hydrogen bonds",
+       "metallic bonds",
+       "electrostatic attraction between ions",
+       "covalent bonds"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Water molecule shape is",
+      "o": [
+       "linear",
+       "bent / angular",
+       "tetrahedral exactly",
+       "trigonal planar"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Methane CH4 shape is",
+      "o": [
+       "tetrahedral",
+       "linear",
+       "square planar",
+       "bent"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Metallic bonding is attraction between metal cations and",
+      "o": [
+       "neutrons",
+       "delocalised electrons",
+       "shared pairs only",
+       "anions"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Diamond is hard because",
+      "o": [
+       "metallic bonds",
+       "ionic lattice",
+       "weak intermolecular forces",
+       "giant covalent network"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Graphite conducts electricity due to",
+      "o": [
+       "holes in lattice only",
+       "protons",
+       "delocalised electrons",
+       "ions moving"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Simple molecular substances have low melting points due to weak",
+      "o": [
+       "metallic bonds",
+       "intermolecular forces",
+       "ionic bonds",
+       "covalent bonds inside molecule"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Hydrogen bond occurs in",
+      "o": [
+       "diamond",
+       "water",
+       "methane strongly",
+       "sodium chloride"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Compare ionic, covalent and metallic bonding.",
+     "Explain properties of diamond and graphite from structure."
+    ]
+   },
+   "Stoichiometry": {
+    "mcqs": [
+     {
+      "q": "One mole contains Avogadro number of particles:",
+      "o": [
+       "6.02 x 10^23",
+       "22.4",
+       "3.0 x 10^8",
+       "1.6 x 10^-19"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Molar mass of water H2O is",
+      "o": [
+       "2 g/mol",
+       "18 g/mol",
+       "20 g/mol",
+       "16 g/mol"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Moles = mass /",
+      "o": [
+       "atomic number",
+       "molar mass",
+       "volume",
+       "density"
+      ],
+      "a": 1
+     },
+     {
+      "q": "36 g water is how many moles?",
+      "o": [
+       "36 mol",
+       "2 mol",
+       "18 mol",
+       "0.5 mol"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Molar gas volume at STP is about",
+      "o": [
+       "1 dm3",
+       "100 dm3",
+       "22.4 dm3",
+       "24 dm3 at RTP only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Empirical formula is simplest",
+      "o": [
+       "charge ratio",
+       "actual molecule count",
+       "whole number ratio of atoms",
+       "mass ratio"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Molecular formula of glucose C6H12O6 empirical is",
+      "o": [
+       "C2H4O2",
+       "CHO",
+       "CH2O",
+       "C6H12O6"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Percentage composition by mass uses",
+      "o": [
+       "volume",
+       "moles only",
+       "density",
+       "mass of element / molar mass x100"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Balanced equation conserves",
+      "o": [
+       "temperature",
+       "molecules number always",
+       "atoms / mass",
+       "volume always"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Limiting reactant is one that",
+      "o": [
+       "is catalyst",
+       "is in excess",
+       "runs out first",
+       "has largest mass always"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Calculate moles and mass for a given reaction.",
+     "Distinguish empirical and molecular formula with example."
+    ]
+   },
+   "States of Matter": {
+    "mcqs": [
+     {
+      "q": "Particles in solid are",
+      "o": [
+       "free flowing",
+       "far apart random",
+       "closely packed, vibrate about fixed positions",
+       "ionised"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Gas particles move",
+      "o": [
+       "randomly at high speed",
+       "slowly in rows",
+       "in fixed lattice",
+       "only vibrate"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Diffusion is movement from high to low",
+      "o": [
+       "pressure only",
+       "temperature only",
+       "concentration",
+       "mass"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sublimation is solid directly to",
+      "o": [
+       "gas",
+       "liquid",
+       "solution",
+       "plasma"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Condensation is gas to",
+      "o": [
+       "solid",
+       "vapour only",
+       "liquid",
+       "plasma"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Increasing temperature increases particle",
+      "o": [
+       "size",
+       "kinetic energy",
+       "mass",
+       "charge"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Boyle's law: pressure inversely proportional to volume at constant",
+      "o": [
+       "density",
+       "volume",
+       "mass of gas changing",
+       "temperature"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Charles law: volume proportional to absolute temperature at constant",
+      "o": [
+       "density",
+       "pressure",
+       "area",
+       "mass changing"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Absolute zero is",
+      "o": [
+       "0 C",
+       "-100 C",
+       "273 C",
+       "-273 C / 0 K"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Convert 27 C to kelvin",
+      "o": [
+       "300 K",
+       "27 K",
+       "246 K",
+       "273 K"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Compare particle arrangement in solid liquid gas.",
+     "State Boyle and Charles laws with graphs."
+    ]
+   },
+   "Solutions": {
+    "mcqs": [
+     {
+      "q": "Solute is substance that",
+      "o": [
+       "dissolves",
+       "is precipitate",
+       "does dissolving",
+       "is always liquid"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Solvent in aqueous solution is",
+      "o": [
+       "sugar",
+       "water",
+       "salt",
+       "air"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Saturated solution contains maximum solute at given",
+      "o": [
+       "colour",
+       "volume",
+       "pressure only",
+       "temperature"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Solubility of most solids in water increases with",
+      "o": [
+       "stirring changing limit",
+       "cooling",
+       "temperature",
+       "smaller container"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Stirring increases rate of dissolving but not",
+      "o": [
+       "mixing",
+       "contact",
+       "solubility limit",
+       "speed"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Smaller particle size increases dissolving rate due to larger",
+      "o": [
+       "surface area",
+       "mass",
+       "density",
+       "volume"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Dilute solution has relatively small amount of",
+      "o": [
+       "solvent",
+       "water",
+       "volume",
+       "solute"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Concentration g/dm3 = mass solute /",
+      "o": [
+       "mass solvent",
+       "volume solution dm3",
+       "time",
+       "temperature"
+      ],
+      "a": 1
+     },
+     {
+      "q": "10 g in 500 cm3 concentration is",
+      "o": [
+       "5 g/dm3",
+       "10 g/dm3",
+       "20 g/dm3",
+       "0.02 g/dm3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Crystallisation obtains solute by",
+      "o": [
+       "evaporating some solvent and cooling",
+       "burning",
+       "filtering gas",
+       "electrolysis"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Define solute solvent saturated solution and solubility.",
+     "Explain factors affecting rate of dissolving."
+    ]
+   },
+   "Acids, Bases and Salts": {
+    "mcqs": [
+     {
+      "q": "Acids in water produce",
+      "o": [
+       "hydroxide ions",
+       "oxygen",
+       "hydrogen ions H+",
+       "electrons"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Alkalis in water produce",
+      "o": [
+       "chloride",
+       "hydrogen ions",
+       "hydroxide ions OH-",
+       "carbonate"
+      ],
+      "a": 2
+     },
+     {
+      "q": "pH of neutral solution at 25C is",
+      "o": [
+       "0",
+       "14",
+       "1",
+       "7"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Strong acid pH is typically",
+      "o": [
+       "7",
+       "1-2",
+       "6-7",
+       "13-14"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Universal indicator in acid turns",
+      "o": [
+       "blue / purple",
+       "colourless",
+       "red / orange",
+       "green only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Acid + metal -> salt +",
+      "o": [
+       "oxygen",
+       "hydrogen",
+       "carbon dioxide",
+       "water only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Acid + carbonate -> salt + water +",
+      "o": [
+       "oxygen",
+       "chlorine",
+       "hydrogen",
+       "carbon dioxide"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Acid + alkali -> salt +",
+      "o": [
+       "water (neutralisation)",
+       "oxygen",
+       "carbon dioxide",
+       "hydrogen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Hydrochloric acid salt family is",
+      "o": [
+       "chlorides",
+       "sulfates",
+       "nitrates",
+       "carbonates"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sulfuric acid salt family is",
+      "o": [
+       "hydroxides",
+       "chlorides",
+       "nitrates",
+       "sulfates"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain pH scale and universal indicator colours.",
+     "Write equations for acid with metal carbonate and alkali."
+    ]
+   }
+  },
+  "Biology": {
+   "Introduction to Biology": {
+    "mcqs": [
+     {
+      "q": "Biology is study of",
+      "o": [
+       "chemicals only",
+       "stars",
+       "living organisms",
+       "rocks"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Basic unit of life is",
+      "o": [
+       "tissue",
+       "atom",
+       "cell",
+       "organ"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Characteristic of living things is",
+      "o": [
+       "melting",
+       "evaporation",
+       "reproduction",
+       "rusting"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Branch studying plants is",
+      "o": [
+       "genetics",
+       "zoology",
+       "botany",
+       "microbiology"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Branch studying animals is",
+      "o": [
+       "ecology",
+       "botany",
+       "zoology",
+       "anatomy only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Microscope is used to observe",
+      "o": [
+       "gravity",
+       "cells / microorganisms",
+       "sound",
+       "stars"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Scientific name consists of genus and",
+      "o": [
+       "order",
+       "family",
+       "class",
+       "species"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Binomial nomenclature was given by",
+      "o": [
+       "Pasteur",
+       "Linnaeus",
+       "Mendel",
+       "Darwin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Nutrition in plants occurs by",
+      "o": [
+       "absorption of food",
+       "digestion",
+       "photosynthesis",
+       "respiration only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Homeostasis maintains constant",
+      "o": [
+       "external temperature",
+       "food supply",
+       "population",
+       "internal environment"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "List characteristics of living organisms (MRS GREN).",
+     "Explain branches of biology with examples."
+    ]
+   },
+   "Cell Biology": {
+    "mcqs": [
+     {
+      "q": "Powerhouse of cell is",
+      "o": [
+       "ribosome",
+       "nucleus",
+       "vacuole",
+       "mitochondrion"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Control centre of cell is",
+      "o": [
+       "cell wall",
+       "cytoplasm",
+       "nucleus",
+       "chloroplast"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Site of protein synthesis is",
+      "o": [
+       "mitochondrion",
+       "vacuole",
+       "Golgi",
+       "ribosome"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Photosynthesis occurs in",
+      "o": [
+       "nucleus",
+       "mitochondrion",
+       "ribosome",
+       "chloroplast"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cell wall in plants made mainly of",
+      "o": [
+       "lipid",
+       "cellulose",
+       "protein",
+       "starch"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Selectively permeable membrane is",
+      "o": [
+       "cell wall",
+       "vacuole wall only",
+       "cell membrane",
+       "nuclear pore only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Large central vacuole present in",
+      "o": [
+       "plant cell",
+       "animal cell typically",
+       "red blood cell",
+       "bacterium"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Diffusion moves particles from high to low",
+      "o": [
+       "concentration",
+       "temperature",
+       "mass",
+       "pressure only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Osmosis is diffusion of",
+      "o": [
+       "oxygen",
+       "proteins",
+       "water across partially permeable membrane",
+       "solute"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Active transport requires",
+      "o": [
+       "no energy",
+       "gravity",
+       "energy from respiration",
+       "light"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Compare plant and animal cells in a table.",
+     "Explain osmosis in plant and animal cells."
+    ]
+   },
+   "Biodiversity": {
+    "mcqs": [
+     {
+      "q": "Biodiversity includes genetic, species and",
+      "o": [
+       "rock diversity",
+       "soil diversity only",
+       "climate only",
+       "ecosystem diversity"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Species is group that can interbreed to produce",
+      "o": [
+       "clones",
+       "gametes only",
+       "sterile hybrids always",
+       "fertile offspring"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Five kingdoms include Monera, Protista, Fungi, Plantae and",
+      "o": [
+       "Animalia",
+       "Viruses as kingdom",
+       "Minerals",
+       "Bacteria separate from Monera in five"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bacteria are",
+      "o": [
+       "viruses",
+       "eukaryotic multicellular",
+       "fungi",
+       "prokaryotic unicellular"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fungi cell wall contains",
+      "o": [
+       "peptidoglycan",
+       "cellulose",
+       "silica",
+       "chitin"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Viruses are considered non-living because they",
+      "o": [
+       "cannot reproduce outside host cell",
+       "have DNA",
+       "cause disease",
+       "are small"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Binomial name of human is",
+      "o": [
+       "Homo sapiens",
+       "Homo erectus",
+       "Homo habilis",
+       "Pan troglodytes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Dichotomous key uses pairs of",
+      "o": [
+       "contrasting characteristics",
+       "pictures only",
+       "names",
+       "habitats only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Endangered species is at risk of",
+      "o": [
+       "migration",
+       "mutation only",
+       "overpopulation",
+       "extinction"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Deforestation reduces biodiversity by destroying",
+      "o": [
+       "habitats",
+       "rain only",
+       "oxygen only",
+       "soil only"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Define biodiversity and its three levels.",
+     "Explain causes of biodiversity loss."
+    ]
+   },
+   "Bioenergetics": {
+    "mcqs": [
+     {
+      "q": "Photosynthesis equation produces glucose and",
+      "o": [
+       "water only",
+       "oxygen",
+       "nitrogen",
+       "carbon dioxide"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Raw materials for photosynthesis are CO2 and",
+      "o": [
+       "starch",
+       "glucose",
+       "water",
+       "oxygen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Chlorophyll absorbs mainly",
+      "o": [
+       "infrared only",
+       "green light most",
+       "red and blue light",
+       "ultraviolet only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Limiting factor for photosynthesis can be",
+      "o": [
+       "oxygen",
+       "light intensity",
+       "glucose",
+       "starch"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Starch test reagent is",
+      "o": [
+       "ethanol",
+       "iodine solution",
+       "biuret",
+       "Benedict's"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Iodine turns blue-black with",
+      "o": [
+       "glucose",
+       "starch",
+       "fat",
+       "protein"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Aerobic respiration equation uses glucose and",
+      "o": [
+       "water only",
+       "carbon dioxide",
+       "oxygen",
+       "lactic acid"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Anaerobic respiration in muscle produces",
+      "o": [
+       "ethanol",
+       "glucose",
+       "oxygen",
+       "lactic acid"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Anaerobic respiration in yeast produces ethanol and",
+      "o": [
+       "oxygen",
+       "lactic acid",
+       "carbon dioxide",
+       "water"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Energy currency of cell is",
+      "o": [
+       "DNA",
+       "enzyme",
+       "ATP",
+       "glucose only"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write word and symbol equations for photosynthesis and aerobic respiration.",
+     "Explain limiting factors of photosynthesis with graph."
+    ]
+   },
+   "Human Physiology": {
+    "mcqs": [
+     {
+      "q": "Human heart has how many chambers?",
+      "o": [
+       "4",
+       "5",
+       "3",
+       "2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Arteries carry blood",
+      "o": [
+       "only oxygenated always",
+       "toward heart",
+       "away from heart",
+       "only deoxygenated"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Veins have valves to prevent",
+      "o": [
+       "pressure rise",
+       "backflow of blood",
+       "oxygen loss",
+       "clotting"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Capillaries are site of",
+      "o": [
+       "digestion",
+       "filtering urine",
+       "exchange of materials",
+       "pumping"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Red blood cells carry oxygen using",
+      "o": [
+       "platelets",
+       "haemoglobin",
+       "plasma",
+       "antibodies"
+      ],
+      "a": 1
+     },
+     {
+      "q": "White blood cells function in",
+      "o": [
+       "defence against pathogens",
+       "clotting",
+       "oxygen transport",
+       "hormone production"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Platelets help in",
+      "o": [
+       "immunity",
+       "blood clotting",
+       "digestion",
+       "oxygen carriage"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Alveoli increase surface area for",
+      "o": [
+       "gas exchange",
+       "filtration",
+       "absorption of food",
+       "digestion"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Diaphragm contracts during",
+      "o": [
+       "inhalation",
+       "exhalation",
+       "swallowing",
+       "digestion"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Nephron is functional unit of",
+      "o": [
+       "heart",
+       "liver",
+       "kidney",
+       "lung"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe structure and function of human heart.",
+     "Explain gas exchange in alveoli."
+    ]
+   },
+   "Nutrition": {
+    "mcqs": [
+     {
+      "q": "Balanced diet contains carbohydrates, proteins, fats, vitamins, minerals, water and",
+      "o": [
+       "salt only",
+       "sugar only",
+       "fibre / roughage",
+       "caffeine"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Main energy source in diet is",
+      "o": [
+       "minerals",
+       "vitamins",
+       "water",
+       "carbohydrates"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Proteins needed for",
+      "o": [
+       "insulation",
+       "growth and repair",
+       "vitamin storage",
+       "energy only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Fats provide energy and",
+      "o": [
+       "oxygen",
+       "growth only",
+       "enzymes",
+       "insulation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Vitamin C deficiency causes",
+      "o": [
+       "scurvy",
+       "night blindness",
+       "rickets",
+       "anaemia"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Vitamin D deficiency causes",
+      "o": [
+       "scurvy",
+       "beriberi",
+       "rickets",
+       "goitre"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Iron deficiency causes",
+      "o": [
+       "kwashiorkor",
+       "rickets",
+       "anaemia",
+       "scurvy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Iodine deficiency causes",
+      "o": [
+       "scurvy",
+       "goitre",
+       "anaemia",
+       "rickets"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Amylase digests starch to",
+      "o": [
+       "maltose / sugars",
+       "amino acids",
+       "glucose directly only",
+       "fatty acids"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Protease digests proteins to",
+      "o": [
+       "glycerol",
+       "amino acids",
+       "glucose",
+       "fatty acids"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain balanced diet and deficiency diseases.",
+     "Describe digestion of starch protein and fat."
+    ]
+   },
+   "Transport in Plants": {
+    "mcqs": [
+     {
+      "q": "Xylem transports water and",
+      "o": [
+       "hormones only",
+       "sugars",
+       "mineral ions",
+       "oxygen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Phloem transports",
+      "o": [
+       "water only",
+       "oxygen",
+       "sugars (translocation)",
+       "minerals only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Transpiration is loss of water vapour from",
+      "o": [
+       "flowers only",
+       "leaves",
+       "roots",
+       "stem only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Root hair cells absorb water by",
+      "o": [
+       "diffusion of sugars",
+       "active transport of water",
+       "osmosis",
+       "photosynthesis"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Mineral ions absorbed by root hairs via",
+      "o": [
+       "osmosis",
+       "active transport",
+       "evaporation",
+       "transpiration"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Transpiration stream moves water from roots to",
+      "o": [
+       "leaves",
+       "flowers only",
+       "air directly from root",
+       "soil"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Stomata open in light for",
+      "o": [
+       "oxygen uptake",
+       "CO2 uptake for photosynthesis",
+       "mineral absorption",
+       "water loss purpose"
+      ],
+      "a": 1
+     },
+     {
+      "q": "High humidity reduces transpiration because",
+      "o": [
+       "water vapour gradient smaller",
+       "temperature rises",
+       "stomata close always",
+       "wind increases"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wind increases transpiration by removing",
+      "o": [
+       "heat only",
+       "oxygen",
+       "water vapour near leaf",
+       "CO2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "High temperature increases transpiration by increasing",
+      "o": [
+       "humidity",
+       "evaporation rate",
+       "root pressure only",
+       "stomata closing"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Compare xylem and phloem structure and function.",
+     "Explain transpiration and factors affecting it."
+    ]
+   },
+   "Reproduction": {
+    "mcqs": [
+     {
+      "q": "Asexual reproduction produces offspring genetically",
+      "o": [
+       "identical to parent",
+       "sterile",
+       "haploid",
+       "varied"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sexual reproduction involves fusion of",
+      "o": [
+       "body cells",
+       "buds",
+       "spores only",
+       "gametes"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Male gamete in flowering plant is in",
+      "o": [
+       "stigma",
+       "petal",
+       "pollen grain",
+       "ovule"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Female gamete in flower is in",
+      "o": [
+       "ovule",
+       "filament",
+       "anther",
+       "pollen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pollination is transfer of pollen from anther to",
+      "o": [
+       "root",
+       "stigma",
+       "ovule",
+       "leaf"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Insect-pollinated flowers often have",
+      "o": [
+       "no petals",
+       "light pollen huge amount",
+       "bright petals and nectar",
+       "feathery stigma"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wind-pollinated flowers have",
+      "o": [
+       "small dull petals, feathery stigma",
+       "nectar",
+       "sticky pollen",
+       "bright scented petals"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fertilisation in plants occurs in",
+      "o": [
+       "stigma",
+       "petal",
+       "ovule",
+       "anther"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Seed develops from",
+      "o": [
+       "stigma",
+       "ovule",
+       "ovary wall",
+       "pollen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Fruit develops from",
+      "o": [
+       "ovary",
+       "petal",
+       "sepal",
+       "ovule"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Compare sexual and asexual reproduction.",
+     "Describe pollination and fertilisation in flowering plant."
+    ]
+   },
+   "Ecology": {
+    "mcqs": [
+     {
+      "q": "Producer in food chain is",
+      "o": [
+       "green plant",
+       "carnivore",
+       "herbivore",
+       "decomposer"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Primary consumer eats",
+      "o": [
+       "carnivores",
+       "decomposers",
+       "producers",
+       "detritus only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Decomposers break down",
+      "o": [
+       "sunlight",
+       "dead organic matter",
+       "living prey",
+       "rocks"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Food web shows interconnected",
+      "o": [
+       "food chains",
+       "habitats",
+       "energy stores only",
+       "species names"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Energy lost between trophic levels mainly as",
+      "o": [
+       "heat in respiration / waste",
+       "mass",
+       "sound",
+       "light"
+      ],
+      "a": 0
+     },
+     {
+      "q": "About what percent energy transfers to next trophic level?",
+      "o": [
+       "50%",
+       "10%",
+       "90%",
+       "100%"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pyramid of numbers can be inverted when producer is",
+      "o": [
+       "algae",
+       "grass",
+       "large tree",
+       "phytoplankton always"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Carbon cycle: photosynthesis removes",
+      "o": [
+       "oxygen",
+       "water",
+       "carbon dioxide from air",
+       "nitrogen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Respiration releases",
+      "o": [
+       "glucose",
+       "carbon dioxide",
+       "nitrogen",
+       "oxygen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Nitrogen fixation converts N2 to",
+      "o": [
+       "carbon dioxide",
+       "ammonium / nitrates usable by plants",
+       "protein directly in air",
+       "oxygen"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain energy flow through food chain and trophic levels.",
+     "Describe carbon and nitrogen cycles."
+    ]
+   }
+  },
+  "General Science": {
+   "Living Things": {
+    "mcqs": [
+     {
+      "q": "Living things need food for energy and",
+      "o": [
+       "melting",
+       "growth",
+       "evaporation",
+       "rusting"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Plants make food by",
+      "o": [
+       "digestion",
+       "photosynthesis",
+       "respiration",
+       "absorption"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Animals that eat only plants are",
+      "o": [
+       "herbivores",
+       "omnivores",
+       "carnivores",
+       "decomposers"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Animals that eat both plants and meat are",
+      "o": [
+       "parasites",
+       "herbivores",
+       "carnivores",
+       "omnivores"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Seed germination needs water, oxygen and suitable",
+      "o": [
+       "light always",
+       "temperature",
+       "fertiliser always",
+       "soil always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Part of plant absorbing water is",
+      "o": [
+       "leaf",
+       "root",
+       "stem only",
+       "flower"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Part of plant making food is",
+      "o": [
+       "seed",
+       "root",
+       "leaf",
+       "bark"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Frog life cycle stage after egg is",
+      "o": [
+       "adult",
+       "tadpole",
+       "pupa",
+       "larva with legs immediately"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Butterfly metamorphosis stage in cocoon is",
+      "o": [
+       "adult",
+       "larva",
+       "egg",
+       "pupa"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Microorganisms include bacteria, viruses and",
+      "o": [
+       "plants",
+       "fungi",
+       "insects",
+       "worms"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "List needs of living things and characteristics of life.",
+     "Describe life cycle of butterfly / frog."
+    ]
+   },
+   "Human Body": {
+    "mcqs": [
+     {
+      "q": "Organ pumping blood is",
+      "o": [
+       "heart",
+       "lung",
+       "liver",
+       "kidney"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Organ for breathing gas exchange is",
+      "o": [
+       "stomach",
+       "heart",
+       "brain",
+       "lungs"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Brain is part of",
+      "o": [
+       "nervous system",
+       "skeletal",
+       "circulatory",
+       "digestive system"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bones protect organs and support",
+      "o": [
+       "food",
+       "body",
+       "blood",
+       "air"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Muscles help in",
+      "o": [
+       "movement",
+       "digestion only",
+       "thinking",
+       "breathing only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Stomach digests food using acid and",
+      "o": [
+       "insulin",
+       "enzymes",
+       "saliva only",
+       "bile"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Small intestine absorbs",
+      "o": [
+       "bile",
+       "urine",
+       "digested nutrients",
+       "oxygen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Kidneys filter blood to make",
+      "o": [
+       "saliva",
+       "bile",
+       "sweat main",
+       "urine"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Skin protects body and helps control",
+      "o": [
+       "vision",
+       "digestion",
+       "temperature",
+       "heartbeat"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Eye sense organ for",
+      "o": [
+       "hearing",
+       "smell",
+       "sight",
+       "taste"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Name major human organ systems and functions.",
+     "Describe digestion journey of food."
+    ]
+   },
+   "Matter and Energy": {
+    "mcqs": [
+     {
+      "q": "Three states of matter are solid liquid and",
+      "o": [
+       "ice",
+       "plasma only in daily",
+       "gas",
+       "steam only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Solid has definite shape and",
+      "o": [
+       "mass changing",
+       "volume",
+       "colour",
+       "temperature"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Liquid takes shape of",
+      "o": [
+       "gas",
+       "its own",
+       "solid",
+       "container"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Gas spreads to fill",
+      "o": [
+       "solid",
+       "container shape fixed",
+       "bottom only",
+       "available space"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Melting is solid to",
+      "o": [
+       "vapour",
+       "gas",
+       "plasma",
+       "liquid"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Freezing is liquid to",
+      "o": [
+       "gas",
+       "plasma",
+       "solid",
+       "vapour"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Evaporation is liquid to gas at",
+      "o": [
+       "surface",
+       "inside solid",
+       "boiling only",
+       "freezing point"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Condensation forms dew when vapour",
+      "o": [
+       "dissolves",
+       "heats to gas",
+       "freezes to ice directly",
+       "cools to liquid"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Dissolving salt in water forms",
+      "o": [
+       "compound new",
+       "suspension always",
+       "gas",
+       "solution"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mixture of sand and water separated by",
+      "o": [
+       "distillation",
+       "magnet",
+       "filtration / settling",
+       "evaporation of sand"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Compare solid liquid gas properties.",
+     "Explain changes of state with examples."
+    ]
+   },
+   "Force and Motion": {
+    "mcqs": [
+     {
+      "q": "Push or pull is called",
+      "o": [
+       "energy",
+       "speed",
+       "mass",
+       "force"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Force can change object's speed, direction or",
+      "o": [
+       "mass",
+       "shape",
+       "temperature always",
+       "colour"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Gravity pulls objects toward",
+      "o": [
+       "Moon only",
+       "sky",
+       "Earth",
+       "Sun only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Friction opposes",
+      "o": [
+       "light",
+       "magnetism",
+       "motion",
+       "gravity"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Smooth surface has less",
+      "o": [
+       "friction",
+       "gravity",
+       "mass",
+       "weight"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Speed = distance /",
+      "o": [
+       "time",
+       "area",
+       "mass",
+       "force"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Object moving 60 km in 2 hours speed is",
+      "o": [
+       "120 km/h",
+       "0.03 km/h",
+       "30 km/h",
+       "62 km/h"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Balanced forces cause no change in",
+      "o": [
+       "motion",
+       "shape always",
+       "temperature",
+       "mass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Unbalanced force causes",
+      "o": [
+       "rest always",
+       "no effect",
+       "mass change",
+       "acceleration / change in motion"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Simple machine lever helps lift load with less",
+      "o": [
+       "effort",
+       "energy created",
+       "distance always",
+       "mass"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain effects of force with examples.",
+     "Explain friction advantages and disadvantages."
+    ]
+   },
+   "Light and Sound": {
+    "mcqs": [
+     {
+      "q": "Light travels in",
+      "o": [
+       "straight lines",
+       "zigzag always",
+       "circles",
+       "curves around corners"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Shadow forms when light is blocked by",
+      "o": [
+       "opaque object",
+       "water",
+       "mirror only",
+       "transparent glass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Transparent material allows light to",
+      "o": [
+       "reflect only",
+       "block fully",
+       "pass through clearly",
+       "scatter only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Mirror forms image by",
+      "o": [
+       "refraction",
+       "diffraction",
+       "absorption",
+       "reflection"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Refraction is bending of light when passing between",
+      "o": [
+       "mirrors",
+       "different media",
+       "sound",
+       "shadows"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Lens in magnifying glass is",
+      "o": [
+       "concave",
+       "flat",
+       "prism",
+       "convex"
+      ],
+      "a": 3
+     },
+     {
+      "q": "White light splits into colours by",
+      "o": [
+       "prism",
+       "lens only",
+       "shadow",
+       "mirror"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Rainbow colours order starts red orange yellow green blue indigo",
+      "o": [
+       "brown",
+       "pink",
+       "black",
+       "violet"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sound produced by",
+      "o": [
+       "light",
+       "vibrations",
+       "heat",
+       "magnetism"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sound needs medium and cannot travel through",
+      "o": [
+       "solid",
+       "air",
+       "water",
+       "vacuum"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain reflection and shadow formation.",
+     "Explain refraction with pencil in water example."
+    ]
+   },
+   "Electricity": {
+    "mcqs": [
+     {
+      "q": "Electric current flows in a closed",
+      "o": [
+       "circuit",
+       "battery only",
+       "open switch",
+       "insulator"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Battery provides",
+      "o": [
+       "magnetism",
+       "light",
+       "electrical energy / voltage",
+       "heat only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Conductor example is",
+      "o": [
+       "wood dry",
+       "rubber",
+       "copper wire",
+       "plastic"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Insulator example is",
+      "o": [
+       "aluminium",
+       "copper",
+       "iron",
+       "rubber / plastic"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Switch controls flow of",
+      "o": [
+       "current",
+       "light",
+       "electrons creation",
+       "voltage source"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bulb converts electrical energy to light and",
+      "o": [
+       "sound",
+       "kinetic",
+       "chemical",
+       "heat"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Series circuit: if one bulb fails, others",
+      "o": [
+       "go out",
+       "stay on",
+       "brighter",
+       "dim only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Parallel circuit bulbs each get full",
+      "o": [
+       "voltage",
+       "current same as series total",
+       "no energy",
+       "resistance zero"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fuse protects circuit by melting when current is",
+      "o": [
+       "normal",
+       "zero",
+       "too low",
+       "too high"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Earth wire provides safety path for",
+      "o": [
+       "fault current",
+       "heat",
+       "light",
+       "normal current"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Draw simple series and parallel circuits.",
+     "Compare conductors and insulators."
+    ]
+   },
+   "Earth and Space": {
+    "mcqs": [
+     {
+      "q": "Earth rotates on its axis causing",
+      "o": [
+       "day and night",
+       "tides main",
+       "year",
+       "seasons"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Earth revolution around Sun takes about",
+      "o": [
+       "12 hours",
+       "365 days",
+       "30 days",
+       "24 hours"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Seasons caused by Earth's axis",
+      "o": [
+       "tilt",
+       "distance change main",
+       "rotation speed",
+       "Moon"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Moon phases due to changing view of sunlit part as Moon",
+      "o": [
+       "changes shape",
+       "eclipses daily",
+       "rotates Sun",
+       "orbits Earth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Solar eclipse occurs when Moon blocks",
+      "o": [
+       "Moonlight",
+       "Earthlight",
+       "Sunlight to Earth",
+       "starlight"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Lunar eclipse occurs when Earth shadow falls on",
+      "o": [
+       "Moon",
+       "Sun",
+       "Mars",
+       "Venus"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Planet closest to Sun is",
+      "o": [
+       "Mercury",
+       "Venus",
+       "Earth",
+       "Mars"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Largest planet is",
+      "o": [
+       "Jupiter",
+       "Earth",
+       "Saturn",
+       "Neptune"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Red planet is",
+      "o": [
+       "Jupiter",
+       "Mars",
+       "Venus",
+       "Mercury"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Star at centre of solar system is",
+      "o": [
+       "Polaris",
+       "Sirius",
+       "Sun",
+       "Moon"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain day night and seasons.",
+     "Describe solar and lunar eclipses."
+    ]
+   },
+   "Environment": {
+    "mcqs": [
+     {
+      "q": "Environment includes living and non-living",
+      "o": [
+       "only plants",
+       "surroundings",
+       "only air",
+       "only animals"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pollution is harmful substances in",
+      "o": [
+       "food only",
+       "air only",
+       "water only",
+       "environment"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Air pollution caused by smoke and vehicle",
+      "o": [
+       "oxygen",
+       "wind",
+       "rain",
+       "exhaust gases"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Water pollution caused by sewage and industrial",
+      "o": [
+       "rain",
+       "plants",
+       "fish",
+       "waste"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Plastic waste problem because it does not",
+      "o": [
+       "biodegrade easily",
+       "break into pieces",
+       "float",
+       "melt"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Reduce reuse recycle helps conserve",
+      "o": [
+       "waste",
+       "energy use increase",
+       "resources",
+       "pollution"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Trees help clean air by absorbing",
+      "o": [
+       "carbon dioxide",
+       "oxygen",
+       "smoke particles only",
+       "nitrogen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Deforestation leads to soil erosion and loss of",
+      "o": [
+       "oxygen increase",
+       "rain increase always",
+       "biodiversity increase",
+       "habitats"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Greenhouse gases trap",
+      "o": [
+       "light only",
+       "heat in atmosphere",
+       "rain",
+       "sound"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Acid rain formed from sulfur dioxide and nitrogen oxides with",
+      "o": [
+       "rain water",
+       "dust",
+       "oxygen",
+       "sea salt"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain types of pollution and prevention.",
+     "Explain 3Rs reduce reuse recycle."
+    ]
+   },
+   "Health and Disease": {
+    "mcqs": [
+     {
+      "q": "Balanced diet helps body stay",
+      "o": [
+       "healthy and grow",
+       "tired",
+       "weak",
+       "sick"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Exercise strengthens muscles and",
+      "o": [
+       "hair",
+       "bones only",
+       "heart",
+       "teeth"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Germs include bacteria and",
+      "o": [
+       "worms only",
+       "insects",
+       "viruses",
+       "plants"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Disease spread by coughing droplets is",
+      "o": [
+       "anaemia",
+       "flu / common cold",
+       "rickets",
+       "diabetes"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mosquito spreads",
+      "o": [
+       "malaria / dengue",
+       "flu",
+       "cholera",
+       "typhoid"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Contaminated water spreads",
+      "o": [
+       "flu",
+       "measles",
+       "malaria",
+       "cholera / diarrhoea"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Washing hands with soap prevents spread of",
+      "o": [
+       "germs",
+       "oxygen",
+       "vitamins",
+       "food"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Vaccination protects by building",
+      "o": [
+       "muscles",
+       "blood",
+       "immunity",
+       "bones"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Antibiotics kill",
+      "o": [
+       "all germs",
+       "bacteria",
+       "fungi always",
+       "viruses"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Fever is rise in body",
+      "o": [
+       "mass",
+       "temperature",
+       "height",
+       "pressure only"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain ways diseases spread and prevention.",
+     "Importance of vaccination and hygiene."
+    ]
+   },
+   "Technology in Daily Life": {
+    "mcqs": [
+     {
+      "q": "Computer input device is",
+      "o": [
+       "speaker",
+       "keyboard / mouse",
+       "monitor",
+       "printer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Computer output device is",
+      "o": [
+       "scanner",
+       "monitor / printer",
+       "mouse",
+       "keyboard"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Internet connects computers worldwide for sharing",
+      "o": [
+       "water",
+       "electricity",
+       "information",
+       "food"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Mobile phone communicates using",
+      "o": [
+       "light only",
+       "radio waves / network",
+       "sound only through wire",
+       "gravity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Refrigerator keeps food cold to slow",
+      "o": [
+       "cooking",
+       "bacterial growth",
+       "drying",
+       "freezing always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Washing machine uses motor to rotate",
+      "o": [
+       "soap",
+       "clothes colour",
+       "water only",
+       "drum"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Microwave oven heats food using",
+      "o": [
+       "microwaves",
+       "steam only",
+       "sunlight",
+       "fire"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Solar panel converts sunlight to",
+      "o": [
+       "electricity",
+       "chemical",
+       "heat only",
+       "sound"
+      ],
+      "a": 0
+     },
+     {
+      "q": "ATM allows withdrawing",
+      "o": [
+       "cash from bank account",
+       "medicine",
+       "tickets only",
+       "food"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Barcode scanner reads product",
+      "o": [
+       "weight",
+       "taste",
+       "price / information",
+       "colour"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Give uses of technology in home school hospital.",
+     "Explain input output devices of computer."
+    ]
+   }
+  }
+ },
+ "10": {
+  "Physics": {
+   "Physical Quantities and Measurements": {
+    "mcqs": [
+     {
+      "q": "Dimensions of velocity are",
+      "o": [
+       "[L T^-1]",
+       "[M T^-1]",
+       "[L^2 T^-1]",
+       "[M L T^-2]"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A vernier caliper reading is 2.35 cm; this equals",
+      "o": [
+       "2.35 mm",
+       "235 mm",
+       "0.235 mm",
+       "23.5 mm"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which is a derived SI unit?",
+      "o": [
+       "ampere",
+       "second",
+       "metre",
+       "newton"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Significant figures in 0.00450 are",
+      "o": [
+       "5",
+       "3",
+       "2",
+       "6"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Random errors can be reduced by",
+      "o": [
+       "taking repeated readings and averaging",
+       "using a longer ruler",
+       "rounding to zero",
+       "changing units"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Zero error of an instrument is a type of",
+      "o": [
+       "human reaction",
+       "parallax only",
+       "random error",
+       "systematic error"
+      ],
+      "a": 3
+     },
+     {
+      "q": "1 micrometre equals",
+      "o": [
+       "10^6 m",
+       "10^-9 m",
+       "10^-3 m",
+       "10^-6 m"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which quantity has unit kg m s^-1?",
+      "o": [
+       "force",
+       "energy",
+       "pressure",
+       "momentum"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Parallax error occurs when",
+      "o": [
+       "unit is SI",
+       "eye is not perpendicular to scale",
+       "reading is repeated",
+       "instrument is too long"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Density 800 kg/m^3 in g/cm^3 is",
+      "o": [
+       "80",
+       "0.8",
+       "8",
+       "0.08"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain least count and zero error of a vernier caliper.",
+     "Convert 72 km/h into m/s and explain significant figures."
+    ]
+   },
+   "Kinematics": {
+    "mcqs": [
+     {
+      "q": "Using v=u+at, u=5, a=2, t=3 gives v=",
+      "o": [
+       "11 m/s",
+       "30 m/s",
+       "10 m/s",
+       "16 m/s"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Using s=ut+1/2at^2, u=0,a=10,t=2 gives s=",
+      "o": [
+       "10 m",
+       "5 m",
+       "40 m",
+       "20 m"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A train decelerates from 30 to 10 m/s in 5 s; acceleration is",
+      "o": [
+       "-4 m/s^2",
+       "4 m/s^2",
+       "8 m/s^2",
+       "-20 m/s^2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Slope of velocity-time graph gives",
+      "o": [
+       "jerk only",
+       "distance",
+       "acceleration",
+       "displacement"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Projectile horizontal component of velocity (neglect air) is",
+      "o": [
+       "constant",
+       "increasing",
+       "zero",
+       "decreasing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Range of projectile is maximum at angle",
+      "o": [
+       "30 degrees",
+       "60 degrees",
+       "90 degrees",
+       "45 degrees"
+      ],
+      "a": 3
+     },
+     {
+      "q": "v^2-u^2 equals",
+      "o": [
+       "ut",
+       "at",
+       "1/2at^2",
+       "2as"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Circular motion at constant speed has acceleration because",
+      "o": [
+       "direction of velocity changes",
+       "mass changes",
+       "radius is zero",
+       "speed increases"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A stone dropped from rest falls 45 m (g=10); time taken is",
+      "o": [
+       "1.5 s",
+       "4.5 s",
+       "9 s",
+       "3 s"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Relative velocity of two cars moving same direction 20 and 12 m/s is",
+      "o": [
+       "32 m/s",
+       "240 m/s",
+       "0 m/s",
+       "8 m/s"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain projectile motion and why horizontal velocity remains constant.",
+     "A car accelerates from 10 to 30 m/s in 4 s; find acceleration and distance."
+    ]
+   },
+   "Dynamics": {
+    "mcqs": [
+     {
+      "q": "A 2 kg body moving 3 m/s has momentum",
+      "o": [
+       "6 kg m/s",
+       "9 kg m/s",
+       "1.5 kg m/s",
+       "5 kg m/s"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Net force zero means acceleration is",
+      "o": [
+       "zero",
+       "equal to g",
+       "maximum",
+       "infinite"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Coefficient of friction is ratio of",
+      "o": [
+       "mass to weight",
+       "force to area",
+       "friction force to normal reaction",
+       "velocity to time"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Centripetal force for circular motion acts",
+      "o": [
+       "tangentially",
+       "downward always",
+       "towards centre",
+       "outward"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Law of conservation of momentum applies when",
+      "o": [
+       "no external net force acts",
+       "mass changes",
+       "velocity is zero",
+       "friction is maximum"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A gun recoils because of",
+      "o": [
+       "friction",
+       "air pressure",
+       "conservation of momentum",
+       "gravity"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Elastic collision conserves both momentum and",
+      "o": [
+       "kinetic energy",
+       "mass loss",
+       "temperature",
+       "potential energy only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Force 20 N acts 0.5 s; impulse is",
+      "o": [
+       "10 N s",
+       "20.5 N s",
+       "0.025 N s",
+       "40 N s"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Tension in a rope pulling with 50 N at both ends (massless rope) is",
+      "o": [
+       "0 N",
+       "50 N",
+       "25 N",
+       "100 N"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Limiting friction is generally greater than",
+      "o": [
+       "normal force",
+       "weight always",
+       "applied force always",
+       "kinetic friction"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain conservation of momentum in a collision.",
+     "Discuss advantages and disadvantages of friction."
+    ]
+   },
+   "Turning Effects of Force": {
+    "mcqs": [
+     {
+      "q": "Torque is maximum when force is applied",
+      "o": [
+       "parallel to arm",
+       "downward always",
+       "at pivot",
+       "perpendicular to lever arm"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A door handle is placed far from hinges to increase",
+      "o": [
+       "friction",
+       "mass of door",
+       "turning effect",
+       "inertia"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Resultant of two parallel forces 30 N and 20 N same direction is",
+      "o": [
+       "10 N",
+       "1.5 N",
+       "600 N",
+       "50 N"
+      ],
+      "a": 3
+     },
+     {
+      "q": "For a uniform rod, centre of gravity lies at",
+      "o": [
+       "its midpoint",
+       "quarter length",
+       "outside rod",
+       "one end"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Neutral equilibrium example is",
+      "o": [
+       "ball on flat surface",
+       "book on edge",
+       "cone on tip",
+       "cone on base"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Moment arm is perpendicular distance from pivot to",
+      "o": [
+       "applied mass",
+       "ground",
+       "line of action of force",
+       "centre of mass only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "If force doubles and distance halves, torque",
+      "o": [
+       "quadruples",
+       "halves",
+       "doubles",
+       "remains same"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A balance beam with 2 kg at 0.3 m balances 3 kg at",
+      "o": [
+       "0.1 m",
+       "0.2 m",
+       "0.6 m",
+       "0.45 m"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Unstable equilibrium: slight displacement makes centre of gravity",
+      "o": [
+       "rise",
+       "lower",
+       "disappear",
+       "unchanged"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Vector nature: torque direction is given by",
+      "o": [
+       "Ohm law",
+       "left-hand rule for motors only",
+       "Fleming rule",
+       "right-hand rule"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Why is a long spanner easier to use? Explain with torque.",
+     "Find centre of gravity of an irregular lamina experimentally."
+    ]
+   },
+   "Work, Energy and Power": {
+    "mcqs": [
+     {
+      "q": "Mass 2 kg speed 4 m/s; kinetic energy is",
+      "o": [
+       "4 J",
+       "16 J",
+       "32 J",
+       "8 J"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Efficiency = useful output / total input x",
+      "o": [
+       "10%",
+       "1000%",
+       "100%",
+       "1%"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Machine power 500 W for 10 s does work",
+      "o": [
+       "510 J",
+       "50 J",
+       "0.02 J",
+       "5000 J"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which of these energy sources is renewable?",
+      "o": [
+       "coal",
+       "petrol",
+       "solar",
+       "natural gas"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In hydroelectric plant, water potential energy converts to",
+      "o": [
+       "kinetic then electrical",
+       "sound only",
+       "nuclear",
+       "chemical"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Work done by gravity on object moving horizontally is",
+      "o": [
+       "mgh",
+       "negative always",
+       "maximum",
+       "zero"
+      ],
+      "a": 3
+     },
+     {
+      "q": "If speed doubles, kinetic energy becomes",
+      "o": [
+       "four times",
+       "double",
+       "half",
+       "same"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Power of engine doing 6000 J in 30 s is",
+      "o": [
+       "200 W",
+       "30 W",
+       "180000 W",
+       "600 W"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fossil fuel energy originally comes from",
+      "o": [
+       "wind",
+       "Sun (ancient plants)",
+       "Moon",
+       "Earth core only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A stretched spring stores",
+      "o": [
+       "chemical energy",
+       "kinetic energy",
+       "elastic potential energy",
+       "thermal only"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Compare renewable and non-renewable energy sources.",
+     "A 50 kg boy climbs 5 m in 10 s; find work and power (g=10)."
+    ]
+   },
+   "Mechanical Properties of Matter": {
+    "mcqs": [
+     {
+      "q": "Object floats when its average density is",
+      "o": [
+       "infinite",
+       "equal to zero",
+       "less than fluid",
+       "greater than fluid"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Atmospheric pressure at sea level is about",
+      "o": [
+       "1 Pa",
+       "10 kPa",
+       "1000 kPa",
+       "101 kPa"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Pressure in liquid increases with",
+      "o": [
+       "colour",
+       "container shape only",
+       "surface area only",
+       "depth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Force 100 N on area 2 m^2 gives pressure",
+      "o": [
+       "102 Pa",
+       "200 Pa",
+       "50 Pa",
+       "0.02 Pa"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Young modulus = stress /",
+      "o": [
+       "extension",
+       "strain",
+       "area",
+       "force"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Stress unit is same as",
+      "o": [
+       "pressure (Pa)",
+       "power",
+       "density",
+       "energy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Strain has",
+      "o": [
+       "unit newton",
+       "no unit",
+       "unit metre",
+       "unit pascal"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Archimedes principle explains",
+      "o": [
+       "sound",
+       "floating and upthrust",
+       "thermal expansion",
+       "magnetism"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Barometer measures",
+      "o": [
+       "atmospheric pressure",
+       "wind speed",
+       "temperature",
+       "humidity"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Manometer measures",
+      "o": [
+       "electric current",
+       "liquid density only",
+       "gas pressure difference",
+       "mass"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "State Archimedes principle and condition for floating.",
+     "Explain Pascal's law in hydraulic brakes."
+    ]
+   },
+   "Thermal Properties of Matter": {
+    "mcqs": [
+     {
+      "q": "Black dull surfaces are good",
+      "o": [
+       "conductors",
+       "absorbers and emitters of radiation",
+       "reflectors",
+       "insulators always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Thermal expansion of solids is generally",
+      "o": [
+       "less than gases",
+       "zero",
+       "negative always",
+       "more than gases"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bimetallic strip bends on heating because metals have different",
+      "o": [
+       "colours",
+       "expansion rates",
+       "masses",
+       "melting points only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Heat needed: Q = m c delta T; c is",
+      "o": [
+       "specific heat capacity",
+       "conductivity",
+       "density",
+       "latent heat"
+      ],
+      "a": 0
+     },
+     {
+      "q": "2 kg water heated 10 C (c=4200) needs heat",
+      "o": [
+       "2100 J",
+       "42000 J",
+       "8400 J",
+       "84000 J"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Evaporation causes",
+      "o": [
+       "freezing",
+       "cooling",
+       "condensation",
+       "heating"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Greenhouse effect is trapping of",
+      "o": [
+       "ultraviolet only",
+       "visible only",
+       "sound",
+       "infrared radiation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Thermometer liquid expands with temperature due to",
+      "o": [
+       "radiation",
+       "latent heat",
+       "conduction",
+       "thermal expansion"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Anomalous expansion of water is maximum density at",
+      "o": [
+       "0 C",
+       "100 C",
+       "-4 C",
+       "4 C"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Insulator example for heat is",
+      "o": [
+       "foam / fibreglass",
+       "iron",
+       "copper",
+       "aluminium"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Define specific heat capacity and latent heat.",
+     "Why are cooking pots metal with plastic handles?"
+    ]
+   },
+   "Magnetism": {
+    "mcqs": [
+     {
+      "q": "Unit of magnetic flux density is",
+      "o": [
+       "tesla",
+       "weber only",
+       "ampere",
+       "volt"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Magnetic flux unit is",
+      "o": [
+       "weber",
+       "tesla",
+       "henry",
+       "ohm"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Cutting a bar magnet gives",
+      "o": [
+       "only south pole",
+       "two magnets each with N and S",
+       "only north pole",
+       "non-magnetic pieces"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Magnetic shielding uses",
+      "o": [
+       "plastic box",
+       "glass",
+       "soft iron enclosure",
+       "wood"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Relay uses electromagnet to",
+      "o": [
+       "store charge",
+       "switch a circuit",
+       "generate heat",
+       "measure temperature"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Permanent magnet material is",
+      "o": [
+       "aluminium",
+       "steel / alnico",
+       "copper",
+       "soft iron"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Field lines never",
+      "o": [
+       "form loops",
+       "go pole to pole",
+       "show direction",
+       "cross each other"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Current-carrying wire produces",
+      "o": [
+       "sound",
+       "gravity",
+       "only electric field",
+       "magnetic field around it"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Right-hand grip rule gives direction of",
+      "o": [
+       "force on charge",
+       "current in generator",
+       "magnetic field around wire",
+       "induced emf only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Magnetic levitation trains use",
+      "o": [
+       "repulsion / electromagnetic forces",
+       "friction",
+       "gravity only",
+       "steam"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain working of an electric bell / relay.",
+     "Compare permanent magnet and electromagnet."
+    ]
+   },
+   "Nature of Science": {
+    "mcqs": [
+     {
+      "q": "Model in science is used to",
+      "o": [
+       "prove opinion",
+       "avoid data",
+       "represent and predict phenomena",
+       "replace all experiments"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Peer review helps ensure research is",
+      "o": [
+       "always correct",
+       "secret",
+       "unpublished",
+       "checked by experts"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Data table should include",
+      "o": [
+       "only numbers no units",
+       "drawings only",
+       "opinions",
+       "units and clear headings"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Graph axes should be labelled with",
+      "o": [
+       "colours",
+       "title only",
+       "only numbers",
+       "quantity and unit"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Anomalous result should be",
+      "o": [
+       "ignored without note",
+       "investigated / repeated",
+       "changed to fit",
+       "hidden always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Technology is application of science to",
+      "o": [
+       "make theories",
+       "replace laws",
+       "solve practical problems",
+       "avoid experiments"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ethics in science includes",
+      "o": [
+       "plagiarism",
+       "fabricating results",
+       "honest reporting of data",
+       "hiding risks"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Measurement uncertainty means",
+      "o": [
+       "no error",
+       "exact value known",
+       "wrong unit",
+       "range within which true value lies"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Control group is used for",
+      "o": [
+       "conclusion",
+       "measuring only",
+       "changing variable",
+       "comparison"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Conclusion must be based on",
+      "o": [
+       "evidence from results",
+       "prior opinion",
+       "textbook only",
+       "majority vote"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Design a fair test to investigate pendulum period.",
+     "Why are repeat readings and peer review important?"
+    ]
+   }
+  },
+  "Chemistry": {
+   "Introduction to Chemistry": {
+    "mcqs": [
+     {
+      "q": "Chemical formula of carbon dioxide is",
+      "o": [
+       "CaO",
+       "C2O",
+       "CO",
+       "CO2"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Branch studying carbon compounds is",
+      "o": [
+       "physical chemistry",
+       "analytical only",
+       "organic chemistry",
+       "geochemistry only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Safety symbol skull and crossbones means",
+      "o": [
+       "toxic",
+       "corrosive",
+       "flammable",
+       "explosive only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pipette is used to measure",
+      "o": [
+       "temperature",
+       "accurate fixed volume of liquid",
+       "mass",
+       "gas pressure"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Burette is used in",
+      "o": [
+       "titration",
+       "distillation",
+       "filtration",
+       "crystallisation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Filtration separates insoluble solid from",
+      "o": [
+       "gas only",
+       "solution solute",
+       "another solid powder",
+       "liquid"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Distillation separates liquids by different",
+      "o": [
+       "particle sizes",
+       "colours",
+       "boiling points",
+       "densities only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Chromatography separates substances by different",
+      "o": [
+       "solubility / movement in solvent",
+       "melting points only",
+       "magnetism",
+       "density only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Evaporation is used to obtain dissolved",
+      "o": [
+       "gas from liquid",
+       "metal from ore",
+       "liquid from solid",
+       "solid from solution"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Hazard: corrosive substance can",
+      "o": [
+       "only stain",
+       "freeze",
+       "destroy skin / materials",
+       "make magnetic"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain filtration, evaporation and distillation uses.",
+     "State laboratory safety rules and hazard symbols."
+    ]
+   },
+   "Atomic Structure": {
+    "mcqs": [
+     {
+      "q": "Carbon-14 has neutrons",
+      "o": [
+       "6",
+       "8",
+       "14",
+       "20"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sodium atom 11 protons; Na+ electrons are",
+      "o": [
+       "12",
+       "23",
+       "10",
+       "11"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Rutherford experiment suggested atom has",
+      "o": [
+       "no empty space",
+       "solid sphere",
+       "small dense nucleus",
+       "electrons in nucleus"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Bohr model places electrons in",
+      "o": [
+       "nucleus",
+       "random cloud only",
+       "orbits inside protons",
+       "fixed energy shells"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Relative atomic mass is weighted average of",
+      "o": [
+       "molecules",
+       "isotopes",
+       "ions",
+       "protons"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Neutron relative mass is about",
+      "o": [
+       "1",
+       "1/1836",
+       "1836",
+       "0"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Magnesium (12) configuration is",
+      "o": [
+       "12",
+       "2,8,2",
+       "2,6,4",
+       "2,8,8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Valence electrons are in",
+      "o": [
+       "nucleus",
+       "first shell always",
+       "outermost shell",
+       "inner shell only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Alpha particle is helium nucleus with charge",
+      "o": [
+       "2+",
+       "1-",
+       "neutral",
+       "1+"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Radioactive decay is",
+      "o": [
+       "dissolving",
+       "chemical burning",
+       "melting",
+       "spontaneous nuclear change"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write electronic configurations of Na, Mg, Cl and explain ions.",
+     "Summarise Rutherford gold foil experiment conclusions."
+    ]
+   },
+   "Periodic Table": {
+    "mcqs": [
+     {
+      "q": "Metallic character increases",
+      "o": [
+       "with atomic number in period",
+       "down a group",
+       "across period left to right",
+       "in noble gases"
+      ],
+      "a": 1
+     },
+     {
+      "q": "First element in periodic table is",
+      "o": [
+       "hydrogen",
+       "helium",
+       "lithium",
+       "oxygen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Modern periodic law arranges by increasing",
+      "o": [
+       "melting point",
+       "atomic number",
+       "atomic mass only",
+       "density"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Chlorine and bromine both form salts with sodium because same",
+      "o": [
+       "period",
+       "group",
+       "mass",
+       "shell number"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Calcium is in group",
+      "o": [
+       "18",
+       "1",
+       "2",
+       "17"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ionisation energy generally increases across period due to",
+      "o": [
+       "more shells",
+       "greater nuclear attraction",
+       "larger radius",
+       "less protons"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Electronegativity is ability to attract",
+      "o": [
+       "ions in solution",
+       "protons",
+       "bonding electrons",
+       "neutrons"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Most electronegative element is",
+      "o": [
+       "sodium",
+       "oxygen",
+       "chlorine",
+       "fluorine"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Block of sodium is",
+      "o": [
+       "d-block",
+       "f-block",
+       "p-block",
+       "s-block"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Lanthanides belong to",
+      "o": [
+       "d-block only",
+       "s-block",
+       "p-block",
+       "f-block"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Compare metals and non-metals in periodic table position.",
+     "Explain ionisation energy trend across a period."
+    ]
+   },
+   "Chemical Bonding": {
+    "mcqs": [
+     {
+      "q": "Formula of magnesium oxide is",
+      "o": [
+       "MgO2",
+       "Mg2O2",
+       "MgO",
+       "Mg2O"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Calcium chloride formula is",
+      "o": [
+       "Ca2Cl",
+       "CaCl",
+       "CaCl2",
+       "CaCl3"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Double covalent bond shares",
+      "o": [
+       "one pair",
+       "two pairs of electrons",
+       "three pairs",
+       "no electrons"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Nitrogen molecule N2 has",
+      "o": [
+       "double bond",
+       "triple bond",
+       "single bond",
+       "ionic bond"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Polar covalent bond results from unequal",
+      "o": [
+       "shells",
+       "electronegativity",
+       "neutrons",
+       "mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Giant ionic compounds conduct electricity when",
+      "o": [
+       "frozen",
+       "solid",
+       "molten or aqueous",
+       "powder dry"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allotropes of carbon include",
+      "o": [
+       "CO and CO2",
+       "methane and ethane",
+       "carbonate and oxide",
+       "diamond and graphite"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Dative (coordinate) bond: both electrons from",
+      "o": [
+       "nucleus",
+       "each atom one",
+       "one atom",
+       "anion only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Bond energy is energy needed to",
+      "o": [
+       "form atom",
+       "break one mole of bonds",
+       "melt solid",
+       "dissolve salt"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Intermolecular forces in iodine solid are",
+      "o": [
+       "metallic",
+       "van der Waals",
+       "ionic",
+       "hydrogen strong"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Draw dot-cross diagrams for NaCl and H2O.",
+     "Why do ionic compounds conduct when molten but not solid?"
+    ]
+   },
+   "Stoichiometry": {
+    "mcqs": [
+     {
+      "q": "2H2 + O2 -> 2H2O; mole ratio H2:O2 is",
+      "o": [
+       "1:1",
+       "1:2",
+       "2:1",
+       "2:2"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Molar mass of CO2 is",
+      "o": [
+       "44 g/mol",
+       "28 g/mol",
+       "12 g/mol",
+       "32 g/mol"
+      ],
+      "a": 0
+     },
+     {
+      "q": "0.5 mol NaCl mass (Mr58.5) is",
+      "o": [
+       "5.85 g",
+       "58.5 g",
+       "29.25 g",
+       "117 g"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Concentration mol/dm3 = moles /",
+      "o": [
+       "area",
+       "volume in dm3",
+       "time",
+       "mass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "25 cm3 equals in dm3",
+      "o": [
+       "0.25",
+       "2.5",
+       "250",
+       "0.025"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Atom economy high means less",
+      "o": [
+       "waste by-products",
+       "product formed",
+       "reactant used",
+       "energy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Percentage yield = actual / theoretical x",
+      "o": [
+       "100",
+       "10",
+       "1",
+       "1000"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Relative formula mass of CaCO3 is",
+      "o": [
+       "116",
+       "84",
+       "100",
+       "68"
+      ],
+      "a": 2
+     },
+     {
+      "q": "3.01 x10^23 molecules is",
+      "o": [
+       "0.5 mol",
+       "6 mol",
+       "2 mol",
+       "1 mol"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Gas volume 11.2 dm3 at STP is",
+      "o": [
+       "0.5 mol",
+       "22.4 mol",
+       "1 mol",
+       "2 mol"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain limiting reactant and percentage yield.",
+     "Find concentration when 0.2 mol dissolved in 500 cm3."
+    ]
+   },
+   "States of Matter": {
+    "mcqs": [
+     {
+      "q": "Evaporation occurs at surface at any temperature below",
+      "o": [
+       "melting point",
+       "freezing point",
+       "absolute zero",
+       "boiling point"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Brownian motion evidences",
+      "o": [
+       "magnetism",
+       "gravity",
+       "particles in random motion",
+       "chemical bonds"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Liquid has definite volume but takes shape of",
+      "o": [
+       "its own fixed shape",
+       "container",
+       "gas",
+       "solid"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Plasma is ionised gas found in",
+      "o": [
+       "ice",
+       "wood",
+       "Sun / lightning",
+       "salt"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Pressure of gas due to particle collisions with",
+      "o": [
+       "container walls",
+       "gravity",
+       "liquid",
+       "each other only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If volume halves at constant T, pressure",
+      "o": [
+       "halves",
+       "quadruples always",
+       "doubles",
+       "same"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Rate of diffusion is faster for gas with lower",
+      "o": [
+       "temperature low",
+       "density high",
+       "mass high",
+       "relative molecular mass"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Melting requires breaking / weakening",
+      "o": [
+       "electrons",
+       "atoms",
+       "protons",
+       "interparticle forces"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Heating curve plateau indicates",
+      "o": [
+       "temperature rising",
+       "no heat absorbed",
+       "change of state",
+       "cooling"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ideal gas equation is",
+      "o": [
+       "pV=nRT",
+       "p=V/T",
+       "pT=nV",
+       "V=n/p only"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain diffusion and Brownian motion.",
+     "Use kinetic theory to explain gas pressure."
+    ]
+   },
+   "Solutions": {
+    "mcqs": [
+     {
+      "q": "Suspension particles can be separated by",
+      "o": [
+       "filtration",
+       "chromatography",
+       "evaporation",
+       "distillation only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Colloid example is",
+      "o": [
+       "milk",
+       "salt solution",
+       "copper sulfate solution",
+       "air"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Tyndall effect is scattering of",
+      "o": [
+       "sound",
+       "light by colloid particles",
+       "electrons",
+       "heat"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Miscible liquids",
+      "o": [
+       "react violently",
+       "freeze",
+       "form layers",
+       "mix completely"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Insoluble salt example is",
+      "o": [
+       "barium sulfate",
+       "ammonium chloride",
+       "potassium nitrate",
+       "sodium chloride"
+      ],
+      "a": 0
+     },
+     {
+      "q": "All nitrates are generally",
+      "o": [
+       "metals",
+       "insoluble",
+       "gases",
+       "soluble"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Hard water contains dissolved",
+      "o": [
+       "oxygen only",
+       "calcium / magnesium ions",
+       "sodium only",
+       "sand"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Water of crystallisation is water",
+      "o": [
+       "chemically combined in crystal",
+       "as steam",
+       "on surface",
+       "in solvent"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Anhydrous copper sulfate is",
+      "o": [
+       "black",
+       "white",
+       "green",
+       "blue"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Hydrated copper sulfate colour is",
+      "o": [
+       "blue",
+       "yellow",
+       "white",
+       "red"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Calculate concentration in g/dm3 and mol/dm3.",
+     "Distinguish solution colloid and suspension."
+    ]
+   },
+   "Acids, Bases and Salts": {
+    "mcqs": [
+     {
+      "q": "Insoluble base example is",
+      "o": [
+       "ammonia solution",
+       "sodium hydroxide",
+       "potassium hydroxide",
+       "copper oxide"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ammonia solution is",
+      "o": [
+       "alkaline",
+       "strong acid",
+       "acidic",
+       "neutral"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Salt preparation by titration used for soluble salts of",
+      "o": [
+       "copper only",
+       "lead",
+       "barium",
+       "sodium potassium ammonium"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Excess insoluble reactant removed by",
+      "o": [
+       "filtration",
+       "distillation",
+       "chromatography",
+       "evaporation"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Limewater turns milky with",
+      "o": [
+       "nitrogen",
+       "carbon dioxide",
+       "oxygen",
+       "hydrogen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Test for hydrogen gas: lighted splint gives",
+      "o": [
+       "pop sound",
+       "turns limewater milky",
+       "bleaches litmus",
+       "relights"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Oxide of non-metal is usually",
+      "o": [
+       "basic",
+       "neutral always",
+       "acidic",
+       "amphoteric always"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Amphoteric oxide reacts with both",
+      "o": [
+       "acid and alkali",
+       "oxygen",
+       "water only",
+       "metals"
+      ],
+      "a": 0
+     },
+     {
+      "q": "pH meter gives more accurate pH than",
+      "o": [
+       "taste",
+       "smell",
+       "litmus only",
+       "indicator colour"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Acid rain mainly due to sulfur dioxide and",
+      "o": [
+       "carbon monoxide only",
+       "hydrogen",
+       "nitrogen oxides",
+       "oxygen"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe preparation of a pure soluble salt.",
+     "Explain neutralisation in treating acidic soil / indigestion."
+    ]
+   }
+  },
+  "Biology": {
+   "Introduction to Biology": {
+    "mcqs": [
+     {
+      "q": "Growth in multicellular organisms is increase in",
+      "o": [
+       "cell number and size",
+       "mass of dead cells",
+       "temperature",
+       "only water"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Excretion removes",
+      "o": [
+       "oxygen",
+       "sweat only as main",
+       "metabolic waste",
+       "undigested food only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sensitivity is ability to respond to",
+      "o": [
+       "gravity only",
+       "light only",
+       "stimuli",
+       "food"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Taxonomy deals with",
+      "o": [
+       "fossils only",
+       "classification of organisms",
+       "cells",
+       "diseases"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Largest classification group is",
+      "o": [
+       "species",
+       "family",
+       "kingdom / domain",
+       "genus"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hypothesis in biology must be",
+      "o": [
+       "untestable",
+       "final law",
+       "testable",
+       "opinion"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Control in experiment is for",
+      "o": [
+       "conclusion",
+       "measuring result",
+       "comparison",
+       "changing variable"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Biodiversity means variety of",
+      "o": [
+       "climates",
+       "rocks",
+       "living organisms",
+       "soils only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Genetics studies",
+      "o": [
+       "plants only",
+       "ecosystems",
+       "diseases only",
+       "heredity and variation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ecology studies interactions between organisms and",
+      "o": [
+       "organs",
+       "cells",
+       "genes",
+       "environment"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Why is classification important?",
+     "Describe scientific method in a biological investigation."
+    ]
+   },
+   "Cell Biology": {
+    "mcqs": [
+     {
+      "q": "Plant cell in pure water becomes",
+      "o": [
+       "burst usually",
+       "flaccid",
+       "plasmolysed",
+       "turgid"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Animal cell in concentrated salt solution",
+      "o": [
+       "becomes turgid",
+       "swells",
+       "photosynthesises",
+       "shrinks / crenates"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Enzymes are biological",
+      "o": [
+       "hormones",
+       "carbohydrates",
+       "vitamins",
+       "catalysts made of protein"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Enzyme active site shape is",
+      "o": [
+       "specific to substrate",
+       "changes permanently",
+       "random",
+       "same for all"
+      ],
+      "a": 0
+     },
+     {
+      "q": "High temperature denatures enzyme by changing",
+      "o": [
+       "pH only",
+       "substrate mass",
+       "active site shape",
+       "cell wall"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Optimum pH for pepsin is",
+      "o": [
+       "neutral 7",
+       "alkaline (~9)",
+       "acidic (~2)",
+       "14"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Mitosis produces",
+      "o": [
+       "haploid cells",
+       "gametes",
+       "four varied cells",
+       "two genetically identical cells"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Meiosis produces",
+      "o": [
+       "bacteria",
+       "haploid gametes with variation",
+       "identical body cells",
+       "diploid clones"
+      ],
+      "a": 1
+     },
+     {
+      "q": "DNA is located mainly in",
+      "o": [
+       "nucleus / chromosomes",
+       "cell wall",
+       "ribosome",
+       "vacuole"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Stem cells can",
+      "o": [
+       "only make blood",
+       "photosynthesise",
+       "divide and differentiate into specialised cells",
+       "not divide"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain enzyme action and factors affecting it.",
+     "Compare mitosis and meiosis."
+    ]
+   },
+   "Biodiversity": {
+    "mcqs": [
+     {
+      "q": "Conservation in natural habitat is",
+      "o": [
+       "seed bank only",
+       "in-situ conservation",
+       "ex-situ",
+       "captive breeding only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Seed bank is example of",
+      "o": [
+       "national park",
+       "ex-situ conservation",
+       "habitat restoration",
+       "in-situ"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Invasive species harms native species by",
+      "o": [
+       "pollination",
+       "increasing diversity always",
+       "seed dispersal only",
+       "competition / predation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Keystone species has",
+      "o": [
+       "disproportionately large ecosystem effect",
+       "most individuals",
+       "largest size",
+       "no predators"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Adaptation is feature helping organism",
+      "o": [
+       "avoid evolution",
+       "survive and reproduce",
+       "become extinct",
+       "change species instantly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Camouflage helps prey to",
+      "o": [
+       "find food",
+       "migrate",
+       "attract mates always",
+       "avoid predators"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Binomial nomenclature uses Latin to provide",
+      "o": [
+       "local names",
+       "common names",
+       "short names",
+       "universal scientific names"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Classification hierarchy from largest: kingdom phylum class order family genus",
+      "o": [
+       "species",
+       "variety",
+       "domain below genus",
+       "population"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Mammals are characterised by hair and",
+      "o": [
+       "gills",
+       "scales dry",
+       "feathers",
+       "mammary glands"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Amphibians typically have moist skin and life cycle in",
+      "o": [
+       "air",
+       "only sea",
+       "water and land",
+       "only desert"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Compare in-situ and ex-situ conservation.",
+     "Use a dichotomous key to identify organisms."
+    ]
+   },
+   "Bioenergetics": {
+    "mcqs": [
+     {
+      "q": "Aerobic respiration releases more energy than anaerobic because glucose is",
+      "o": [
+       "not used",
+       "partially oxidised",
+       "stored",
+       "completely oxidised"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Site of aerobic respiration is",
+      "o": [
+       "nucleus",
+       "mitochondrion",
+       "chloroplast",
+       "ribosome"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Leaf adaptation: broad flat surface to absorb",
+      "o": [
+       "oxygen",
+       "more light",
+       "more water",
+       "minerals"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Stomata allow exchange of",
+      "o": [
+       "starch",
+       "minerals",
+       "proteins",
+       "gases"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Guard cells control opening of",
+      "o": [
+       "root hairs",
+       "xylem",
+       "phloem",
+       "stomata"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Variegated leaf experiment shows chlorophyll needed for",
+      "o": [
+       "growth only",
+       "transpiration",
+       "photosynthesis / starch formation",
+       "respiration"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Oxygen released in photosynthesis comes from",
+      "o": [
+       "water",
+       "air",
+       "carbon dioxide",
+       "glucose"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Respiration is described as exothermic because it",
+      "o": [
+       "needs light",
+       "produces glucose",
+       "releases energy",
+       "absorbs energy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fermentation is anaerobic respiration in",
+      "o": [
+       "muscle only",
+       "lungs",
+       "plants only",
+       "yeast / microorganisms"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Rate of photosynthesis increases with CO2 until another factor becomes",
+      "o": [
+       "excess",
+       "zero",
+       "toxic always",
+       "limiting"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Compare aerobic and anaerobic respiration.",
+     "Describe leaf adaptations for photosynthesis."
+    ]
+   },
+   "Human Physiology": {
+    "mcqs": [
+     {
+      "q": "Urine formation involves filtration and",
+      "o": [
+       "digestion",
+       "photosynthesis",
+       "selective reabsorption",
+       "clotting"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Insulin is produced by",
+      "o": [
+       "thyroid",
+       "liver",
+       "kidney",
+       "pancreas"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Insulin lowers blood",
+      "o": [
+       "glucose",
+       "pressure only",
+       "oxygen",
+       "temperature"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Neuron carries",
+      "o": [
+       "electrical impulses",
+       "blood",
+       "hormones only",
+       "food"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Synapse is junction between",
+      "o": [
+       "blood vessels",
+       "two neurons",
+       "bones",
+       "muscles"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reflex arc involves receptor, sensory neuron, relay, motor neuron and",
+      "o": [
+       "effector",
+       "hormone",
+       "skin only",
+       "bone"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Biceps and triceps are",
+      "o": [
+       "involuntary",
+       "cardiac",
+       "same action",
+       "antagonistic muscles"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Largest organ of human body is",
+      "o": [
+       "lung",
+       "liver",
+       "heart",
+       "skin"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Liver produces",
+      "o": [
+       "saliva",
+       "urine",
+       "bile",
+       "insulin"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Double circulation means blood passes through heart",
+      "o": [
+       "twice per circuit",
+       "never",
+       "once",
+       "four times"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain kidney function and urine formation.",
+     "Compare nervous and hormonal coordination."
+    ]
+   },
+   "Nutrition": {
+    "mcqs": [
+     {
+      "q": "Lipase digests fats to fatty acids and",
+      "o": [
+       "maltose",
+       "amino acids",
+       "glycerol",
+       "glucose"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Bile emulsifies",
+      "o": [
+       "starch",
+       "vitamins",
+       "fats",
+       "proteins"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Villi in small intestine increase",
+      "o": [
+       "surface area for absorption",
+       "acid production",
+       "peristalsis",
+       "bile storage"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Peristalsis is muscular movement pushing food through",
+      "o": [
+       "alimentary canal",
+       "kidney",
+       "lungs",
+       "blood vessels"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Hydrochloric acid in stomach kills bacteria and provides optimum pH for",
+      "o": [
+       "amylase",
+       "trypsin",
+       "lipase",
+       "pepsin"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Benedict's test detects",
+      "o": [
+       "fat",
+       "starch",
+       "reducing sugars",
+       "protein"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Biuret test detects",
+      "o": [
+       "fat",
+       "glucose",
+       "protein",
+       "starch"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ethanol emulsion test detects",
+      "o": [
+       "protein",
+       "vitamin C",
+       "starch",
+       "fats / lipids"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Obesity increases risk of",
+      "o": [
+       "scurvy",
+       "type 2 diabetes / heart disease",
+       "rickets",
+       "anaemia only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Fibre prevents",
+      "o": [
+       "anaemia",
+       "goitre",
+       "constipation",
+       "rickets"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain absorption in small intestine villi.",
+     "Describe food tests for starch sugar protein fat."
+    ]
+   },
+   "Transport in Plants": {
+    "mcqs": [
+     {
+      "q": "Potometer measures rate of",
+      "o": [
+       "water uptake / transpiration",
+       "photosynthesis",
+       "respiration",
+       "growth"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Xylem vessels are dead cells with walls strengthened by",
+      "o": [
+       "cellulose only",
+       "lignin",
+       "protein",
+       "chitin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Phloem sieve tubes are living but lack",
+      "o": [
+       "companion cells",
+       "nucleus",
+       "membrane",
+       "cytoplasm"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Companion cells provide energy for",
+      "o": [
+       "phloem loading",
+       "xylem flow",
+       "root absorption",
+       "stomata opening only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Cohesion of water molecules helps pull water up due to",
+      "o": [
+       "hydrogen bonding",
+       "gravity",
+       "osmosis in leaf only",
+       "active transport in xylem"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wilting occurs when water loss exceeds",
+      "o": [
+       "water uptake",
+       "respiration",
+       "photosynthesis",
+       "mineral uptake"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Adaptation of xerophyte: thick cuticle reduces",
+      "o": [
+       "light absorption",
+       "water loss",
+       "growth",
+       "CO2 uptake"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sunken stomata in xerophytes trap",
+      "o": [
+       "heat",
+       "oxygen",
+       "CO2",
+       "moist air reducing transpiration"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Translocation moves sugars from source (leaf) to",
+      "o": [
+       "roots only",
+       "air",
+       "soil",
+       "sink (growing / storage parts)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ringing experiment removing phloem causes swelling above ring due to accumulation of",
+      "o": [
+       "sugars",
+       "water",
+       "oxygen",
+       "minerals"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Describe adaptations of xerophytes.",
+     "Explain translocation and source-sink concept."
+    ]
+   },
+   "Reproduction": {
+    "mcqs": [
+     {
+      "q": "Human male gamete is",
+      "o": [
+       "egg",
+       "zygote",
+       "sperm",
+       "embryo"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fertilisation in humans occurs in",
+      "o": [
+       "uterus",
+       "ovary",
+       "vagina",
+       "oviduct / fallopian tube"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Placenta allows exchange between mother and",
+      "o": [
+       "amniotic fluid only",
+       "foetus",
+       "father",
+       "uterus wall only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Menstrual cycle hormone causing ovulation surge is",
+      "o": [
+       "adrenaline",
+       "insulin",
+       "LH",
+       "thyroxine"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Testosterone produced in",
+      "o": [
+       "adrenal only",
+       "ovaries",
+       "testes",
+       "pancreas"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Oestrogen produced in",
+      "o": [
+       "liver",
+       "ovaries",
+       "testes",
+       "kidney"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Vegetative propagation example is",
+      "o": [
+       "potato tuber / runner",
+       "pollen",
+       "spore in fern only",
+       "seed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Binary fission occurs in",
+      "o": [
+       "humans",
+       "flowering plants",
+       "bacteria / Amoeba",
+       "birds"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Budding occurs in",
+      "o": [
+       "trees",
+       "fish",
+       "yeast / Hydra",
+       "mammals"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Variation in sexual reproduction helps species",
+      "o": [
+       "remain identical",
+       "reduce fertility",
+       "adapt to changing environment",
+       "avoid evolution"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe human reproductive system and fertilisation.",
+     "Explain placenta function and menstrual cycle hormones."
+    ]
+   },
+   "Ecology": {
+    "mcqs": [
+     {
+      "q": "Denitrifying bacteria convert nitrates to",
+      "o": [
+       "ammonium",
+       "amino acids",
+       "oxygen",
+       "nitrogen gas"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Eutrophication caused by excess",
+      "o": [
+       "oxygen",
+       "fish",
+       "sunlight",
+       "nitrates / phosphates in water"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Acid rain damages",
+      "o": [
+       "leaves and aquatic life",
+       "ozone layer directly",
+       "only buildings",
+       "only soil pH rise"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Greenhouse gas example is",
+      "o": [
+       "oxygen",
+       "argon",
+       "methane / carbon dioxide",
+       "nitrogen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Global warming is increase in Earth's average",
+      "o": [
+       "rainfall only",
+       "oxygen",
+       "temperature",
+       "sea level only as definition"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Habitat is place where organism",
+      "o": [
+       "dies",
+       "eats only",
+       "reproduces only",
+       "lives"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Niche is role of species in",
+      "o": [
+       "ecosystem",
+       "food chain only",
+       "habitat name",
+       "classification"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Competition occurs when organisms need same",
+      "o": [
+       "species",
+       "predator",
+       "limited resources",
+       "habitat name"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Predator-prey cycles: prey increase leads predator to",
+      "o": [
+       "increase later",
+       "stop reproducing",
+       "become extinct",
+       "decrease immediately"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Biodiversity in ecosystem increases",
+      "o": [
+       "extinction",
+       "pollution",
+       "competition only",
+       "stability / resilience"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain eutrophication causes and effects.",
+     "Discuss greenhouse effect and global warming."
+    ]
+   }
+  },
+  "General Science": {
+   "Living Things": {
+    "mcqs": [
+     {
+      "q": "Yeast is used to make bread rise by producing",
+      "o": [
+       "nitrogen",
+       "oxygen",
+       "hydrogen",
+       "carbon dioxide"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Habitat of fish is",
+      "o": [
+       "desert",
+       "soil",
+       "water / pond / sea",
+       "tree"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Camouflage helps animal to",
+      "o": [
+       "breathe",
+       "make food",
+       "hide from predators",
+       "find water"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hibernation is long sleep during",
+      "o": [
+       "night only",
+       "rain",
+       "summer day",
+       "winter"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Migration is seasonal movement to find",
+      "o": [
+       "water only",
+       "mates only",
+       "food / breeding conditions",
+       "shelter only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Food chain starts with",
+      "o": [
+       "carnivore",
+       "producer plant",
+       "herbivore",
+       "decomposer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Decomposer example is",
+      "o": [
+       "deer",
+       "fungus / bacteria",
+       "lion",
+       "grass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Offspring resemble parents due to",
+      "o": [
+       "heredity",
+       "food",
+       "habitat",
+       "weather"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Adaptation of cactus: spines reduce water loss and protect from",
+      "o": [
+       "animals eating it",
+       "rain",
+       "wind",
+       "sunlight only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Classification groups living things by",
+      "o": [
+       "size only",
+       "colour only",
+       "habitat only",
+       "similar characteristics"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain food chain with producer consumer decomposer.",
+     "Give adaptations of desert and aquatic organisms."
+    ]
+   },
+   "Human Body": {
+    "mcqs": [
+     {
+      "q": "Ear sense organ for hearing and",
+      "o": [
+       "taste",
+       "smell",
+       "sight",
+       "balance"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Tongue tastes sweet sour salty bitter and",
+      "o": [
+       "hot only",
+       "cold only",
+       "umami",
+       "pain only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Red blood cells carry",
+      "o": [
+       "oxygen",
+       "urine",
+       "food",
+       "hormones only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "White blood cells fight",
+      "o": [
+       "bones",
+       "oxygen",
+       "food",
+       "germs / infection"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Platelets help stop bleeding by",
+      "o": [
+       "fighting germs",
+       "making bile",
+       "carrying oxygen",
+       "clotting"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Teeth for cutting food are",
+      "o": [
+       "incisors",
+       "canines only",
+       "molars",
+       "wisdom"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Molars are used for",
+      "o": [
+       "grinding food",
+       "tearing",
+       "tasting",
+       "cutting"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pulse is felt due to heartbeat in",
+      "o": [
+       "bones",
+       "arteries",
+       "veins",
+       "nerves"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Normal human body temperature about",
+      "o": [
+       "30 C",
+       "40 C",
+       "25 C",
+       "37 C"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Skeleton joint allowing movement in many directions is",
+      "o": [
+       "hinge",
+       "pivot only",
+       "fixed",
+       "ball and socket"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain heart and blood circulation simply.",
+     "How do sense organs help us?"
+    ]
+   },
+   "Matter and Energy": {
+    "mcqs": [
+     {
+      "q": "Magnet attracts",
+      "o": [
+       "wood",
+       "copper",
+       "iron",
+       "plastic"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Energy source for plants is",
+      "o": [
+       "Sun",
+       "soil",
+       "Moon",
+       "wind"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Stored energy in food is",
+      "o": [
+       "kinetic",
+       "sound",
+       "chemical energy",
+       "light"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Moving object has",
+      "o": [
+       "kinetic energy",
+       "chemical",
+       "heat only",
+       "potential only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Raised object has gravitational",
+      "o": [
+       "kinetic",
+       "potential energy",
+       "sound",
+       "electrical"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Energy cannot be created or destroyed, only",
+      "o": [
+       "lost completely",
+       "stored forever unused",
+       "made from nothing",
+       "converted"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fossil fuels are coal oil and",
+      "o": [
+       "hydro",
+       "solar",
+       "natural gas",
+       "wind"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Renewable energy source is",
+      "o": [
+       "gas",
+       "oil",
+       "coal",
+       "wind / solar"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Heat travels in solids by",
+      "o": [
+       "evaporation",
+       "radiation only",
+       "conduction",
+       "convection"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Thermometer measures",
+      "o": [
+       "heat energy total",
+       "mass",
+       "temperature",
+       "volume"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Give energy conversions in daily life.",
+     "Compare renewable and non-renewable energy."
+    ]
+   },
+   "Force and Motion": {
+    "mcqs": [
+     {
+      "q": "Pulley changes direction of",
+      "o": [
+       "mass",
+       "force",
+       "gravity",
+       "friction"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Inclined plane makes lifting easier over longer",
+      "o": [
+       "distance",
+       "time only",
+       "height",
+       "mass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wheel and axle reduces",
+      "o": [
+       "mass",
+       "weight",
+       "friction",
+       "gravity"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Magnet force can act without",
+      "o": [
+       "field",
+       "poles",
+       "contact",
+       "iron"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Air resistance slows falling object due to",
+      "o": [
+       "magnetism",
+       "friction with air",
+       "mass",
+       "gravity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Heavy and light objects fall same rate without",
+      "o": [
+       "height",
+       "mass",
+       "gravity",
+       "air resistance"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Spring force returns stretched spring to",
+      "o": [
+       "gas",
+       "original shape",
+       "liquid",
+       "magnet"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Unit of force is",
+      "o": [
+       "joule",
+       "metre",
+       "watt",
+       "newton"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mass measures amount of",
+      "o": [
+       "matter",
+       "volume",
+       "weight force",
+       "speed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Weight depends on mass and",
+      "o": [
+       "shape",
+       "speed",
+       "gravity",
+       "friction"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe simple machines and uses.",
+     "Calculate speed from distance and time."
+    ]
+   },
+   "Light and Sound": {
+    "mcqs": [
+     {
+      "q": "Pitch depends on frequency of",
+      "o": [
+       "amplitude",
+       "medium",
+       "vibration",
+       "speed"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Loudness depends on",
+      "o": [
+       "pitch",
+       "wavelength only",
+       "amplitude",
+       "frequency"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Echo is reflection of",
+      "o": [
+       "water",
+       "sound",
+       "light",
+       "heat"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ear drum vibrates due to",
+      "o": [
+       "sound waves",
+       "light",
+       "air pressure only static",
+       "gravity"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Speed of light is much faster than",
+      "o": [
+       "wind",
+       "sound",
+       "electricity in wire signal comparable",
+       "water"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Opaque object example is",
+      "o": [
+       "air",
+       "clean water",
+       "clear glass",
+       "wood / brick"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Translucent material example is",
+      "o": [
+       "clear plastic",
+       "mirror",
+       "frosted glass",
+       "brick"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sun is natural source of",
+      "o": [
+       "magnetism",
+       "sound",
+       "light and heat",
+       "electricity"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Moon shines by reflecting",
+      "o": [
+       "its own light",
+       "earthlight main",
+       "sunlight",
+       "starlight"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Noise pollution can damage",
+      "o": [
+       "hearing",
+       "teeth",
+       "vision",
+       "bones"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Compare pitch and loudness of sound.",
+     "Why do we see lightning before thunder?"
+    ]
+   },
+   "Electricity": {
+    "mcqs": [
+     {
+      "q": "Static electricity built by",
+      "o": [
+       "battery",
+       "magnet",
+       "friction rubbing",
+       "heating"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Like electric charges",
+      "o": [
+       "repel",
+       "melt",
+       "attract",
+       "neutralise"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Unit of current is",
+      "o": [
+       "volt",
+       "ohm",
+       "ampere",
+       "watt"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Unit of voltage is",
+      "o": [
+       "ohm",
+       "joule",
+       "ampere",
+       "volt"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Resistance opposes flow of",
+      "o": [
+       "electrons creation",
+       "voltage",
+       "current",
+       "light"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Electromagnet made by coil around iron core with",
+      "o": [
+       "light",
+       "sound",
+       "heat",
+       "current"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Generator converts kinetic energy to",
+      "o": [
+       "electrical energy",
+       "sound",
+       "light",
+       "chemical"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Motor converts electrical energy to",
+      "o": [
+       "kinetic / movement",
+       "chemical",
+       "light",
+       "heat only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Solar cell converts light to",
+      "o": [
+       "sound",
+       "heat only",
+       "electricity",
+       "chemical"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Safety: never touch electrical appliances with",
+      "o": [
+       "wet hands",
+       "dry hands",
+       "switch off",
+       "insulated gloves"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain fuse and earthing safety.",
+     "Give energy conversions in electrical appliances."
+    ]
+   },
+   "Earth and Space": {
+    "mcqs": [
+     {
+      "q": "Gravity keeps planets in",
+      "o": [
+       "atmosphere",
+       "rest",
+       "straight line",
+       "orbit around Sun"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Tides mainly caused by Moon's",
+      "o": [
+       "heat",
+       "gravity",
+       "light",
+       "rotation"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Earth atmosphere layer with weather is",
+      "o": [
+       "mesosphere",
+       "troposphere",
+       "exosphere",
+       "stratosphere"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ozone layer absorbs harmful",
+      "o": [
+       "infrared only",
+       "visible light",
+       "sound",
+       "ultraviolet radiation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Rock formed from cooled magma is",
+      "o": [
+       "metamorphic",
+       "fossil",
+       "sedimentary",
+       "igneous"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Rock formed from compressed sediments is",
+      "o": [
+       "lava",
+       "igneous",
+       "sedimentary",
+       "metamorphic"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fossils found mainly in",
+      "o": [
+       "lava",
+       "sedimentary rocks",
+       "igneous",
+       "metamorphic always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Water cycle processes evaporation condensation and",
+      "o": [
+       "erosion only",
+       "respiration",
+       "precipitation",
+       "photosynthesis"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Soil erosion caused by wind and",
+      "o": [
+       "plants protecting",
+       "rocks",
+       "water",
+       "sunlight"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Satellite artificial used for communication and",
+      "o": [
+       "creating Moon",
+       "weather forecasting",
+       "making gravity",
+       "stopping rain"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Name planets in order from Sun.",
+     "Explain water cycle."
+    ]
+   },
+   "Environment": {
+    "mcqs": [
+     {
+      "q": "Ozone depletion caused mainly by",
+      "o": [
+       "CFCs",
+       "carbon dioxide",
+       "oxygen",
+       "water vapour"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Biodegradable waste example is",
+      "o": [
+       "food scraps / paper",
+       "metal can",
+       "plastic bag",
+       "glass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Composting turns organic waste into",
+      "o": [
+       "plastic",
+       "fertiliser / humus",
+       "gas fuel only",
+       "glass"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Saving water example is fixing",
+      "o": [
+       "washing car daily",
+       "long showers",
+       "leaving tap open",
+       "leaking taps"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Renewable resource example is",
+      "o": [
+       "natural gas",
+       "coal",
+       "solar energy / trees replanted",
+       "oil"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Non-renewable resource is",
+      "o": [
+       "wind",
+       "coal",
+       "water cycle",
+       "sunlight"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wildlife conservation protects endangered",
+      "o": [
+       "rocks",
+       "species",
+       "forests only",
+       "rivers only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "National park protects",
+      "o": [
+       "only tourists",
+       "farms",
+       "cities",
+       "wildlife and habitats"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Noise pollution source is",
+      "o": [
+       "rain",
+       "trees",
+       "birds",
+       "loud traffic / machinery"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Clean environment helps prevent",
+      "o": [
+       "rain",
+       "diseases",
+       "growth",
+       "sunlight"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Why are forests important?",
+     "Discuss greenhouse effect and climate change simply."
+    ]
+   },
+   "Health and Disease": {
+    "mcqs": [
+     {
+      "q": "Vitamin C prevents",
+      "o": [
+       "night blindness",
+       "scurvy",
+       "rickets",
+       "goitre"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Clean drinking water should be boiled / filtered to kill",
+      "o": [
+       "oxygen",
+       "minerals all",
+       "taste",
+       "germs"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Dental health: brush teeth to prevent",
+      "o": [
+       "anaemia",
+       "fever",
+       "cavities / plaque",
+       "rickets"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Smoking harms mainly",
+      "o": [
+       "bones",
+       "lungs and heart",
+       "teeth only",
+       "hair"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sleep helps body rest and",
+      "o": [
+       "repair / grow",
+       "digest only",
+       "breathe",
+       "see"
+      ],
+      "a": 0
+     },
+     {
+      "q": "First aid for cut: clean wound and apply",
+      "o": [
+       "bandage / pressure",
+       "oil",
+       "salt",
+       "mud"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Dehydration is loss of too much",
+      "o": [
+       "water",
+       "food",
+       "salt only",
+       "blood"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Obesity caused by excess food and lack of",
+      "o": [
+       "exercise",
+       "sleep only",
+       "vitamins",
+       "water"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Personal hygiene includes bathing, brushing and wearing",
+      "o": [
+       "makeup",
+       "clean clothes",
+       "same clothes",
+       "perfume only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Doctor who treats teeth is",
+      "o": [
+       "physician",
+       "dentist",
+       "surgeon",
+       "optician"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Describe balanced diet exercise and sleep for health.",
+     "First aid for cuts burns and nosebleed."
+    ]
+   },
+   "Technology in Daily Life": {
+    "mcqs": [
+     {
+      "q": "GPS helps find",
+      "o": [
+       "time only",
+       "location / directions",
+       "pressure",
+       "temperature"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Robot can perform repetitive tasks in",
+      "o": [
+       "factories",
+       "homes only",
+       "hospitals only",
+       "classrooms only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Artificial intelligence enables machines to learn from",
+      "o": [
+       "data",
+       "electricity only",
+       "water",
+       "food"
+      ],
+      "a": 0
+     },
+     {
+      "q": "3D printer builds objects layer by",
+      "o": [
+       "melting metal only",
+       "layer",
+       "sewing",
+       "cutting wood"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Electric vehicle powered by",
+      "o": [
+       "petrol only",
+       "steam",
+       "diesel",
+       "battery / motor"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Water filter removes impurities to make water",
+      "o": [
+       "coloured",
+       "sweet",
+       "safe to drink",
+       "hot"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Thermostat controls",
+      "o": [
+       "light",
+       "sound",
+       "pressure",
+       "temperature"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Barcode / QR code stores",
+      "o": [
+       "electricity",
+       "heat",
+       "water",
+       "information"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Online safety: do not share personal",
+      "o": [
+       "public news",
+       "password / information",
+       "photos of nature",
+       "homework"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Technology can cause problem of electronic waste called",
+      "o": [
+       "food waste",
+       "e-waste",
+       "plastic waste",
+       "paper waste"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Benefits and harms of mobile phone / internet.",
+     "How does solar technology help daily life?"
+    ]
+   }
+  }
+ }
+}

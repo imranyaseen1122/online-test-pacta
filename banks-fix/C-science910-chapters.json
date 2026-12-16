@@ -1,0 +1,94 @@
+{
+ "10": {
+  "Physics": [
+   "Physical Quantities and Measurements",
+   "Kinematics",
+   "Dynamics",
+   "Turning Effects of Force",
+   "Work, Energy and Power",
+   "Mechanical Properties of Matter",
+   "Thermal Properties of Matter",
+   "Magnetism",
+   "Nature of Science"
+  ],
+  "Chemistry": [
+   "Introduction to Chemistry",
+   "Atomic Structure",
+   "Periodic Table",
+   "Chemical Bonding",
+   "Stoichiometry",
+   "States of Matter",
+   "Solutions",
+   "Acids, Bases and Salts"
+  ],
+  "Biology": [
+   "Introduction to Biology",
+   "Cell Biology",
+   "Biodiversity",
+   "Bioenergetics",
+   "Human Physiology",
+   "Nutrition",
+   "Transport in Plants",
+   "Reproduction",
+   "Ecology"
+  ],
+  "General Science": [
+   "Living Things",
+   "Human Body",
+   "Matter and Energy",
+   "Force and Motion",
+   "Light and Sound",
+   "Electricity",
+   "Earth and Space",
+   "Environment",
+   "Health and Disease",
+   "Technology in Daily Life"
+  ]
+ },
+ "9": {
+  "Physics": [
+   "Physical Quantities and Measurements",
+   "Kinematics",
+   "Dynamics",
+   "Turning Effects of Force",
+   "Work, Energy and Power",
+   "Mechanical Properties of Matter",
+   "Thermal Properties of Matter",
+   "Magnetism",
+   "Nature of Science"
+  ],
+  "Chemistry": [
+   "Introduction to Chemistry",
+   "Atomic Structure",
+   "Periodic Table",
+   "Chemical Bonding",
+   "Stoichiometry",
+   "States of Matter",
+   "Solutions",
+   "Acids, Bases and Salts"
+  ],
+  "Biology": [
+   "Introduction to Biology",
+   "Cell Biology",
+   "Biodiversity",
+   "Bioenergetics",
+   "Human Physiology",
+   "Nutrition",
+   "Transport in Plants",
+   "Reproduction",
+   "Ecology"
+  ],
+  "General Science": [
+   "Living Things",
+   "Human Body",
+   "Matter and Energy",
+   "Force and Motion",
+   "Light and Sound",
+   "Electricity",
+   "Earth and Space",
+   "Environment",
+   "Health and Disease",
+   "Technology in Daily Life"
+  ]
+ }
+}

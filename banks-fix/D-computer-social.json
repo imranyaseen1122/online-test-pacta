@@ -1,0 +1,5858 @@
+{
+ "5": {
+  "Computer": {
+   "Parts of a Computer": {
+    "mcqs": [
+     {
+      "q": "Which part of a computer shows pictures and words on a screen?",
+      "o": [
+       "Mouse",
+       "Printer",
+       "Monitor",
+       "Keyboard"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which part is called the brain of the computer?",
+      "o": [
+       "Speaker",
+       "Mouse",
+       "CPU",
+       "Monitor"
+      ],
+      "a": 2
+     },
+     {
+      "q": "CPU stands for:",
+      "o": [
+       "Control Panel Unit",
+       "Central Processing Unit",
+       "Computer Personal Unit",
+       "Central Print Unit"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which part prints documents on paper?",
+      "o": [
+       "Monitor",
+       "Keyboard",
+       "Printer",
+       "Scanner"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which device is used to hear sound from a computer?",
+      "o": [
+       "Microphone",
+       "Mouse",
+       "Printer",
+       "Speaker"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which part stores files permanently even when power is off?",
+      "o": [
+       "Keyboard",
+       "Speaker",
+       "Hard disk",
+       "Monitor"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A laptop computer is also called a:",
+      "o": [
+       "Mainframe",
+       "Portable computer",
+       "Desktop computer",
+       "Supercomputer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which of these is inside the system unit?",
+      "o": [
+       "Printer paper",
+       "Mouse pad",
+       "Motherboard",
+       "Monitor screen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does UPS do for a computer?",
+      "o": [
+       "Provides backup power",
+       "Prints faster",
+       "Increases screen size",
+       "Connects to internet"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which part supplies electric power to computer parts?",
+      "o": [
+       "Power supply unit",
+       "Mouse",
+       "Headphone",
+       "Scanner"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Name any four parts of a computer and write one use of each.",
+     "Why is the CPU called the brain of the computer? Explain in 3-4 lines."
+    ]
+   },
+   "Keyboard and Mouse": {
+    "mcqs": [
+     {
+      "q": "How many main types of keys are there on a standard keyboard for letters?",
+      "o": [
+       "Only function keys",
+       "Alphabet keys A to Z",
+       "Only number keys",
+       "Only arrow keys"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which key is used to give space between words?",
+      "o": [
+       "Escape key",
+       "Spacebar",
+       "Enter key",
+       "Shift key"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which key moves the cursor to a new line?",
+      "o": [
+       "Caps Lock",
+       "Tab key",
+       "Delete key",
+       "Enter key"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which key makes all letters capital when it is ON?",
+      "o": [
+       "Num Lock",
+       "Scroll Lock",
+       "Insert key",
+       "Caps Lock"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Pressing the left mouse button once is called:",
+      "o": [
+       "Drag",
+       "Scroll",
+       "Click",
+       "Double click"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Pressing the left mouse button twice quickly is called:",
+      "o": [
+       "Right click",
+       "Hover",
+       "Double click",
+       "Single click"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which mouse part is used to move a page up and down?",
+      "o": [
+       "Right button",
+       "Mouse cable",
+       "Scroll wheel",
+       "Left button"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which keys move the cursor up, down, left and right?",
+      "o": [
+       "Alphabet keys",
+       "Arrow keys",
+       "Function keys",
+       "Number keys"
+      ],
+      "a": 1
+     },
+     {
+      "q": "To type a capital letter for one letter only, we hold:",
+      "o": [
+       "Ctrl key",
+       "Spacebar",
+       "Shift key",
+       "Alt key"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which key deletes the character before the cursor?",
+      "o": [
+       "Tab",
+       "Backspace",
+       "Delete",
+       "Enter"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write any five special keys of a keyboard and their uses.",
+     "How do we select and drag an object with a mouse? Write the steps."
+    ]
+   },
+   "MS Paint / Drawing": {
+    "mcqs": [
+     {
+      "q": "MS Paint is mainly used for:",
+      "o": [
+       "Drawing and colouring pictures",
+       "Writing long essays",
+       "Making calculations",
+       "Playing music"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which Paint tool is used to draw freehand lines?",
+      "o": [
+       "Fill tool",
+       "Text tool",
+       "Eraser tool",
+       "Pencil tool"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which tool fills a closed shape with colour?",
+      "o": [
+       "Pencil",
+       "Line tool",
+       "Fill with colour",
+       "Magnifier"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which tool removes part of a drawing?",
+      "o": [
+       "Shape tool",
+       "Colour picker",
+       "Eraser",
+       "Brush"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which tool is used to write words in a drawing?",
+      "o": [
+       "Airbrush",
+       "Fill tool",
+       "Zoom tool",
+       "Text tool"
+      ],
+      "a": 3
+     },
+     {
+      "q": "To draw a perfect circle in Paint, we use:",
+      "o": [
+       "Pencil tool",
+       "Oval shape tool",
+       "Rectangle tool",
+       "Line tool"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which tool makes the drawing look bigger for detail work?",
+      "o": [
+       "Eraser",
+       "Brush",
+       "Fill tool",
+       "Magnifier / Zoom"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The Brush tool in Paint is used to:",
+      "o": [
+       "Paint with brush strokes",
+       "Type text",
+       "Print picture",
+       "Save file"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Where do we choose colours in MS Paint?",
+      "o": [
+       "Title bar",
+       "Scroll bar",
+       "Status bar",
+       "Colour palette"
+      ],
+      "a": 3
+     },
+     {
+      "q": "To save a Paint drawing, we click:",
+      "o": [
+       "Help then About",
+       "File then Save",
+       "Edit then Paste",
+       "View then Zoom"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write steps to draw and colour a house in MS Paint.",
+     "Name any five tools of MS Paint and write their uses."
+    ]
+   },
+   "Word Processing Basics": {
+    "mcqs": [
+     {
+      "q": "Word processing software is mainly used to:",
+      "o": [
+       "Draw pictures only",
+       "Play games",
+       "Listen to songs",
+       "Type and edit documents"
+      ],
+      "a": 3
+     },
+     {
+      "q": "MS Word is an example of:",
+      "o": [
+       "Word processing software",
+       "Antivirus software",
+       "Drawing software",
+       "Music software"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The blinking line where text appears is called:",
+      "o": [
+       "Menu",
+       "Cursor",
+       "Pointer",
+       "Icon"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which shortcut saves a document?",
+      "o": [
+       "Ctrl + N",
+       "Ctrl + S",
+       "Ctrl + P",
+       "Ctrl + O"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which shortcut makes selected text bold?",
+      "o": [
+       "Ctrl + B",
+       "Ctrl + I",
+       "Ctrl + U",
+       "Ctrl + A"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which shortcut underlines selected text?",
+      "o": [
+       "Ctrl + B",
+       "Ctrl + Z",
+       "Ctrl + C",
+       "Ctrl + U"
+      ],
+      "a": 3
+     },
+     {
+      "q": "To copy selected text, we press:",
+      "o": [
+       "Ctrl + X",
+       "Ctrl + S",
+       "Ctrl + C",
+       "Ctrl + V"
+      ],
+      "a": 2
+     },
+     {
+      "q": "To paste copied text, we press:",
+      "o": [
+       "Ctrl + V",
+       "Ctrl + C",
+       "Ctrl + P",
+       "Ctrl + F"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Font size means:",
+      "o": [
+       "Size of letters",
+       "Colour of page",
+       "Number of pages",
+       "Speed of typing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which alignment places text in the centre of the page?",
+      "o": [
+       "Justify alignment",
+       "Centre alignment",
+       "Left alignment",
+       "Right alignment"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write steps to type, save and print a short paragraph in MS Word.",
+     "What is the difference between Bold, Italic and Underline? Give examples."
+    ]
+   },
+   "Internet Safety": {
+    "mcqs": [
+     {
+      "q": "We should never share which information with strangers online?",
+      "o": [
+       "Name of a game",
+       "School subject",
+       "Home address and password",
+       "Favourite colour"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A strong password should contain:",
+      "o": [
+       "Letters, numbers and symbols",
+       "Only your name",
+       "Only 1234",
+       "Your date of birth only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "If a stranger sends you a message online, you should:",
+      "o": [
+       "Reply with your photo",
+       "Meet the stranger",
+       "Share your address",
+       "Tell a parent or teacher"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cyberbullying means:",
+      "o": [
+       "Watching a video",
+       "Hurting or teasing someone online again and again",
+       "Playing a game online",
+       "Sending homework by email"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Before downloading a file, we should:",
+      "o": [
+       "Share password",
+       "Ask an elder and check it is safe",
+       "Download everything quickly",
+       "Turn off antivirus"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which website address is safer for shopping?",
+      "o": [
+       "One with spelling mistakes",
+       "Unknown link from stranger",
+       "Pop-up advertisement",
+       "One starting with https"
+      ],
+      "a": 3
+     },
+     {
+      "q": "We should log out of our account on a shared computer because:",
+      "o": [
+       "Others cannot use our account",
+       "It makes computer faster",
+       "It deletes files",
+       "It increases internet speed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What should you do if you see something bad or scary online?",
+      "o": [
+       "Download it",
+       "Close it and tell an adult",
+       "Keep watching it",
+       "Send it to friends"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Personal information includes:",
+      "o": [
+       "Colour of sky",
+       "Days of week",
+       "Phone number and school name",
+       "Name of a cartoon"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Antivirus software helps to:",
+      "o": [
+       "Make screen brighter",
+       "Type faster",
+       "Print colour pages",
+       "Protect computer from harmful programs"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write five rules for staying safe on the internet.",
+     "Why should we never share our password with anyone? Explain."
+    ]
+   },
+   "Files and Folders": {
+    "mcqs": [
+     {
+      "q": "A file is:",
+      "o": [
+       "A type of printer",
+       "An internet cable",
+       "A collection of data saved with a name",
+       "A computer part"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A folder is used to:",
+      "o": [
+       "Print documents",
+       "Play music",
+       "Connect mouse",
+       "Keep related files together"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which icon usually represents a folder?",
+      "o": [
+       "Blue speaker",
+       "Yellow folder icon",
+       "Red cross",
+       "Green tick"
+      ],
+      "a": 1
+     },
+     {
+      "q": "To create a new folder, we right-click and choose:",
+      "o": [
+       "Print",
+       "Refresh only",
+       "Properties only",
+       "New then Folder"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Renaming a file means:",
+      "o": [
+       "Copying it",
+       "Printing it",
+       "Changing its name",
+       "Deleting it"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Deleted files first go to:",
+      "o": [
+       "Control Panel",
+       "Recycle Bin",
+       "My Documents",
+       "Desktop"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which file extension is for a text document in MS Word?",
+      "o": [
+       ".mp4",
+       ".docx",
+       ".mp3",
+       ".jpg"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which file extension is for a picture?",
+      "o": [
+       ".docx",
+       ".xlsx",
+       ".txt",
+       ".jpg"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Copy and Paste of a file creates:",
+      "o": [
+       "A shortcut only",
+       "A duplicate copy",
+       "No file",
+       "A printed page"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A shortcut icon is identified by:",
+      "o": [
+       "A small arrow on the icon",
+       "Red colour",
+       "Big size",
+       "No name"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "How do you create a folder and save a file inside it? Write steps.",
+     "What is the difference between a file and a folder? Give examples."
+    ]
+   }
+  },
+  "Social Studies": {
+   "Our Country Pakistan": {
+    "mcqs": [
+     {
+      "q": "Pakistan came into being on:",
+      "o": [
+       "14 August 1947",
+       "23 March 1940",
+       "25 December 1876",
+       "6 September 1965"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The capital city of Pakistan is:",
+      "o": [
+       "Karachi",
+       "Lahore",
+       "Peshawar",
+       "Islamabad"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The national language of Pakistan is:",
+      "o": [
+       "Punjabi",
+       "Sindhi",
+       "Pashto",
+       "Urdu"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The founder of Pakistan is:",
+      "o": [
+       "Quaid-e-Azam Muhammad Ali Jinnah",
+       "Allama Iqbal",
+       "Liaquat Ali Khan",
+       "Sir Syed Ahmad Khan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The national flag of Pakistan has colours:",
+      "o": [
+       "Orange and green",
+       "Black and yellow",
+       "Green and white",
+       "Red and blue"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The national anthem of Pakistan was written by:",
+      "o": [
+       "Faiz Ahmed Faiz",
+       "Mirza Ghalib",
+       "Hafeez Jalandhari",
+       "Allama Iqbal"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The largest city of Pakistan by population is:",
+      "o": [
+       "Karachi",
+       "Islamabad",
+       "Quetta",
+       "Multan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pakistan is located in which continent?",
+      "o": [
+       "Asia",
+       "Europe",
+       "Africa",
+       "Australia"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The currency of Pakistan is:",
+      "o": [
+       "Pakistani Rupee",
+       "Dollar",
+       "Pound",
+       "Riyal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "23 March is celebrated in Pakistan as:",
+      "o": [
+       "Quaid Day",
+       "Pakistan Day",
+       "Independence Day",
+       "Defence Day"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write five facts about Pakistan: capital, language, currency, founder and flag.",
+     "Why is 14 August important for Pakistan? Write 4-5 lines."
+    ]
+   },
+   "Provinces of Pakistan": {
+    "mcqs": [
+     {
+      "q": "How many provinces does Pakistan have?",
+      "o": [
+       "Five",
+       "Six",
+       "Four",
+       "Three"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The capital of Punjab province is:",
+      "o": [
+       "Quetta",
+       "Lahore",
+       "Karachi",
+       "Peshawar"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The capital of Sindh province is:",
+      "o": [
+       "Hyderabad",
+       "Sukkur",
+       "Larkana",
+       "Karachi"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The capital of Khyber Pakhtunkhwa is:",
+      "o": [
+       "Abbottabad",
+       "Swat",
+       "Peshawar",
+       "Mardan"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The capital of Balochistan is:",
+      "o": [
+       "Khuzdar",
+       "Turbat",
+       "Quetta",
+       "Gwadar"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is the largest province of Pakistan by area?",
+      "o": [
+       "Khyber Pakhtunkhwa",
+       "Balochistan",
+       "Punjab",
+       "Sindh"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which province is most populous?",
+      "o": [
+       "Sindh",
+       "Khyber Pakhtunkhwa",
+       "Punjab",
+       "Balochistan"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Gilgit-Baltistan is famous for:",
+      "o": [
+       "High mountains like K2",
+       "Deserts only",
+       "Sea ports",
+       "Cotton fields only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Azad Jammu and Kashmir capital is:",
+      "o": [
+       "Rawalakot",
+       "Gilgit",
+       "Muzaffarabad",
+       "Mirpur"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which province is known for the Thar Desert?",
+      "o": [
+       "Punjab",
+       "Balochistan",
+       "Khyber Pakhtunkhwa",
+       "Sindh"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Name the four provinces of Pakistan with their capitals.",
+     "Write two famous things about any two provinces of Pakistan."
+    ]
+   },
+   "Maps and Directions": {
+    "mcqs": [
+     {
+      "q": "A map is:",
+      "o": [
+       "A type of globe only",
+       "A drawing of a place as seen from above",
+       "A photograph of a person",
+       "A story book"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The four main directions are:",
+      "o": [
+       "North, South, East, West",
+       "Up, Down, Left, Right only",
+       "North, East, Up, Down",
+       "Summer, Winter, Spring, Autumn"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The sun rises in the:",
+      "o": [
+       "West",
+       "North",
+       "South",
+       "East"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The sun sets in the:",
+      "o": [
+       "South",
+       "West",
+       "East",
+       "North"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A compass is used to find:",
+      "o": [
+       "Rainfall",
+       "Distance of stars",
+       "Directions",
+       "Temperature"
+      ],
+      "a": 2
+     },
+     {
+      "q": "On most maps, north is shown towards the:",
+      "o": [
+       "Top",
+       "Bottom",
+       "Left",
+       "Right"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Map scale tells us:",
+      "o": [
+       "Height of mountains only",
+       "Relation between map distance and real distance",
+       "Colour of map",
+       "Name of country"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Symbols on a map are explained in the:",
+      "o": [
+       "Title only",
+       "Border",
+       "Compass",
+       "Legend / Key"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A globe is a model of:",
+      "o": [
+       "Pakistan only",
+       "The Sun",
+       "The Earth",
+       "The Moon"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which direction is opposite to north?",
+      "o": [
+       "South",
+       "East",
+       "West",
+       "North-east"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Draw and label the four main directions and write where the sun rises and sets.",
+     "What is a map legend? Why are symbols used on maps?"
+    ]
+   },
+   "Our Culture": {
+    "mcqs": [
+     {
+      "q": "Culture means:",
+      "o": [
+       "Only food",
+       "Only buildings",
+       "Way of life, dress, food, language and customs of people",
+       "Only clothes"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Shalwar kameez is:",
+      "o": [
+       "A game",
+       "Traditional dress of Pakistan",
+       "A type of food",
+       "A musical instrument"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which festival is celebrated after Ramadan?",
+      "o": [
+       "Nowruz only",
+       "Eid-ul-Fitr",
+       "Eid-ul-Adha",
+       "Basant"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Eid-ul-Adha is celebrated in memory of:",
+      "o": [
+       "Hazrat Ibrahim (A.S) sacrifice",
+       "Birth of Quaid-e-Azam",
+       "Pakistan Day",
+       "Harvest season"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Truck art is famous colourful art of:",
+      "o": [
+       "Canada",
+       "Pakistan",
+       "Japan",
+       "France"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which language is spoken mostly in Punjab?",
+      "o": [
+       "Pashto",
+       "Punjabi",
+       "Sindhi",
+       "Balochi"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ajrak is a traditional cloth of:",
+      "o": [
+       "Khyber Pakhtunkhwa",
+       "Gilgit",
+       "Sindh",
+       "Punjab"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Chilam Joshi festival is celebrated in:",
+      "o": [
+       "Kalash valley, Chitral",
+       "Karachi",
+       "Lahore",
+       "Multan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Mehndi is applied on hands especially at:",
+      "o": [
+       "School assembly",
+       "Weddings and Eid",
+       "Exams",
+       "Harvest only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Hospitality in Pakistani culture means:",
+      "o": [
+       "Charging guests",
+       "Sending guests away",
+       "Welcoming and respecting guests",
+       "Ignoring guests"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write about the dress, food and festivals of your area.",
+     "How does culture make people of different provinces united as Pakistanis?"
+    ]
+   },
+   "Famous Places of Pakistan": {
+    "mcqs": [
+     {
+      "q": "Minar-e-Pakistan is located in:",
+      "o": [
+       "Karachi",
+       "Islamabad",
+       "Peshawar",
+       "Lahore"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mazar-e-Quaid is in:",
+      "o": [
+       "Lahore",
+       "Rawalpindi",
+       "Quetta",
+       "Karachi"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Faisal Mosque is located in:",
+      "o": [
+       "Multan",
+       "Hyderabad",
+       "Islamabad",
+       "Lahore"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Badshahi Mosque was built during Mughal rule in:",
+      "o": [
+       "Peshawar",
+       "Lahore",
+       "Delhi only",
+       "Karachi"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mohenjo-daro is an ancient city in:",
+      "o": [
+       "Punjab",
+       "Balochistan",
+       "Khyber Pakhtunkhwa",
+       "Sindh"
+      ],
+      "a": 3
+     },
+     {
+      "q": "K2, the second highest mountain in the world, is in:",
+      "o": [
+       "Sindh",
+       "Punjab",
+       "Balochistan",
+       "Gilgit-Baltistan"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Shalimar Gardens are famous Mughal gardens in:",
+      "o": [
+       "Lahore",
+       "Islamabad",
+       "Karachi",
+       "Quetta"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Makli Necropolis, a UNESCO site, is near:",
+      "o": [
+       "Peshawar",
+       "Gilgit",
+       "Thatta, Sindh",
+       "Multan"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hunza Valley is famous for:",
+      "o": [
+       "Sea beach",
+       "Desert",
+       "Cotton mills",
+       "Mountains, lakes and apricots"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Gwadar port is located in:",
+      "o": [
+       "Azad Kashmir",
+       "Balochistan",
+       "Sindh",
+       "Punjab"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write about any two famous places of Pakistan and why people visit them.",
+     "Why should we protect historical places like Mohenjo-daro and Badshahi Mosque?"
+    ]
+   },
+   "Rights and Duties": {
+    "mcqs": [
+     {
+      "q": "A right is:",
+      "o": [
+       "A favour from a friend",
+       "A type of tax",
+       "A punishment",
+       "Something every citizen should get by law"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Every child has the right to:",
+      "o": [
+       "Education",
+       "Drive a car",
+       "Vote in elections",
+       "Work in a factory"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A duty of a citizen is to:",
+      "o": [
+       "Obey laws of the country",
+       "Break traffic rules",
+       "Waste water",
+       "Damage public property"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Voting is a right of citizens who are:",
+      "o": [
+       "10 years old",
+       "5 years old",
+       "Any age",
+       "18 years or older"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Paying taxes is:",
+      "o": [
+       "A duty of citizens",
+       "Only for foreigners",
+       "Not needed",
+       "A game"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Keeping our surroundings clean is:",
+      "o": [
+       "Only children's work",
+       "Our duty",
+       "Only government's work",
+       "Nobody's work"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Right to freedom of speech means we can:",
+      "o": [
+       "Spread lies",
+       "Break laws",
+       "Express our opinion peacefully",
+       "Abuse others"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Respecting elders and teachers is:",
+      "o": [
+       "A punishment",
+       "Optional in Islam only",
+       "A right",
+       "Good manners and duty"
+      ],
+      "a": 3
+     },
+     {
+      "q": "If rights are not given, citizens can go to:",
+      "o": [
+       "Court",
+       "Market",
+       "Playground",
+       "Hospital"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Protecting public property like parks and schools is:",
+      "o": [
+       "Duty of every citizen",
+       "Only police duty",
+       "Not important",
+       "Only for rich people"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write three rights and three duties of a good citizen.",
+     "Why are both rights and duties important in a society?"
+    ]
+   },
+   "Government and Citizens": {
+    "mcqs": [
+     {
+      "q": "Government means:",
+      "o": [
+       "A sports team",
+       "System that runs the country and makes laws",
+       "A private shop",
+       "A school class"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The head of state of Pakistan is:",
+      "o": [
+       "President",
+       "Prime Minister",
+       "Chief Justice",
+       "Governor"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The head of government of Pakistan is:",
+      "o": [
+       "Prime Minister",
+       "President",
+       "Army Chief",
+       "Speaker"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Laws for the whole country are made by:",
+      "o": [
+       "Parliament",
+       "A single shopkeeper",
+       "School principal",
+       "Village elder only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Parliament of Pakistan consists of:",
+      "o": [
+       "Only Senate",
+       "Only courts",
+       "Provinces only",
+       "National Assembly and Senate"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A citizen is a person who:",
+      "o": [
+       "Lives in a hotel",
+       "Belongs to a country and has its nationality",
+       "Visits for one day",
+       "Has no country"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Local government looks after:",
+      "o": [
+       "Foreign policy",
+       "Army",
+       "Currency printing",
+       "Streets, water and cleanliness in area"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Elections are held to choose:",
+      "o": [
+       "Shopkeepers",
+       "Players",
+       "Representatives of people",
+       "Teachers"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The judiciary / courts work to:",
+      "o": [
+       "Make roads",
+       "Collect taxes",
+       "Run schools",
+       "Give justice according to law"
+      ],
+      "a": 3
+     },
+     {
+      "q": "CNIC is issued by:",
+      "o": [
+       "School",
+       "NADRA",
+       "Post office",
+       "Bank"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "What is the difference between President and Prime Minister of Pakistan?",
+     "How does local government help people in daily life? Give examples."
+    ]
+   },
+   "Environment and Society": {
+    "mcqs": [
+     {
+      "q": "Environment means:",
+      "o": [
+       "Only roads",
+       "Only people",
+       "Air, water, land, plants and animals around us",
+       "Only buildings"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Planting trees helps to:",
+      "o": [
+       "Increase pollution",
+       "Waste water",
+       "Make noise",
+       "Clean air and give shade"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which activity pollutes water?",
+      "o": [
+       "Throwing garbage in rivers",
+       "Boiling water",
+       "Storing water in tank",
+       "Watering plants"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Recycling means:",
+      "o": [
+       "Burying plastic",
+       "Using waste material again to make new things",
+       "Burning all waste",
+       "Throwing waste in sea"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Smog in cities is caused mainly by:",
+      "o": [
+       "Planting trees",
+       "Rain",
+       "Clean air",
+       "Vehicle smoke and factories"
+      ],
+      "a": 3
+     },
+     {
+      "q": "We can save water by:",
+      "o": [
+       "Closing tap while brushing teeth",
+       "Leaving tap open",
+       "Washing car daily with hose",
+       "Wasting water in garden"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Plastic bags harm environment because they:",
+      "o": [
+       "Clean soil",
+       "Do not decompose easily",
+       "Dissolve in water quickly",
+       "Help plants grow"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Deforestation means:",
+      "o": [
+       "Protecting animals",
+       "Cutting trees in large numbers",
+       "Planting trees",
+       "Watering forests"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is a clean source of energy?",
+      "o": [
+       "Petrol generator",
+       "Burning plastic",
+       "Solar energy",
+       "Coal smoke"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Keeping society clean prevents:",
+      "o": [
+       "Rain",
+       "Sunlight",
+       "Diseases",
+       "Education"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write five ways to keep your environment clean and green.",
+     "How does pollution affect health of people in society?"
+    ]
+   }
+  }
+ },
+ "6": {
+  "Computer Science": {
+   "Introduction to Computer": {
+    "mcqs": [
+     {
+      "q": "A computer is an electronic machine that:",
+      "o": [
+       "Works without electricity",
+       "Accepts data, processes it and gives information",
+       "Only plays games",
+       "Only prints paper"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The IPO cycle of computer is:",
+      "o": [
+       "Input, Process, Output",
+       "Internet, Print, Open",
+       "Input, Print, Off",
+       "Install, Play, Output"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Data means:",
+      "o": [
+       "Computer program",
+       "Raw facts and figures",
+       "Processed information",
+       "Printed report"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Information is:",
+      "o": [
+       "Processed data that is meaningful",
+       "Raw numbers only",
+       "Keyboard keys",
+       "Electric current"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which characteristic allows computer to work for long without tiredness?",
+      "o": [
+       "Diligence",
+       "Accuracy",
+       "Speed",
+       "Storage"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Computers are used in banks mainly for:",
+      "o": [
+       "Making clothes",
+       "Driving cars",
+       "Keeping accounts and transactions",
+       "Cooking food"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is a type of personal computer?",
+      "o": [
+       "Supercomputer",
+       "Mainframe",
+       "Server farm",
+       "Desktop computer"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A computer cannot do which of the following by itself?",
+      "o": [
+       "Calculate quickly",
+       "Store data",
+       "Display pictures",
+       "Think and feel like humans"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The speed of computer is measured in:",
+      "o": [
+       "Metres",
+       "Hertz / GHz for processor",
+       "Kilograms",
+       "Litres"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which device is a tablet computer?",
+      "o": [
+       "Scanner",
+       "iPad-like touch screen computer",
+       "Desktop with tower",
+       "Printer"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Define data and information with one example each.",
+     "Write four uses of computers in daily life."
+    ]
+   },
+   "Hardware and Software": {
+    "mcqs": [
+     {
+      "q": "Hardware means:",
+      "o": [
+       "Programs",
+       "Internet",
+       "Electricity",
+       "Physical parts of computer we can touch"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Software means:",
+      "o": [
+       "Keyboard",
+       "Hard disk",
+       "Programs and instructions for computer",
+       "Monitor"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which is an input device?",
+      "o": [
+       "Monitor",
+       "Printer",
+       "Speaker",
+       "Keyboard"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which is an output device?",
+      "o": [
+       "Mouse",
+       "Scanner",
+       "Microphone",
+       "Monitor"
+      ],
+      "a": 3
+     },
+     {
+      "q": "RAM is:",
+      "o": [
+       "Permanent storage",
+       "Input device",
+       "Output device",
+       "Temporary memory"
+      ],
+      "a": 3
+     },
+     {
+      "q": "ROM stores:",
+      "o": [
+       "Songs",
+       "Games",
+       "Start-up instructions permanently",
+       "User photos only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "System software example is:",
+      "o": [
+       "Calculator",
+       "Windows operating system",
+       "MS Paint",
+       "VLC player"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Application software example is:",
+      "o": [
+       "Operating system",
+       "MS Word",
+       "BIOS",
+       "Device driver"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Scanner is used to:",
+      "o": [
+       "Print document",
+       "Play sound",
+       "Store data",
+       "Convert paper document into digital image"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which storage device is portable and small?",
+      "o": [
+       "Keyboard",
+       "Printer",
+       "USB flash drive",
+       "Monitor"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Differentiate between hardware and software with examples.",
+     "Classify keyboard, monitor, printer and mouse as input or output devices."
+    ]
+   },
+   "Operating System": {
+    "mcqs": [
+     {
+      "q": "Operating system is:",
+      "o": [
+       "Software that manages computer and runs programs",
+       "A game",
+       "A printer",
+       "An internet browser only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which is an operating system?",
+      "o": [
+       "Microsoft Windows",
+       "MS Word",
+       "Google Chrome",
+       "MS Paint"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Desktop screen in Windows is called:",
+      "o": [
+       "Start menu",
+       "Recycle Bin",
+       "Desktop",
+       "Taskbar only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Start button is used to:",
+      "o": [
+       "Delete files",
+       "Open programs and settings",
+       "Turn off monitor",
+       "Print page"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Taskbar usually shows:",
+      "o": [
+       "Only icons of files",
+       "Internet speed",
+       "Open programs and clock",
+       "Only wallpaper"
+      ],
+      "a": 2
+     },
+     {
+      "q": "File Explorer is used to:",
+      "o": [
+       "Browse files and folders",
+       "Browse internet",
+       "Edit photos",
+       "Play music"
+      ],
+      "a": 0
+     },
+     {
+      "q": "To shut down computer properly we click:",
+      "o": [
+       "Close monitor",
+       "Press any key",
+       "Start then Power then Shut down",
+       "Pull power cable"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Android is an operating system for:",
+      "o": [
+       "Mobile phones and tablets",
+       "Printers only",
+       "Keyboards",
+       "Monitors"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Icon is:",
+      "o": [
+       "Small picture representing a program or file",
+       "A type of virus",
+       "A keyboard key",
+       "A cable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Recycle Bin stores:",
+      "o": [
+       "Internet pages",
+       "Music only",
+       "Deleted files temporarily",
+       "New programs"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "What are three functions of an operating system?",
+     "How do you properly shut down and restart a Windows computer?"
+    ]
+   },
+   "Word Processing": {
+    "mcqs": [
+     {
+      "q": "In MS Word, the area where we type is called:",
+      "o": [
+       "Scroll bar",
+       "Document area",
+       "Ribbon",
+       "Title bar"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ribbon in MS Word contains:",
+      "o": [
+       "Only spelling",
+       "Wallpaper",
+       "Tabs and tools like Home, Insert",
+       "Only page number"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which tab is used to insert a picture?",
+      "o": [
+       "Insert tab",
+       "Home tab",
+       "View tab",
+       "Review tab"
+      ],
+      "a": 0
+     },
+     {
+      "q": "To change font colour, we use options in:",
+      "o": [
+       "Layout tab",
+       "File tab",
+       "Home tab",
+       "Insert tab"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Header appears at:",
+      "o": [
+       "Middle only",
+       "First page only",
+       "Top of every page",
+       "Bottom of page"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Footer appears at:",
+      "o": [
+       "Right margin",
+       "Bottom of every page",
+       "Top of page",
+       "Left margin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Spell check helps to:",
+      "o": [
+       "Print document",
+       "Insert table",
+       "Change colour",
+       "Find spelling mistakes"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which shortcut selects all text?",
+      "o": [
+       "Ctrl + Z",
+       "Ctrl + A",
+       "Ctrl + S",
+       "Ctrl + P"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Undo shortcut is:",
+      "o": [
+       "Ctrl + V",
+       "Ctrl + Z",
+       "Ctrl + Y",
+       "Ctrl + C"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bullets are used to:",
+      "o": [
+       "Draw a table",
+       "Insert image",
+       "Add page number",
+       "Make a list of points"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write steps to insert a picture and add a heading in MS Word.",
+     "Explain header, footer and page number in a document."
+    ]
+   },
+   "Spreadsheet Basics": {
+    "mcqs": [
+     {
+      "q": "Spreadsheet software is used for:",
+      "o": [
+       "Playing video",
+       "Calculations and data in rows and columns",
+       "Drawing only",
+       "Typing letters only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "MS Excel is an example of:",
+      "o": [
+       "Antivirus",
+       "Spreadsheet software",
+       "Word processor",
+       "Browser"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In Excel, horizontal lines are called:",
+      "o": [
+       "Rows",
+       "Columns",
+       "Cells",
+       "Sheets"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In Excel, vertical lines are called:",
+      "o": [
+       "Charts",
+       "Columns",
+       "Rows",
+       "Cells"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Intersection of row and column is called:",
+      "o": [
+       "Workbook",
+       "Cell",
+       "Table",
+       "Sheet"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Cell address B3 means:",
+      "o": [
+       "Book B",
+       "Column B, Row 3",
+       "Row B, Column 3",
+       "Sheet 3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Formula in Excel starts with:",
+      "o": [
+       "# sign",
+       "@ sign",
+       "% sign",
+       "= sign"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SUM function is used to:",
+      "o": [
+       "Draw chart",
+       "Add numbers",
+       "Find average",
+       "Count letters"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Workbook in Excel contains:",
+      "o": [
+       "Only one cell",
+       "Only chart",
+       "Only picture",
+       "One or more worksheets"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Chart in spreadsheet helps to:",
+      "o": [
+       "Type text",
+       "Show data in graphical form",
+       "Delete data",
+       "Print faster"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "What are row, column and cell in MS Excel? Give example of cell address.",
+     "Write formula to add numbers in cells A1 to A5 and explain it."
+    ]
+   },
+   "Internet and Email": {
+    "mcqs": [
+     {
+      "q": "Internet is:",
+      "o": [
+       "Worldwide network of connected computers",
+       "A single computer",
+       "A printer network only",
+       "A mobile phone"
+      ],
+      "a": 0
+     },
+     {
+      "q": "WWW stands for:",
+      "o": [
+       "Wide World Wire",
+       "Web World Work",
+       "World Wide Web",
+       "World Web Window"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A web browser is used to:",
+      "o": [
+       "Type documents",
+       "Draw pictures",
+       "Make calculations",
+       "Open websites"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which is a web browser?",
+      "o": [
+       "Google Chrome",
+       "MS Word",
+       "MS Excel",
+       "Paint"
+      ],
+      "a": 0
+     },
+     {
+      "q": "URL is:",
+      "o": [
+       "Name of computer",
+       "Password",
+       "Email subject",
+       "Address of a website"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Email stands for:",
+      "o": [
+       "Electronic mail",
+       "Electric machine",
+       "Easy mail",
+       "Extra mail"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In email address ahmad@gmail.com, gmail.com is:",
+      "o": [
+       "Subject",
+       "Domain name",
+       "User name",
+       "Password"
+      ],
+      "a": 1
+     },
+     {
+      "q": "CC in email means:",
+      "o": [
+       "Close computer",
+       "Copy cut",
+       "Create contact",
+       "Carbon copy - send copy to another person"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Attachment in email is:",
+      "o": [
+       "Subject line",
+       "Signature",
+       "Inbox",
+       "File sent with email"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Search engine example is:",
+      "o": [
+       "Google",
+       "Windows",
+       "MS Word",
+       "Keyboard"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "What is difference between website, web page and web browser?",
+     "Write steps to send an email with an attachment."
+    ]
+   },
+   "Programming Basics": {
+    "mcqs": [
+     {
+      "q": "Programming means:",
+      "o": [
+       "Drawing picture",
+       "Using internet",
+       "Writing instructions for computer to perform task",
+       "Typing essay"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A program is:",
+      "o": [
+       "Set of instructions for computer",
+       "Computer part",
+       "Internet cable",
+       "Monitor screen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Algorithm is:",
+      "o": [
+       "Computer game",
+       "Type of memory",
+       "Printer setting",
+       "Step-by-step solution of a problem"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Flowchart uses symbols to show:",
+      "o": [
+       "Steps of algorithm in diagram",
+       "Pictures of computer",
+       "Music notes",
+       "Map directions"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In flowchart, oval symbol shows:",
+      "o": [
+       "Start or End",
+       "Process",
+       "Decision",
+       "Input"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In flowchart, rectangle symbol shows:",
+      "o": [
+       "Process",
+       "Start",
+       "Decision",
+       "Output"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Diamond symbol in flowchart shows:",
+      "o": [
+       "Decision",
+       "Process",
+       "Start",
+       "Connector"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Scratch is used to learn programming by:",
+      "o": [
+       "Making spreadsheet",
+       "Joining colourful blocks",
+       "Typing long code only",
+       "Drawing only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bug in program means:",
+      "o": [
+       "Slow internet",
+       "Error in program",
+       "Insect in computer",
+       "Virus only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Debugging means:",
+      "o": [
+       "Deleting program",
+       "Printing program",
+       "Copying program",
+       "Finding and fixing errors in program"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write an algorithm to make a cup of tea in 5 steps.",
+     "Draw flowchart symbols for Start, Process and Decision and label them."
+    ]
+   },
+   "Digital Citizenship": {
+    "mcqs": [
+     {
+      "q": "Digital citizen is a person who:",
+      "o": [
+       "Uses technology responsibly and safely",
+       "Only plays games",
+       "Never uses computer",
+       "Shares passwords"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Netiquette means:",
+      "o": [
+       "Good manners on internet",
+       "Fast internet",
+       "New computer",
+       "Online shopping"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Plagiarism is:",
+      "o": [
+       "Copying others work and claiming as own",
+       "Writing own essay",
+       "Giving reference",
+       "Sharing link"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Copyright protects:",
+      "o": [
+       "Original work of creator",
+       "Computer hardware",
+       "Internet cable",
+       "Keyboard"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We should respect others online by:",
+      "o": [
+       "Sending spam",
+       "Hacking accounts",
+       "Sharing private photos",
+       "Not using abusive language"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Spam email is:",
+      "o": [
+       "Saved email",
+       "Unwanted bulk email",
+       "Important email",
+       "Email from teacher"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Digital footprint is:",
+      "o": [
+       "Foot size",
+       "Computer password",
+       "Mouse pad",
+       "Record of our online activities"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Before posting a photo online, we should think about:",
+      "o": [
+       "Filter only",
+       "Caption only",
+       "Privacy and permission",
+       "Only likes"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Cyberbullying should be reported to:",
+      "o": [
+       "Parent, teacher or trusted adult",
+       "Stranger online",
+       "Nobody",
+       "Friend who bullies"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Using someone else password without permission is:",
+      "o": [
+       "Digital citizenship",
+       "Wrong and illegal",
+       "Smart work",
+       "Allowed for friends"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write five rules of a good digital citizen.",
+     "What is plagiarism and how can students avoid it?"
+    ]
+   }
+  }
+ },
+ "7": {
+  "Computer Science": {
+   "Introduction to Computer": {
+    "mcqs": [
+     {
+      "q": "First generation computers used:",
+      "o": [
+       "Vacuum tubes",
+       "Transistors",
+       "Integrated circuits",
+       "Microprocessors"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Second generation computers used:",
+      "o": [
+       "Transistors",
+       "Vacuum tubes",
+       "VLSI",
+       "Artificial intelligence"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Third generation computers were based on:",
+      "o": [
+       "Vacuum tubes",
+       "Transistors only",
+       "Quantum chips",
+       "Integrated circuits (ICs)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fourth generation computers use:",
+      "o": [
+       "Relays",
+       "Microprocessor",
+       "Vacuum tube",
+       "Punch cards only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Supercomputer is mainly used for:",
+      "o": [
+       "Printing photos",
+       "Weather forecasting and scientific research",
+       "Home typing",
+       "School games"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mainframe computer is used by:",
+      "o": [
+       "Small shop only",
+       "Large organisations like banks",
+       "Single home user",
+       "Children for games"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Embedded computer is found in:",
+      "o": [
+       "Washing machine and microwave",
+       "Desktop only",
+       "Printer paper",
+       "Keyboard"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Binary number system uses digits:",
+      "o": [
+       "1 to 10",
+       "A to F",
+       "0 and 1",
+       "0 to 9"
+      ],
+      "a": 2
+     },
+     {
+      "q": "1 byte is equal to:",
+      "o": [
+       "4 bits",
+       "16 bits",
+       "1024 bits",
+       "8 bits"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Charles Babbage is known as:",
+      "o": [
+       "Inventor of internet",
+       "Founder of Microsoft",
+       "Inventor of mouse",
+       "Father of computer"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Describe any three generations of computers with their main technology.",
+     "Differentiate between supercomputer, mainframe and personal computer."
+    ]
+   },
+   "Hardware and Software": {
+    "mcqs": [
+     {
+      "q": "Motherboard is:",
+      "o": [
+       "External storage",
+       "Input device",
+       "Software",
+       "Main circuit board connecting all parts"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Processor speed is measured in:",
+      "o": [
+       "Pixels",
+       "Watts only",
+       "GHz",
+       "GB"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which memory is volatile and loses data when power off?",
+      "o": [
+       "SSD",
+       "RAM",
+       "ROM",
+       "Hard disk"
+      ],
+      "a": 1
+     },
+     {
+      "q": "SSD is faster than HDD because it has:",
+      "o": [
+       "Bigger size",
+       "More cables",
+       "Rotating disk",
+       "No moving parts, flash memory"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Graphics card helps in:",
+      "o": [
+       "Typing text",
+       "Printing",
+       "Sound only",
+       "Displaying images and video"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Device driver is software that:",
+      "o": [
+       "Deletes virus",
+       "Browses internet",
+       "Helps OS communicate with hardware device",
+       "Drives a car"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Utility software example is:",
+      "o": [
+       "Game",
+       "Browser",
+       "Antivirus and disk cleanup",
+       "MS Word"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Open source software means:",
+      "o": [
+       "Source code is freely available to use and modify",
+       "Paid software only",
+       "Software without name",
+       "Hardware"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which port connects monitor to computer commonly?",
+      "o": [
+       "Ethernet only",
+       "HDMI / VGA port",
+       "USB only for printer",
+       "Audio jack"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Barcode reader is an input device used in:",
+      "o": [
+       "Offices for typing",
+       "Shops to read product codes",
+       "Homes for music",
+       "Schools for printing"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain RAM, ROM and hard disk with their functions.",
+     "What is difference between system software, application software and utility software?"
+    ]
+   },
+   "Operating System": {
+    "mcqs": [
+     {
+      "q": "GUI stands for:",
+      "o": [
+       "General User Internet",
+       "Graphic Unit Input",
+       "Global User Interface",
+       "Graphical User Interface"
+      ],
+      "a": 3
+     },
+     {
+      "q": "CLI means user gives commands by:",
+      "o": [
+       "Typing text commands",
+       "Clicking icons",
+       "Touch screen",
+       "Voice only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Linux is an example of:",
+      "o": [
+       "Game",
+       "Open source operating system",
+       "Word processor",
+       "Browser"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Multitasking in OS means:",
+      "o": [
+       "Printing many pages",
+       "Typing fast",
+       "Running multiple programs at same time",
+       "Using many computers"
+      ],
+      "a": 2
+     },
+     {
+      "q": "File extension .exe usually indicates:",
+      "o": [
+       "Audio file",
+       "Text file",
+       "Executable program file",
+       "Image file"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Folder hierarchy means folders inside folders is called:",
+      "o": [
+       "Shortcut",
+       "Desktop",
+       "Recycle Bin",
+       "Subfolders / nested folders"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Control Panel / Settings is used to:",
+      "o": [
+       "Browse web",
+       "Edit photo",
+       "Change system settings",
+       "Type document"
+      ],
+      "a": 2
+     },
+     {
+      "q": "User account in OS helps to:",
+      "o": [
+       "Connect printer",
+       "Keep personal files and settings separate",
+       "Increase RAM",
+       "Print faster"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Booting process is:",
+      "o": [
+       "Shutting down",
+       "Installing game",
+       "Deleting files",
+       "Starting computer and loading OS"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Safe mode in Windows is used to:",
+      "o": [
+       "Play games safely",
+       "Browse internet safely",
+       "Save files",
+       "Troubleshoot problems with minimal drivers"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Compare GUI and CLI operating systems.",
+     "What happens during booting of a computer? Explain briefly."
+    ]
+   },
+   "Word Processing": {
+    "mcqs": [
+     {
+      "q": "Mail merge is used to:",
+      "o": [
+       "Join images",
+       "Send email only",
+       "Send same letter to many people with different names/addresses",
+       "Merge two computers"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Table in MS Word is made of:",
+      "o": [
+       "Only columns",
+       "Only rows",
+       "Pictures",
+       "Rows and columns"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Find and Replace tool is used to:",
+      "o": [
+       "Find lost file",
+       "Replace computer",
+       "Change font only",
+       "Search a word and replace with another"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Word count tool tells:",
+      "o": [
+       "Spelling only",
+       "Printing cost",
+       "File size only",
+       "Number of words, characters and pages"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Text wrapping around picture means:",
+      "o": [
+       "Text is deleted",
+       "Picture is hidden",
+       "Page is folded",
+       "Text flows around inserted image"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which shortcut is for redo?",
+      "o": [
+       "Ctrl + R",
+       "Ctrl + D",
+       "Ctrl + Y",
+       "Ctrl + Z"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hyperlink in document connects to:",
+      "o": [
+       "Web page or another place in document",
+       "Printer",
+       "Keyboard",
+       "Folder only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Thesaurus in MS Word helps find:",
+      "o": [
+       "Translation only",
+       "Synonyms of words",
+       "Spelling",
+       "Grammar only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Page orientation Portrait means page is:",
+      "o": [
+       "Taller than wide",
+       "Wider than tall",
+       "Square",
+       "Round"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Margins are:",
+      "o": [
+       "Page numbers",
+       "Headings",
+       "Footnotes",
+       "Blank spaces around edges of page"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "How does mail merge help a school send result letters to all students?",
+     "Explain Find & Replace and Thesaurus tools in MS Word."
+    ]
+   },
+   "Spreadsheet Basics": {
+    "mcqs": [
+     {
+      "q": "AVERAGE function in Excel finds:",
+      "o": [
+       "Mean of numbers",
+       "Sum",
+       "Maximum",
+       "Minimum"
+      ],
+      "a": 0
+     },
+     {
+      "q": "MAX function returns:",
+      "o": [
+       "Largest value",
+       "Smallest value",
+       "Average",
+       "Count"
+      ],
+      "a": 0
+     },
+     {
+      "q": "MIN function returns:",
+      "o": [
+       "Largest value",
+       "Sum",
+       "Product",
+       "Smallest value"
+      ],
+      "a": 3
+     },
+     {
+      "q": "COUNT function counts:",
+      "o": [
+       "All cells",
+       "Empty cells",
+       "Text only",
+       "Cells containing numbers"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Formula =A1+B1 will:",
+      "o": [
+       "Add values of A1 and B1",
+       "Multiply A1 B1",
+       "Copy A1",
+       "Delete B1"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Relative cell reference changes when formula is:",
+      "o": [
+       "Printed",
+       "Saved",
+       "Deleted",
+       "Copied to another cell"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sorting data in Excel arranges it in:",
+      "o": [
+       "Random order",
+       "Colour order only",
+       "Size of font",
+       "Ascending or descending order"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Filter in Excel is used to:",
+      "o": [
+       "Show only data meeting a condition",
+       "Delete all data",
+       "Print data",
+       "Colour data"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pie chart shows data as:",
+      "o": [
+       "Parts of a whole in circle slices",
+       "Bars",
+       "Lines",
+       "Points"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Freeze panes keeps:",
+      "o": [
+       "Data deleted",
+       "Sheet locked forever",
+       "Rows/columns visible while scrolling",
+       "Computer frozen"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write Excel formulas for sum, average, maximum and minimum of marks in B2:B6.",
+     "When would you use a bar chart and when a pie chart? Give examples."
+    ]
+   },
+   "Internet and Email": {
+    "mcqs": [
+     {
+      "q": "ISP stands for:",
+      "o": [
+       "Internet Software Program",
+       "Internal System Provider",
+       "International Service Point",
+       "Internet Service Provider"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Modem is used to:",
+      "o": [
+       "Connect computer to internet line",
+       "Print document",
+       "Store data",
+       "Display image"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wi-Fi allows devices to connect to network:",
+      "o": [
+       "Through monitor",
+       "Wirelessly",
+       "Through printer cable",
+       "Through keyboard"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Download means:",
+      "o": [
+       "Receiving file from internet to computer",
+       "Sending file to internet",
+       "Deleting file",
+       "Printing file"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Upload means:",
+      "o": [
+       "Opening file",
+       "Sending file from computer to internet",
+       "Receiving file",
+       "Saving on USB"
+      ],
+      "a": 1
+     },
+     {
+      "q": "BCC in email means recipients are:",
+      "o": [
+       "Deleted",
+       "Hidden from other recipients",
+       "Main recipients",
+       "Copied openly"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Inbox contains:",
+      "o": [
+       "Drafts only",
+       "Received emails",
+       "Sent emails",
+       "Deleted emails"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Draft folder contains:",
+      "o": [
+       "Received emails",
+       "Spam",
+       "Sent emails",
+       "Unsent saved emails"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Phishing email tries to:",
+      "o": [
+       "Steal password and personal information",
+       "Teach computer",
+       "Send homework",
+       "Give free marks"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bookmark in browser saves:",
+      "o": [
+       "Email",
+       "Website address for quick access",
+       "Password",
+       "Downloaded file"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Differentiate between download and upload with examples.",
+     "How can you identify a phishing email? Write three signs."
+    ]
+   },
+   "Programming Basics": {
+    "mcqs": [
+     {
+      "q": "Variable in programming is:",
+      "o": [
+       "Fixed value",
+       "Computer part",
+       "Error",
+       "Named storage location for data that can change"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Constant value:",
+      "o": [
+       "Is deleted",
+       "Is input only",
+       "Does not change during program",
+       "Changes every time"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Data type Integer stores:",
+      "o": [
+       "Decimal numbers",
+       "Text",
+       "True/false only",
+       "Whole numbers"
+      ],
+      "a": 3
+     },
+     {
+      "q": "String data type stores:",
+      "o": [
+       "Sound",
+       "Text / characters",
+       "Numbers only",
+       "Images"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Loop in programming is used to:",
+      "o": [
+       "Stop program",
+       "Print once",
+       "Delete variable",
+       "Repeat instructions"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Conditional statement IF is used for:",
+      "o": [
+       "Decision making",
+       "Repeating",
+       "Storing",
+       "Printing only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In Scratch, sprite is:",
+      "o": [
+       "Character/object that moves on stage",
+       "Background only",
+       "Sound",
+       "Block category"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sequence in programming means:",
+      "o": [
+       "Random order",
+       "Reverse only",
+       "No order",
+       "Instructions executed in order"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Input in a program example is:",
+      "o": [
+       "Computer calculates",
+       "Loop repeats",
+       "User types his name",
+       "Program prints result"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Syntax error occurs when:",
+      "o": [
+       "Rules of programming language are broken",
+       "Logic is wrong",
+       "Computer is off",
+       "File is deleted"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "What is a variable? Give example from a marks-calculating program.",
+     "Write algorithm using IF to check whether a student passed (marks >=33)."
+    ]
+   },
+   "Digital Citizenship": {
+    "mcqs": [
+     {
+      "q": "Intellectual property refers to:",
+      "o": [
+       "Creations of mind like books, music, software",
+       "Land property",
+       "Computer hardware",
+       "Money in bank"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Creative Commons licence allows:",
+      "o": [
+       "Stealing work",
+       "No sharing ever",
+       "Selling without permission",
+       "Sharing work under certain conditions"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Digital divide means gap between people who have:",
+      "o": [
+       "Two computers",
+       "Internet speed only",
+       "Mobile phones",
+       "Access to technology and those who do not"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Online identity should be protected by:",
+      "o": [
+       "Using privacy settings",
+       "Sharing location always",
+       "Public password",
+       "Posting CNIC"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Hate speech online is:",
+      "o": [
+       "Homework help",
+       "News report",
+       "Abusive language against a person/group",
+       "Friendly chat"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fact-checking means:",
+      "o": [
+       "Sharing quickly",
+       "Believing every post",
+       "Deleting news",
+       "Verifying information from reliable sources"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Excessive screen time can cause:",
+      "o": [
+       "More marks always",
+       "Stronger eyes",
+       "Eye strain and sleep problems",
+       "Better health always"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ergonomics in computer use means:",
+      "o": [
+       "Gaming chair only",
+       "Bright screen",
+       "Correct posture and setup to avoid pain",
+       "Fast typing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "E-waste includes:",
+      "o": [
+       "Plastic bottles only",
+       "Old computers, phones and batteries",
+       "Paper waste",
+       "Food waste"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Responsible disposal of e-waste is important because it contains:",
+      "o": [
+       "Harmful chemicals",
+       "Gold only",
+       "Water",
+       "Food"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "How can students reduce digital divide in their community?",
+     "Write rules for healthy and safe screen time for students."
+    ]
+   }
+  }
+ },
+ "9": {
+  "Computer Science": {
+   "Introduction to Computer": {
+    "mcqs": [
+     {
+      "q": "ENIAC, an early electronic computer, was developed in:",
+      "o": [
+       "2000s in Japan",
+       "1960s in Pakistan",
+       "1940s in USA",
+       "1800s in England"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fifth generation computers focus on:",
+      "o": [
+       "Vacuum tubes",
+       "Punch cards",
+       "Mechanical gears",
+       "Artificial intelligence and parallel processing"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Classification by purpose: analog computer measures:",
+      "o": [
+       "Text documents",
+       "Images only",
+       "Continuous physical quantities like temperature",
+       "Discrete digits only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hybrid computer combines features of:",
+      "o": [
+       "Hardware and software",
+       "Input and output",
+       "Analog and digital computers",
+       "Desktop and laptop"
+      ],
+      "a": 2
+     },
+     {
+      "q": "1 kilobyte (KB) in binary measure is:",
+      "o": [
+       "2048 bytes",
+       "1024 bytes",
+       "1000 bytes exactly in all systems",
+       "512 bytes"
+      ],
+      "a": 1
+     },
+     {
+      "q": "1 gigabyte is approximately:",
+      "o": [
+       "1024 kilobytes",
+       "100 megabytes",
+       "10 gigabytes",
+       "1024 megabytes"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ubiquitous computing means computers are:",
+      "o": [
+       "Only in offices",
+       "Very large",
+       "Without software",
+       "Present everywhere in daily objects"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which field uses computers for designing buildings?",
+      "o": [
+       "CAD - Computer Aided Design",
+       "CAM only",
+       "ATM",
+       "POS"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Computer simulation is used to:",
+      "o": [
+       "Print documents",
+       "Store photos",
+       "Send email",
+       "Model real situations safely like flight training"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Limitation of computer is it lacks:",
+      "o": [
+       "Accuracy",
+       "Storage",
+       "Common sense and emotions",
+       "Speed"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Compare analog, digital and hybrid computers with examples.",
+     "Convert 2 MB into KB and bytes and show working."
+    ]
+   },
+   "Hardware and Software": {
+    "mcqs": [
+     {
+      "q": "ALU in CPU performs:",
+      "o": [
+       "Arithmetic and logical operations",
+       "Storing files",
+       "Displaying output",
+       "Connecting internet"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Control Unit of CPU:",
+      "o": [
+       "Performs addition only",
+       "Stores permanent data",
+       "Cools processor",
+       "Directs flow of data and instructions"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cache memory is:",
+      "o": [
+       "Input device",
+       "Optical disk",
+       "Very fast small memory near CPU",
+       "Large slow storage"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which bus carries data between CPU and memory?",
+      "o": [
+       "Address bus only",
+       "Control bus only",
+       "Power bus",
+       "Data bus"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Optical storage device example is:",
+      "o": [
+       "SSD",
+       "USB flash",
+       "DVD",
+       "Hard disk"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Magnetic storage device example is:",
+      "o": [
+       "DVD",
+       "Blu-ray",
+       "Hard disk drive",
+       "CD"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Firmware is software stored in:",
+      "o": [
+       "Cloud only",
+       "ROM / non-volatile memory of device",
+       "RAM only",
+       "Hard disk user folder"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Shareware software is:",
+      "o": [
+       "Completely free forever",
+       "Illegal copy",
+       "Hardware",
+       "Trial version, pay after trial period"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Freeware means software that is:",
+      "o": [
+       "Free to use but copyright retained",
+       "Open source always",
+       "Paid monthly",
+       "Trial only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Biometric input device recognises:",
+      "o": [
+       "Light only",
+       "Fingerprint or face",
+       "Barcode",
+       "Sound"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Draw block diagram of CPU showing ALU, CU and registers and explain each.",
+     "Differentiate between magnetic, optical and solid-state storage."
+    ]
+   },
+   "Operating System": {
+    "mcqs": [
+     {
+      "q": "Kernel is:",
+      "o": [
+       "Application program",
+       "Antivirus",
+       "Core part of operating system managing hardware",
+       "User interface only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Process management in OS deals with:",
+      "o": [
+       "Printing",
+       "File naming",
+       "Wallpaper",
+       "Scheduling and running programs"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Memory management prevents programs from:",
+      "o": [
+       "Running at all",
+       "Saving files",
+       "Displaying",
+       "Using each other's memory space"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Virtual memory uses part of hard disk as:",
+      "o": [
+       "Cache",
+       "ROM",
+       "Extra RAM when RAM is full",
+       "Permanent storage"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fragmentation of disk means files are:",
+      "o": [
+       "Compressed",
+       "Encrypted",
+       "Scattered in pieces slowing access",
+       "Deleted"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Disk defragmentation:",
+      "o": [
+       "Rearranges file pieces together for faster access",
+       "Deletes files",
+       "Formats disk",
+       "Installs OS"
+      ],
+      "a": 0
+     },
+     {
+      "q": "File system NTFS is commonly used in:",
+      "o": [
+       "Android phones only",
+       "Printers",
+       "Routers only",
+       "Windows"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Device driver failure may cause hardware to:",
+      "o": [
+       "Print colour",
+       "Not work properly with OS",
+       "Become faster",
+       "Use less power always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Time-sharing OS allows:",
+      "o": [
+       "One user only",
+       "No programs",
+       "Only games",
+       "Many users to use computer at same time"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Interrupt is signal that tells CPU to:",
+      "o": [
+       "Print",
+       "Pause current task and handle urgent event",
+       "Shut down",
+       "Delete file"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain three main functions of operating system: process, memory and file management.",
+     "What is virtual memory and why is it needed?"
+    ]
+   },
+   "Word Processing": {
+    "mcqs": [
+     {
+      "q": "Styles in MS Word help to apply:",
+      "o": [
+       "Consistent formatting to headings and text",
+       "Internet settings",
+       "Printer settings",
+       "Spelling"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Table of Contents in Word is generated from:",
+      "o": [
+       "Page numbers only",
+       "Images",
+       "Footnotes",
+       "Heading styles"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Footnote is note placed at:",
+      "o": [
+       "Margin only",
+       "Bottom of page",
+       "End of document",
+       "Top of page"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Endnote is placed at:",
+      "o": [
+       "Header",
+       "Footer",
+       "End of document/section",
+       "Bottom of each page"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Track Changes feature is used to:",
+      "o": [
+       "Insert chart",
+       "Show edits made by reviewers",
+       "Track internet",
+       "Count words"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Section break allows different:",
+      "o": [
+       "Colours only",
+       "Printers",
+       "Headers, margins or orientation in parts of document",
+       "Fonts only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Caption in Word is label for:",
+      "o": [
+       "Page",
+       "Paragraph",
+       "Header",
+       "Figure, table or equation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cross-reference links to:",
+      "o": [
+       "Email",
+       "File",
+       "Heading, figure or table elsewhere in document",
+       "Website only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Watermark is:",
+      "o": [
+       "Footnote",
+       "Faint text/image behind page content",
+       "Page border",
+       "Header"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Protect Document feature can restrict:",
+      "o": [
+       "Screen brightness",
+       "Editing of document",
+       "Reading aloud",
+       "Printing colour"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "How do heading styles help create automatic Table of Contents?",
+     "Differentiate footnote, endnote, header and footer."
+    ]
+   },
+   "Spreadsheet Basics": {
+    "mcqs": [
+     {
+      "q": "Absolute reference $A$1 means reference:",
+      "o": [
+       "Does not change when formula copied",
+       "Changes always",
+       "Is deleted",
+       "Is text"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Mixed reference example is:",
+      "o": [
+       "$A$1 only",
+       "Sheet1",
+       "$A1 or A$1",
+       "A1"
+      ],
+      "a": 2
+     },
+     {
+      "q": "IF function in Excel performs:",
+      "o": [
+       "Logical test returning value if true/false",
+       "Addition",
+       "Average",
+       "Sorting"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Formula =IF(A1>=33,\"Pass\",\"Fail\") returns Pass when A1 is:",
+      "o": [
+       "Less than 33",
+       "Zero",
+       "Empty",
+       "33 or more"
+      ],
+      "a": 3
+     },
+     {
+      "q": "VLOOKUP function searches value in:",
+      "o": [
+       "Last row only",
+       "Chart",
+       "Header",
+       "First column of table and returns related value"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Data validation in Excel restricts:",
+      "o": [
+       "File saving",
+       "Chart colour",
+       "Type/range of data entered in cell",
+       "Printing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Conditional formatting changes cell appearance based on:",
+      "o": [
+       "User name",
+       "Date only",
+       "Value condition",
+       "File name"
+      ],
+      "a": 2
+     },
+     {
+      "q": "PivotTable is used to:",
+      "o": [
+       "Draw picture",
+       "Type letter",
+       "Send email",
+       "Summarise and analyse large data"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Goal Seek finds input value needed to achieve:",
+      "o": [
+       "Print layout",
+       "File size",
+       "Desired result",
+       "Maximum chart"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Error #DIV/0! in Excel means:",
+      "o": [
+       "Division by zero",
+       "Missing file",
+       "Wrong spelling",
+       "Printer error"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain relative, absolute and mixed cell references with examples.",
+     "Write IF formula for grades: A if marks>=80 else B, and explain parts."
+    ]
+   },
+   "Internet and Email": {
+    "mcqs": [
+     {
+      "q": "TCP/IP is:",
+      "o": [
+       "Email software",
+       "Antivirus",
+       "Set of protocols for internet communication",
+       "Web browser"
+      ],
+      "a": 2
+     },
+     {
+      "q": "IP address identifies:",
+      "o": [
+       "Email subject",
+       "Device on network",
+       "User name",
+       "Website colour"
+      ],
+      "a": 1
+     },
+     {
+      "q": "DNS converts domain name into:",
+      "o": [
+       "IP address",
+       "Password",
+       "Email",
+       "File"
+      ],
+      "a": 0
+     },
+     {
+      "q": "HTTP is protocol for transferring:",
+      "o": [
+       "Email only",
+       "Files only",
+       "Print jobs",
+       "Web pages"
+      ],
+      "a": 3
+     },
+     {
+      "q": "HTTPS is secure because data is:",
+      "o": [
+       "Encrypted",
+       "Public",
+       "Deleted",
+       "Compressed only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "FTP is used for:",
+      "o": [
+       "Browsing web",
+       "Sending email",
+       "Chatting",
+       "Transferring files between computers"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SMTP protocol is used for:",
+      "o": [
+       "Sending email",
+       "Receiving email only",
+       "Browsing",
+       "File transfer"
+      ],
+      "a": 0
+     },
+     {
+      "q": "POP3 / IMAP protocols are used for:",
+      "o": [
+       "Receiving email",
+       "Sending email",
+       "Web browsing",
+       "Printing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Cloud storage example is:",
+      "o": [
+       "DVD",
+       "Google Drive",
+       "Hard disk",
+       "USB"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bandwidth means:",
+      "o": [
+       "Screen size",
+       "Storage capacity",
+       "Processor speed",
+       "Amount of data transferred per second"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain roles of DNS, IP address and TCP/IP in opening a website.",
+     "Differentiate HTTP and HTTPS and why HTTPS is important for banking."
+    ]
+   },
+   "Programming Basics": {
+    "mcqs": [
+     {
+      "q": "High-level programming language example is:",
+      "o": [
+       "Machine language",
+       "Assembly only",
+       "Binary",
+       "Python"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Compiler translates whole program into machine code:",
+      "o": [
+       "Line by line during execution",
+       "Never",
+       "Only comments",
+       "Before execution at once"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Interpreter translates program:",
+      "o": [
+       "Into flowchart",
+       "Line by line during execution",
+       "Whole at once before",
+       "Into picture"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pseudocode is:",
+      "o": [
+       "Real code",
+       "Machine code",
+       "Error message",
+       "Plain language description of algorithm steps"
+      ],
+      "a": 3
+     },
+     {
+      "q": "For loop is best when number of repetitions is:",
+      "o": [
+       "Unknown",
+       "Zero",
+       "Infinite",
+       "Known in advance"
+      ],
+      "a": 3
+     },
+     {
+      "q": "While loop repeats as long as condition is:",
+      "o": [
+       "Empty",
+       "Deleted",
+       "True",
+       "False"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Array / list stores:",
+      "o": [
+       "Picture",
+       "Sound",
+       "Collection of values under one name",
+       "Single value only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Function in programming is:",
+      "o": [
+       "Reusable block of code performing task",
+       "Variable",
+       "Loop",
+       "Error"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Logic error causes program to:",
+      "o": [
+       "Crash computer",
+       "Delete files",
+       "Give wrong result though it runs",
+       "Not run at all"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In Python, print() function is used to:",
+      "o": [
+       "Store data",
+       "Make loop",
+       "Display output",
+       "Take input"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Differentiate compiler and interpreter.",
+     "Write pseudocode to find largest of three numbers."
+    ]
+   },
+   "Digital Citizenship": {
+    "mcqs": [
+     {
+      "q": "Cybercrime includes:",
+      "o": [
+       "Hacking, identity theft and online fraud",
+       "Using computer for homework",
+       "Sending email to teacher",
+       "Online class"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Identity theft is stealing someone's:",
+      "o": [
+       "Personal information to misuse it",
+       "Computer mouse",
+       "Notebook",
+       "Password book only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Two-factor authentication adds:",
+      "o": [
+       "Faster login",
+       "Extra verification step beyond password",
+       "Second computer",
+       "Two passwords same"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Malware is:",
+      "o": [
+       "Harmful software like virus and ransomware",
+       "Useful software",
+       "Hardware",
+       "Operating system"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ransomware locks files and demands:",
+      "o": [
+       "Homework",
+       "Password change",
+       "Restart",
+       "Money to unlock them"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Phishing and social engineering trick people by:",
+      "o": [
+       "Fast internet",
+       "Free software",
+       "Strong password",
+       "Pretending to be trusted source"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Digital rights management protects:",
+      "o": [
+       "User account",
+       "Digital content from unauthorised copying",
+       "Hardware",
+       "Network cable"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Online reputation is affected by:",
+      "o": [
+       "Internet speed",
+       "Screen size",
+       "Posts, comments and photos we share",
+       "Computer brand"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Accessibility in technology means designing for:",
+      "o": [
+       "People with disabilities also",
+       "Only experts",
+       "Only children",
+       "Only rich users"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Green computing aims to reduce:",
+      "o": [
+       "Screen brightness only",
+       "Internet use",
+       "Energy use and e-waste",
+       "Computer speed"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "How can two-factor authentication and strong passwords prevent identity theft?",
+     "Explain malware types: virus, ransomware and spyware."
+    ]
+   }
+  }
+ },
+ "10": {
+  "Computer Science": {
+   "Introduction to Computer": {
+    "mcqs": [
+     {
+      "q": "Von Neumann architecture is based on:",
+      "o": [
+       "Quantum bits",
+       "Stored program concept",
+       "Punch cards only",
+       "Analog signals"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Quantum computer uses:",
+      "o": [
+       "Transistors only",
+       "Qubits",
+       "Bits only",
+       "Vacuum tubes"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Artificial Intelligence enables computer to:",
+      "o": [
+       "Only store",
+       "Only print",
+       "Learn and make decisions like humans in tasks",
+       "Only calculate"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Machine learning is subset of AI where system learns from:",
+      "o": [
+       "Manual rules only",
+       "Hardware",
+       "Internet cable",
+       "Data and experience"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Internet of Things (IoT) connects:",
+      "o": [
+       "Only phones",
+       "Printers only",
+       "Everyday devices to internet",
+       "Only computers"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Big Data refers to:",
+      "o": [
+       "Large monitor",
+       "Heavy hard disk",
+       "Huge volume of data analysed for patterns",
+       "Big computer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Cloud computing provides services over:",
+      "o": [
+       "USB",
+       "Internet on demand",
+       "Local cable only",
+       "Printer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Augmented Reality overlays digital information on:",
+      "o": [
+       "Virtual world only",
+       "Paper",
+       "Screen saver",
+       "Real world view"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Virtual Reality creates:",
+      "o": [
+       "Fully simulated digital environment",
+       "Real environment",
+       "Printed page",
+       "Audio only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Nanotechnology in computers aims at making components:",
+      "o": [
+       "Analog",
+       "Extremely small at atomic scale",
+       "Very large",
+       "Mechanical"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain stored program concept of Von Neumann architecture.",
+     "How are AI, IoT and cloud computing changing daily life? Give examples."
+    ]
+   },
+   "Hardware and Software": {
+    "mcqs": [
+     {
+      "q": "Multi-core processor has:",
+      "o": [
+       "External memory",
+       "Multiple processing units on one chip",
+       "One core only",
+       "No cache"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Clock speed of CPU determines:",
+      "o": [
+       "Internet speed",
+       "Cycles per second it can execute",
+       "Storage capacity",
+       "Screen resolution"
+      ],
+      "a": 1
+     },
+     {
+      "q": "GPU is specialised for:",
+      "o": [
+       "Network",
+       "Parallel processing of graphics",
+       "Typing",
+       "Storing files"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Motherboard chipset manages communication between:",
+      "o": [
+       "User and printer",
+       "Internet and email",
+       "Keyboard and mouse only",
+       "CPU, memory and peripherals"
+      ],
+      "a": 3
+     },
+     {
+      "q": "RAID technology combines multiple disks for:",
+      "o": [
+       "Speed and/or data redundancy",
+       "Printing",
+       "Display",
+       "Sound"
+      ],
+      "a": 0
+     },
+     {
+      "q": "NVMe SSD connects via PCIe and is:",
+      "o": [
+       "Magnetic",
+       "Faster than SATA SSD",
+       "Slower than HDD",
+       "Optical"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Virtualization allows one physical computer to run:",
+      "o": [
+       "Printer",
+       "Multiple virtual machines",
+       "Only one OS",
+       "No software"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Open source OS kernel Linux is used in:",
+      "o": [
+       "Android and servers",
+       "Only desktop",
+       "Printers",
+       "Calculators"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Proprietary software licence restricts:",
+      "o": [
+       "Using software",
+       "Installing",
+       "Opening",
+       "Copying and modifying source code"
+      ],
+      "a": 3
+     },
+     {
+      "q": "System bus width affects:",
+      "o": [
+       "Amount of data transferred at once",
+       "Monitor colour",
+       "Keyboard size",
+       "Mouse speed"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Why is multi-core processor faster for multitasking? Explain.",
+     "Compare HDD, SATA SSD and NVMe SSD in speed and technology."
+    ]
+   },
+   "Operating System": {
+    "mcqs": [
+     {
+      "q": "Monolithic kernel includes most OS services in:",
+      "o": [
+       "User space only",
+       "Application",
+       "Hardware",
+       "Kernel space"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Microkernel keeps only essential services in kernel, others in:",
+      "o": [
+       "Cache",
+       "BIOS",
+       "User space",
+       "ROM"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Deadlock in OS occurs when processes:",
+      "o": [
+       "Finish quickly",
+       "Share memory",
+       "Print together",
+       "Wait for each other forever"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Scheduling algorithm Round Robin gives each process:",
+      "o": [
+       "Whole CPU",
+       "Fixed time slice in turn",
+       "Highest priority always",
+       "No time"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Paging divides memory into fixed-size blocks called:",
+      "o": [
+       "Pages",
+       "Segments",
+       "Files",
+       "Folders"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Segmentation divides memory into:",
+      "o": [
+       "Variable-size logical segments",
+       "Fixed pages",
+       "Disk blocks",
+       "Registers"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Thrashing occurs when system spends more time:",
+      "o": [
+       "Swapping pages than executing processes",
+       "Printing",
+       "Booting",
+       "Saving"
+      ],
+      "a": 0
+     },
+     {
+      "q": "File allocation table (FAT) keeps track of:",
+      "o": [
+       "Clusters used by files",
+       "User passwords",
+       "Programs",
+       "Print jobs"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Access control list (ACL) defines:",
+      "o": [
+       "File name",
+       "Creation date",
+       "Who can access file and permissions",
+       "File size"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Real-time OS is used where response must be:",
+      "o": [
+       "Slow",
+       "Optional",
+       "Manual",
+       "Immediate and predictable, e.g. medical devices"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain deadlock with example of two processes.",
+     "Compare paging and segmentation in memory management."
+    ]
+   },
+   "Word Processing": {
+    "mcqs": [
+     {
+      "q": "Master document in Word manages:",
+      "o": [
+       "Long document with subdocuments",
+       "Single page",
+       "Email",
+       "Spreadsheet"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bibliography in Word lists:",
+      "o": [
+       "Headings",
+       "Images",
+       "Sources cited in document",
+       "Page numbers"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Citation style APA is used mainly in:",
+      "o": [
+       "Novels",
+       "Poetry",
+       "Newspapers only",
+       "Social sciences research"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Compare Documents feature shows differences between:",
+      "o": [
+       "Two pages only",
+       "Two versions of document",
+       "Two printers",
+       "Two fonts"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Building blocks / Quick Parts allow reuse of:",
+      "o": [
+       "Fonts",
+       "Saved text, headers and cover pages",
+       "Images only",
+       "Tables only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Field in Word document can automatically update:",
+      "o": [
+       "Colour",
+       "Margin",
+       "Printer",
+       "Date, page number or cross-reference"
+      ],
+      "a": 3
+     },
+     {
+      "q": "XML-based .docx format stores document as:",
+      "o": [
+       "Compressed XML parts",
+       "Plain text only",
+       "Image",
+       "Executable"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Accessibility checker in Word finds issues for:",
+      "o": [
+       "People with disabilities reading document",
+       "Printing cost",
+       "Spelling",
+       "Grammar"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Co-authoring in Word Online allows multiple users to:",
+      "o": [
+       "Delete document",
+       "Edit same document simultaneously",
+       "Print together",
+       "Share computer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Version history helps to:",
+      "o": [
+       "Restore earlier version of document",
+       "Count words",
+       "Insert table",
+       "Change font"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Why are citations and bibliography important in research report?",
+     "How do Track Changes and Compare help in collaborative editing?"
+    ]
+   },
+   "Spreadsheet Basics": {
+    "mcqs": [
+     {
+      "q": "SUMIF function adds values that:",
+      "o": [
+       "Meet a given condition",
+       "Are all numbers",
+       "Are text",
+       "Are empty"
+      ],
+      "a": 0
+     },
+     {
+      "q": "COUNTIF counts cells that:",
+      "o": [
+       "Are coloured",
+       "Meet a condition",
+       "Contain formula",
+       "Are merged"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Nested IF is IF function inside:",
+      "o": [
+       "Cell comment",
+       "Print area",
+       "Another IF function",
+       "Chart"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Array formula performs calculation on:",
+      "o": [
+       "Single cell only",
+       "Text",
+       "Image",
+       "Range of values at once"
+      ],
+      "a": 3
+     },
+     {
+      "q": "What-if analysis in Excel helps explore:",
+      "o": [
+       "Effect of changing input values on result",
+       "Printing options",
+       "Font choices",
+       "File location"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Scenario Manager saves different sets of:",
+      "o": [
+       "Input values for comparison",
+       "Charts",
+       "Fonts",
+       "Print settings"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Solver in Excel finds optimal solution under:",
+      "o": [
+       "No conditions",
+       "Text only",
+       "Colour",
+       "Constraints"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Macro in Excel automates tasks using:",
+      "o": [
+       "Chart",
+       "Filter",
+       "VBA code",
+       "Formula only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Data consolidation combines data from:",
+      "o": [
+       "Internet",
+       "Printer",
+       "Multiple ranges/sheets",
+       "One cell"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Trendline in chart shows:",
+      "o": [
+       "General pattern/direction of data",
+       "Exact values",
+       "Axis title",
+       "Legend"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write SUMIF and COUNTIF examples for marks data and explain.",
+     "How does What-if analysis help a shopkeeper plan profit?"
+    ]
+   },
+   "Internet and Email": {
+    "mcqs": [
+     {
+      "q": "IPv4 address is of length:",
+      "o": [
+       "16 bits",
+       "64 bits",
+       "32 bits",
+       "128 bits"
+      ],
+      "a": 2
+     },
+     {
+      "q": "IPv6 address is of length:",
+      "o": [
+       "8 bits",
+       "128 bits",
+       "32 bits",
+       "48 bits"
+      ],
+      "a": 1
+     },
+     {
+      "q": "MAC address identifies:",
+      "o": [
+       "Router password",
+       "Network interface card hardware",
+       "Website",
+       "Email user"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Router forwards data packets between:",
+      "o": [
+       "Keyboard and CPU",
+       "Monitor and speaker",
+       "Different networks",
+       "Same printer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Switch connects devices within:",
+      "o": [
+       "Internet worldwide",
+       "Printer only",
+       "Cloud",
+       "Local area network (LAN)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Firewall protects network by:",
+      "o": [
+       "Filtering incoming/outgoing traffic",
+       "Increasing speed",
+       "Storing data",
+       "Printing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "VPN creates secure encrypted tunnel over:",
+      "o": [
+       "Local cable",
+       "Printer",
+       "USB",
+       "Public internet"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SSL/TLS certificate verifies website identity and enables:",
+      "o": [
+       "Faster download",
+       "Free hosting",
+       "No password",
+       "Encrypted connection"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cookies are small files websites store to remember:",
+      "o": [
+       "Passwords in plain text always",
+       "Viruses",
+       "Hardware",
+       "User preferences and session"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Net neutrality principle says ISPs should treat all internet traffic:",
+      "o": [
+       "Equally without discrimination",
+       "Paid first",
+       "Blocked",
+       "Slowed for free sites"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Why was IPv6 introduced when IPv4 already existed?",
+     "Explain firewall and VPN roles in network security."
+    ]
+   },
+   "Programming Basics": {
+    "mcqs": [
+     {
+      "q": "Object-Oriented Programming is based on:",
+      "o": [
+       "Objects containing data and methods",
+       "Only functions",
+       "Only variables",
+       "Flowcharts"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Class in OOP is:",
+      "o": [
+       "Object itself",
+       "Variable",
+       "Loop",
+       "Blueprint/template for creating objects"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Encapsulation means bundling data with methods and:",
+      "o": [
+       "Overloading",
+       "Hiding internal details",
+       "Copying code",
+       "Inheriting"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Inheritance allows new class to:",
+      "o": [
+       "Repeat code",
+       "Acquire properties of existing class",
+       "Delete parent",
+       "Hide data"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Polymorphism means same method name can:",
+      "o": [
+       "Behave differently in different classes",
+       "Run once",
+       "Store data",
+       "Print"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Recursion is function calling:",
+      "o": [
+       "Printer",
+       "Itself",
+       "Another program",
+       "Operating system"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Stack data structure follows:",
+      "o": [
+       "FIFO",
+       "Random",
+       "Sorted",
+       "LIFO - Last In First Out"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Queue data structure follows:",
+      "o": [
+       "Random",
+       "Tree",
+       "FIFO - First In First Out",
+       "LIFO"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Binary search works efficiently on:",
+      "o": [
+       "Unsorted list",
+       "Text file",
+       "Image",
+       "Sorted list"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Time complexity describes how algorithm running time grows with:",
+      "o": [
+       "Computer brand",
+       "Screen size",
+       "File name",
+       "Input size"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain class, object, inheritance and encapsulation with real-life example.",
+     "Compare stack and queue with examples."
+    ]
+   },
+   "Digital Citizenship": {
+    "mcqs": [
+     {
+      "q": "Digital ethics concerns right and wrong behaviour in:",
+      "o": [
+       "Cooking",
+       "Use of technology",
+       "Driving",
+       "Sports"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Whistleblowing online must balance truth with:",
+      "o": [
+       "Anonymity only",
+       "Privacy and safety of people",
+       "Likes",
+       "Speed"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Algorithmic bias occurs when AI system produces:",
+      "o": [
+       "Accurate always",
+       "No results",
+       "Unfair results due to biased data",
+       "Fast results"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Deepfake is AI-generated media that:",
+      "o": [
+       "Compresses file",
+       "Falsely shows person saying/doing something",
+       "Is real video",
+       "Improves photo"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Data privacy law gives users right to know:",
+      "o": [
+       "Computer price",
+       "Internet speed",
+       "Software code",
+       "How their data is collected and used"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Consent for data collection should be:",
+      "o": [
+       "Automatic",
+       "Informed and freely given",
+       "Hidden",
+       "Forced"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Digital detox means taking break from:",
+      "o": [
+       "Screens and social media",
+       "Food",
+       "Sleep",
+       "Exercise"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sexting / sharing private images of minors is:",
+      "o": [
+       "Harmless joke",
+       "Allowed with friends",
+       "Digital citizenship",
+       "Illegal and harmful"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Responsible AI development requires transparency and:",
+      "o": [
+       "No testing",
+       "Accountability for decisions",
+       "Secrecy",
+       "Bias"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Cyber law in Pakistan, PECA, deals with:",
+      "o": [
+       "Traffic",
+       "Property",
+       "Education",
+       "Electronic crimes"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "What is deepfake and how can citizens verify suspicious videos?",
+     "Why is informed consent important before collecting personal data?"
+    ]
+   }
+  },
+  "Pakistan Studies": {
+   "History of Pakistan": {
+    "mcqs": [
+     {
+      "q": "Pakistan Resolution was passed on:",
+      "o": [
+       "3 June 1947",
+       "25 December 1947",
+       "23 March 1940 at Lahore",
+       "14 August 1947"
+      ],
+      "a": 2
+     },
+     {
+      "q": "3rd June Plan 1947 announced:",
+      "o": [
+       "Partition of British India",
+       "Pakistan Resolution",
+       "First constitution",
+       "Simla Agreement"
+      ],
+      "a": 0
+     },
+     {
+      "q": "First Governor General of Pakistan was:",
+      "o": [
+       "Ayub Khan",
+       "Quaid-e-Azam Muhammad Ali Jinnah",
+       "Liaquat Ali Khan",
+       "Iskander Mirza"
+      ],
+      "a": 1
+     },
+     {
+      "q": "First Prime Minister of Pakistan was:",
+      "o": [
+       "Khawaja Nazimuddin",
+       "Zulfikar Ali Bhutto",
+       "Liaquat Ali Khan",
+       "Muhammad Ali Bogra"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Objective Resolution was passed in:",
+      "o": [
+       "1947",
+       "1956",
+       "1973",
+       "1949"
+      ],
+      "a": 3
+     },
+     {
+      "q": "First Constitution of Pakistan was enforced in:",
+      "o": [
+       "1962",
+       "1973",
+       "1956",
+       "1949"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Pakistan became Islamic Republic under constitution of:",
+      "o": [
+       "1985",
+       "1956",
+       "1947",
+       "1962"
+      ],
+      "a": 1
+     },
+     {
+      "q": "East Pakistan separated and Bangladesh emerged in:",
+      "o": [
+       "1965",
+       "1947",
+       "1988",
+       "1971"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Simla Agreement between Pakistan and India was signed in:",
+      "o": [
+       "1999",
+       "1972",
+       "1965",
+       "1971"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pakistan conducted nuclear tests at Chagai in:",
+      "o": [
+       "2001",
+       "May 1998",
+       "1974",
+       "1988"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Trace main events from Pakistan Resolution 1940 to independence 1947.",
+     "What were causes and results of separation of East Pakistan in 1971?"
+    ]
+   },
+   "Land and People": {
+    "mcqs": [
+     {
+      "q": "Total area of Pakistan is about:",
+      "o": [
+       "881,913 sq km",
+       "500,000 sq km",
+       "1.5 million sq km",
+       "300,000 sq km"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pakistan shares longest border with:",
+      "o": [
+       "Afghanistan",
+       "China",
+       "Iran",
+       "India"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Durand Line is border between Pakistan and:",
+      "o": [
+       "China",
+       "Afghanistan",
+       "India",
+       "Iran"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Highest peak in Pakistan is:",
+      "o": [
+       "Tirich Mir",
+       "K2 (8611 m)",
+       "Nanga Parbat",
+       "Rakaposhi"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Indus River originates from:",
+      "o": [
+       "Tibet / Himalayas region",
+       "Arabian Sea",
+       "Balochistan",
+       "Punjab plains"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Thar Desert is mainly in:",
+      "o": [
+       "Sindh",
+       "Punjab",
+       "Khyber Pakhtunkhwa",
+       "Gilgit"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Cholistan Desert is in:",
+      "o": [
+       "Azad Kashmir",
+       "Punjab (Bahawalpur region)",
+       "Sindh coast",
+       "Balochistan"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pakistan coastline along Arabian Sea is about:",
+      "o": [
+       "500 km",
+       "2000 km",
+       "100 km",
+       "1046 km"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Monsoon rains in Pakistan mainly fall in:",
+      "o": [
+       "October only",
+       "July to September",
+       "December to January",
+       "March to April"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Most fertile agricultural region is:",
+      "o": [
+       "Thar Desert",
+       "Balochistan plateau",
+       "Northern mountains",
+       "Indus plain"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Describe physical regions of Pakistan: mountains, plateau, plain and desert.",
+     "How does Indus River system support agriculture and economy?"
+    ]
+   },
+   "Government of Pakistan": {
+    "mcqs": [
+     {
+      "q": "Constitution of 1973 is:",
+      "o": [
+       "Parliamentary and federal",
+       "Presidential only",
+       "Unitary",
+       "Dictatorial"
+      ],
+      "a": 0
+     },
+     {
+      "q": "National Assembly total seats including reserved are:",
+      "o": [
+       "336",
+       "272",
+       "100",
+       "442"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Senate of Pakistan has total members:",
+      "o": [
+       "100",
+       "104",
+       "64",
+       "96"
+      ],
+      "a": 3
+     },
+     {
+      "q": "President of Pakistan is elected by:",
+      "o": [
+       "Judiciary",
+       "Electoral college of Parliament and provincial assemblies",
+       "Direct public vote",
+       "Army"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Chief Justice heads:",
+      "o": [
+       "Supreme Court of Pakistan",
+       "High Court",
+       "National Assembly",
+       "Senate"
+      ],
+      "a": 0
+     },
+     {
+      "q": "18th Amendment 2010 gave more powers to:",
+      "o": [
+       "President",
+       "Army",
+       "Judiciary only",
+       "Provinces"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Local government system is mentioned in Article:",
+      "o": [
+       "2",
+       "62",
+       "140-A",
+       "25"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Election Commission of Pakistan conducts:",
+      "o": [
+       "Tax collection",
+       "Court trials",
+       "Free and fair elections",
+       "Census only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Federal Shariat Court examines laws according to:",
+      "o": [
+       "International law",
+       "Quran and Sunnah",
+       "British law",
+       "Provincial custom"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Caretaker government is formed to:",
+      "o": [
+       "Amend constitution",
+       "Conduct elections neutrally",
+       "Make long-term policy",
+       "Declare war"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain structure of Parliament: National Assembly and Senate.",
+     "What changes did 18th Amendment bring in federal system?"
+    ]
+   },
+   "Economy of Pakistan": {
+    "mcqs": [
+     {
+      "q": "Agriculture contributes to Pakistan economy by providing:",
+      "o": [
+       "Foreign loans",
+       "Food, raw material and employment",
+       "Only exports",
+       "Only taxes"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Major export of Pakistan is:",
+      "o": [
+       "Cars",
+       "Oil",
+       "Computers",
+       "Textiles"
+      ],
+      "a": 3
+     },
+     {
+      "q": "State Bank of Pakistan is:",
+      "o": [
+       "Central bank of country",
+       "Commercial bank",
+       "Private bank",
+       "Foreign bank"
+      ],
+      "a": 0
+     },
+     {
+      "q": "CPEC connects Gwadar port with:",
+      "o": [
+       "Kashgar, China",
+       "Delhi, India",
+       "Tehran, Iran",
+       "Kabul, Afghanistan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Remittances are money sent by:",
+      "o": [
+       "Banks to IMF",
+       "Exporters to importers",
+       "Overseas Pakistanis to families",
+       "Government to provinces"
+      ],
+      "a": 2
+     },
+     {
+      "q": "GDP means:",
+      "o": [
+       "Tax revenue",
+       "Total value of goods/services produced in country in year",
+       "Government debt",
+       "Export only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Major crops of Pakistan include:",
+      "o": [
+       "Apples only",
+       "Rubber",
+       "Wheat, cotton, rice, sugarcane",
+       "Tea, coffee, cocoa"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Tarbela Dam is built on River:",
+      "o": [
+       "Jhelum",
+       "Chenab",
+       "Ravi",
+       "Indus"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Mangla Dam is built on River:",
+      "o": [
+       "Kabul",
+       "Jhelum",
+       "Indus",
+       "Sutlej"
+      ],
+      "a": 1
+     },
+     {
+      "q": "SEZ in CPEC means:",
+      "o": [
+       "Small Enterprise Zone",
+       "Special Economic Zone",
+       "South East Zone",
+       "State Export Zone"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "How does CPEC affect trade and employment in Pakistan?",
+     "Explain role of agriculture, industry and remittances in economy."
+    ]
+   },
+   "Culture of Pakistan": {
+    "mcqs": [
+     {
+      "q": "Urdu developed as language through interaction of:",
+      "o": [
+       "Chinese",
+       "French",
+       "Persian, Arabic, Turkish and local languages",
+       "English only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allama Iqbal poetry is in Urdu and:",
+      "o": [
+       "Arabic only",
+       "Punjabi",
+       "Persian",
+       "English"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sufi shrines in Pakistan promote message of:",
+      "o": [
+       "Trade only",
+       "Politics",
+       "Love, peace and tolerance",
+       "War"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Lok Virsa Museum in Islamabad preserves:",
+      "o": [
+       "Space technology",
+       "Folk heritage and culture",
+       "Military weapons",
+       "Cars"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Shalwar kameez with waistcoat is national dress for:",
+      "o": [
+       "Men in Pakistan",
+       "Women only",
+       "Children only",
+       "Foreigners"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sindhi topi and Ajrak are symbols of:",
+      "o": [
+       "Sindh culture",
+       "Punjab",
+       "Balochistan",
+       "Gilgit"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Peshawari chappal is traditional footwear of:",
+      "o": [
+       "Sindh",
+       "Punjab plains",
+       "Balochistan coast",
+       "Khyber Pakhtunkhwa"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Basanti / Basant festival traditionally celebrated in Lahore in:",
+      "o": [
+       "Autumn",
+       "Spring season",
+       "Winter",
+       "Monsoon"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Qawwali is devotional music associated with:",
+      "o": [
+       "Sufism",
+       "Rock music",
+       "Classical dance",
+       "Folk theatre only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pakistan national poet is:",
+      "o": [
+       "Mir Taqi Mir",
+       "Allama Muhammad Iqbal",
+       "Faiz Ahmed Faiz",
+       "Hafeez Jalandhari"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "How does cultural diversity strengthen national unity of Pakistan?",
+     "Write about literature, dress and festivals of Pakistan."
+    ]
+   },
+   "Foreign Policy": {
+    "mcqs": [
+     {
+      "q": "Main objective of Pakistan foreign policy is:",
+      "o": [
+       "Stop trade",
+       "Protect sovereignty and promote peace/trade",
+       "Conquer neighbours",
+       "Isolate country"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pakistan is member of United Nations since:",
+      "o": [
+       "1971",
+       "2000",
+       "1947",
+       "1950"
+      ],
+      "a": 2
+     },
+     {
+      "q": "OIC stands for:",
+      "o": [
+       "Open International Council",
+       "Organisation of Islamic Cooperation",
+       "Oil Importing Countries",
+       "Organisation of Indian Countries"
+      ],
+      "a": 1
+     },
+     {
+      "q": "SAARC is regional organisation of:",
+      "o": [
+       "European countries",
+       "African countries",
+       "Arab countries",
+       "South Asian countries"
+      ],
+      "a": 3
+     },
+     {
+      "q": "SCO stands for:",
+      "o": [
+       "South Cooperation Organisation",
+       "State Council Organisation",
+       "Security Council Office",
+       "Shanghai Cooperation Organisation"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Pakistan-China friendship is described as:",
+      "o": [
+       "Cultural only",
+       "All-weather strategic partnership",
+       "Temporary trade",
+       "Military alliance only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Indus Waters Treaty 1960 was signed between Pakistan and:",
+      "o": [
+       "China",
+       "Afghanistan",
+       "Iran",
+       "India"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Pakistan policy on Kashmir is based on:",
+      "o": [
+       "UN resolutions and right of self-determination",
+       "Force only",
+       "Trade",
+       "Silence"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Diplomacy means conducting relations between countries through:",
+      "o": [
+       "War",
+       "Trade embargo only",
+       "Spying",
+       "Negotiation and dialogue"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Pakistan contributes to UN peacekeeping by sending:",
+      "o": [
+       "Trade goods",
+       "Students",
+       "Troops and police for peace missions",
+       "Weapons for war"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain main principles of Pakistan foreign policy.",
+     "How do UN, OIC and SCO memberships benefit Pakistan?"
+    ]
+   },
+   "Population and Society": {
+    "mcqs": [
+     {
+      "q": "Population of Pakistan according to 2023 census is about:",
+      "o": [
+       "300 million",
+       "241 million",
+       "200 million",
+       "180 million"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Most populous province is:",
+      "o": [
+       "Balochistan",
+       "Punjab",
+       "Sindh",
+       "Khyber Pakhtunkhwa"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Urbanisation means increasing proportion of people living in:",
+      "o": [
+       "Villages",
+       "Deserts",
+       "Mountains",
+       "Cities"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Literacy rate means percentage of people who can:",
+      "o": [
+       "Use computer",
+       "Speak English",
+       "Read and write",
+       "Drive"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Article 25-A of constitution guarantees free education for children aged:",
+      "o": [
+       "5 to 10 years",
+       "5 to 16 years",
+       "3 to 10 years",
+       "10 to 18 years"
+      ],
+      "a": 1
+     },
+     {
+      "q": "High population growth puts pressure on:",
+      "o": [
+       "Empty land",
+       "Sea",
+       "Mountains",
+       "Jobs, housing, schools and health"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Joint family system is common in Pakistan where:",
+      "o": [
+       "Children live alone",
+       "No family",
+       "Extended family lives together",
+       "Only parents live"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Women empowerment includes access to:",
+      "o": [
+       "No voting",
+       "No property",
+       "Education, health and employment",
+       "Only home"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Poverty alleviation programmes include:",
+      "o": [
+       "CPEC only",
+       "Motorway",
+       "Dam building only",
+       "Benazir Income Support Programme"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Census in Pakistan is conducted by:",
+      "o": [
+       "State Bank",
+       "NADRA only",
+       "Pakistan Bureau of Statistics",
+       "Election Commission"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "What problems does rapid population growth create and how can they be solved?",
+     "How can education improve society and economy of Pakistan?"
+    ]
+   },
+   "National Heroes": {
+    "mcqs": [
+     {
+      "q": "Quaid-e-Azam gave motto:",
+      "o": [
+       "Faith, Unity, Discipline",
+       "Work, Work, Work only",
+       "Unity only",
+       "Freedom only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Allama Iqbal presented idea of separate Muslim state in:",
+      "o": [
+       "Pakistan Resolution",
+       "Objective Resolution",
+       "14 Points",
+       "Allahabad Address 1930"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fatima Jinnah is known as:",
+      "o": [
+       "Madar-e-Millat (Mother of Nation)",
+       "First woman PM",
+       "First woman governor",
+       "Poet of East"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Liaquat Ali Khan is known as:",
+      "o": [
+       "Madar-e-Millat",
+       "Sir Syed",
+       "Shaheed-e-Millat",
+       "Quaid-e-Azam"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sir Syed Ahmad Khan founded:",
+      "o": [
+       "Aligarh Muslim University / MAO College",
+       "Pakistan",
+       "Muslim League",
+       "Deoband"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Maulana Muhammad Ali Jauhar was leader of:",
+      "o": [
+       "Non-cooperation only",
+       "Khilafat Movement",
+       "Pakistan Movement only",
+       "Quit India"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Benazir Bhutto was first woman Prime Minister of:",
+      "o": [
+       "India",
+       "Bangladesh",
+       "Turkey",
+       "Pakistan and Muslim world"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Abdul Sattar Edhi founded:",
+      "o": [
+       "Pakistan",
+       "State Bank",
+       "PIA",
+       "Edhi Foundation welfare services"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Dr Abdus Salam won Nobel Prize in:",
+      "o": [
+       "Peace",
+       "Literature",
+       "Physics",
+       "Chemistry"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Arfa Karim was famous young:",
+      "o": [
+       "Cricketer",
+       "Singer",
+       "Politician",
+       "Computer prodigy / Microsoft certified professional"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write life and services of Quaid-e-Azam or Allama Iqbal for Pakistan.",
+     "How did Abdul Sattar Edhi and Fatima Jinnah serve the nation?"
+    ]
+   }
+  }
+ }
+}

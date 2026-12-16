@@ -1,0 +1,6940 @@
+{
+ "5": {
+  "Islamiat": {
+   "Imaan and Beliefs": {
+    "mcqs": [
+     {
+      "q": "What is the first Kalima called?",
+      "o": [
+       "Kalima Tayyiba",
+       "Kalima Shahadat",
+       "Kalima Tamjeed",
+       "Kalima Tauheed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "La ilaha illallah means:",
+      "o": [
+       "Allah is Most Merciful",
+       "Muhammad (SAW) is a prophet",
+       "Prayer is obligatory",
+       "There is no god but Allah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Belief in the Oneness of Allah is called:",
+      "o": [
+       "Shirk",
+       "Kufr",
+       "Tawhid",
+       "Nifaq"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Who brought revelation to Prophet Muhammad (SAW)?",
+      "o": [
+       "Angel Mikaeel (AS)",
+       "Angel Jibreel (AS)",
+       "Angel Israfeel (AS)",
+       "Angel Izraeel (AS)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The final revealed book is:",
+      "o": [
+       "The Holy Quran",
+       "The Torah",
+       "The Zabur",
+       "The Injeel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Torah was revealed to:",
+      "o": [
+       "Prophet Isa (AS)",
+       "Prophet Dawud (AS)",
+       "Prophet Ibrahim (AS)",
+       "Prophet Musa (AS)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The Zabur was revealed to:",
+      "o": [
+       "Prophet Musa (AS)",
+       "Prophet Yusuf (AS)",
+       "Prophet Dawud (AS)",
+       "Prophet Nuh (AS)"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Injeel was revealed to:",
+      "o": [
+       "Prophet Ibrahim (AS)",
+       "Prophet Isa (AS)",
+       "Prophet Ismail (AS)",
+       "Prophet Hud (AS)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many articles of faith are mentioned in Iman-e-Mufassal?",
+      "o": [
+       "Seven",
+       "Five",
+       "Six",
+       "Four"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Belief in the Day of Judgement means believing:",
+      "o": [
+       "Life ends forever at death",
+       "Only prophets are judged",
+       "Deeds are not recorded",
+       "We will be accountable for our deeds"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write the first Kalima and its meaning.",
+     "Name three articles of faith and explain one."
+    ]
+   },
+   "Seerat of Prophet Muhammad (SAW)": {
+    "mcqs": [
+     {
+      "q": "Prophet Muhammad (SAW) was born in:",
+      "o": [
+       "Makkah",
+       "Madinah",
+       "Taif",
+       "Jerusalem"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The year of the Prophet's (SAW) birth is known as:",
+      "o": [
+       "Year of Sorrow",
+       "Year of Delegations",
+       "Year of Conquest",
+       "Year of the Elephant"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The father of Prophet Muhammad (SAW) was:",
+      "o": [
+       "Abu Talib",
+       "Abdul Muttalib",
+       "Abdullah",
+       "Hamzah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The mother of Prophet Muhammad (SAW) was:",
+      "o": [
+       "Halimah",
+       "Aminah",
+       "Khadijah",
+       "Fatimah"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The Prophet (SAW) was nursed in childhood by:",
+      "o": [
+       "Halimah Saadiyah",
+       "Aminah",
+       "Barakah",
+       "Safiyyah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "After his grandfather's death, the Prophet (SAW) was cared for by:",
+      "o": [
+       "Abbas",
+       "Hamzah",
+       "Abu Lahab",
+       "Abu Talib"
+      ],
+      "a": 3
+     },
+     {
+      "q": "People of Makkah called the Prophet (SAW) Al-Amin because he was:",
+      "o": [
+       "Wealthy",
+       "A poet",
+       "Trustworthy",
+       "A merchant king"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Muhammad (SAW) married Khadijah (RA) at the age of:",
+      "o": [
+       "40 years",
+       "25 years",
+       "20 years",
+       "30 years"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The first revelation came in:",
+      "o": [
+       "Cave Hira",
+       "Cave Thawr",
+       "Mount Uhud",
+       "Masjid al-Haram"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The first revealed word was:",
+      "o": [
+       "Qul (Say)",
+       "Alhamdu (Praise)",
+       "Yasin",
+       "Iqra (Read)"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write five facts about birth and childhood of Prophet (SAW).",
+     "Why was Prophet (SAW) called Al-Amin? Explain."
+    ]
+   },
+   "Prayer (Namaz)": {
+    "mcqs": [
+     {
+      "q": "How many obligatory prayers are there each day?",
+      "o": [
+       "Five",
+       "Three",
+       "Four",
+       "Six"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The dawn prayer is called:",
+      "o": [
+       "Zuhr",
+       "Asr",
+       "Isha",
+       "Fajr"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The midday prayer is called:",
+      "o": [
+       "Fajr",
+       "Maghrib",
+       "Zuhr",
+       "Isha"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The afternoon prayer is called:",
+      "o": [
+       "Zuhr",
+       "Asr",
+       "Fajr",
+       "Maghrib"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The sunset prayer is called:",
+      "o": [
+       "Maghrib",
+       "Isha",
+       "Asr",
+       "Fajr"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The night prayer is called:",
+      "o": [
+       "Maghrib",
+       "Zuhr",
+       "Fajr",
+       "Isha"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Muslims face which direction in prayer?",
+      "o": [
+       "The sunrise",
+       "Jerusalem today",
+       "The Kaaba (Qibla)",
+       "The north"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wudu is:",
+      "o": [
+       "A type of fasting",
+       "Ritual washing before prayer",
+       "Charity",
+       "Pilgrimage"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The call to prayer is called:",
+      "o": [
+       "Adhan",
+       "Iqamah",
+       "Khutbah",
+       "Takbir"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The call just before congregation begins is:",
+      "o": [
+       "Adhan",
+       "Salam",
+       "Dua",
+       "Iqamah"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Name five daily prayers and their Fard rakahs.",
+     "Write steps of Wudu in order."
+    ]
+   },
+   "Fasting and Zakat": {
+    "mcqs": [
+     {
+      "q": "Fasting in which month is obligatory?",
+      "o": [
+       "Ramadan",
+       "Shawwal",
+       "Muharram",
+       "Rabi al-Awwal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The pre-dawn meal before fasting is:",
+      "o": [
+       "Iftar",
+       "Taraweeh",
+       "Fitrana",
+       "Suhoor"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Breaking the fast at sunset is:",
+      "o": [
+       "Suhoor",
+       "Sadaqah",
+       "Iftar",
+       "Zakat"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Eid after Ramadan is:",
+      "o": [
+       "Eid al-Adha",
+       "Eid al-Fitr",
+       "Ashura",
+       "Laylatul Qadr"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The Night of Decree in Ramadan is:",
+      "o": [
+       "Laylatul Qadr",
+       "Laylatul Miraj",
+       "Shab-e-Barat",
+       "Ashura"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Laylatul Qadr is better than:",
+      "o": [
+       "A hundred nights",
+       "One year",
+       "Ten days",
+       "A thousand months"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fasting teaches mainly:",
+      "o": [
+       "Wealth",
+       "Fame",
+       "Taqwa (God-consciousness) and self-control",
+       "Competition"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Zakat is obligatory on:",
+      "o": [
+       "All income daily",
+       "Qualifying wealth above Nisab",
+       "Food only",
+       "Land only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The usual Zakat rate on money is:",
+      "o": [
+       "2.5 percent",
+       "10 percent",
+       "5 percent",
+       "1 percent"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Nisab is:",
+      "o": [
+       "The fast-breaking meal",
+       "A charity box",
+       "The Eid prayer",
+       "The minimum threshold for Zakat"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write benefits of fasting in Ramadan.",
+     "Explain Suhoor, Iftar and Laylatul Qadr."
+    ]
+   },
+   "Good Manners (Akhlaq)": {
+    "mcqs": [
+     {
+      "q": "Saying Assalamu Alaikum means:",
+      "o": [
+       "Peace be upon you",
+       "Good morning only",
+       "Thank you",
+       "Goodbye"
+      ],
+      "a": 0
+     },
+     {
+      "q": "When meeting elders, a Muslim child should:",
+      "o": [
+       "Ignore them",
+       "Shout",
+       "Run away",
+       "Greet respectfully"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Truthfulness is called:",
+      "o": [
+       "Kidhb",
+       "Hasad",
+       "Sidq",
+       "Ghibah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Lying is:",
+      "o": [
+       "A good habit",
+       "Forbidden and harmful",
+       "Allowed for fun",
+       "A sign of cleverness"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Kindness to parents is:",
+      "o": [
+       "A great duty in Islam",
+       "Optional",
+       "Only on Eid",
+       "Only when they are rich"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Respecting teachers helps us:",
+      "o": [
+       "Avoid homework",
+       "Become famous",
+       "Skip prayer",
+       "Gain knowledge and good character"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sharing with friends shows:",
+      "o": [
+       "Selfishness",
+       "Pride",
+       "Generosity",
+       "Anger"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Saying Alhamdulillah expresses:",
+      "o": [
+       "Anger",
+       "Gratitude to Allah",
+       "Fear only",
+       "Pride"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Saying In Sha Allah means:",
+      "o": [
+       "If Allah wills",
+       "Definitely by my power",
+       "Never",
+       "Tomorrow"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Keeping a promise is:",
+      "o": [
+       "Unimportant",
+       "Only for adults",
+       "Optional",
+       "A sign of a believer"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write five good manners for daily life.",
+     "Explain kindness to parents and teachers."
+    ]
+   },
+   "Stories of Prophets": {
+    "mcqs": [
+     {
+      "q": "The first human and prophet was:",
+      "o": [
+       "Adam (AS)",
+       "Nuh (AS)",
+       "Ibrahim (AS)",
+       "Idris (AS)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet Nuh (AS) built:",
+      "o": [
+       "The Kaaba",
+       "A palace",
+       "A temple",
+       "An ark"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prophet Ibrahim (AS) is known as:",
+      "o": [
+       "Kalimullah",
+       "Ruhullah",
+       "Khalilullah (Friend of Allah)",
+       "Safiyullah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Musa (AS) is known as:",
+      "o": [
+       "Khalilullah",
+       "Kalimullah (who spoke to Allah)",
+       "Ruhullah",
+       "Habibullah"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prophet Isa (AS) is known as:",
+      "o": [
+       "Ruhullah",
+       "Kalimullah",
+       "Khalilullah",
+       "Safiyullah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet Ismail (AS) helped his father build:",
+      "o": [
+       "The ark",
+       "Jerusalem temple",
+       "A dam",
+       "The Kaaba"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prophet Yusuf (AS) interpreted:",
+      "o": [
+       "Stars for fortune",
+       "Hand lines",
+       "Dreams",
+       "Weather only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Yunus (AS) was swallowed by:",
+      "o": [
+       "A lion",
+       "A great fish",
+       "A whale shark only in story books",
+       "A snake"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prophet Ayyub (AS) is famous for:",
+      "o": [
+       "Patience in illness",
+       "Building ark",
+       "Interpreting dreams",
+       "Defeating Pharaoh"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet Dawud (AS) defeated:",
+      "o": [
+       "Pharaoh",
+       "Namrud",
+       "Qarun",
+       "Jalut (Goliath)"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write story of Prophet Nuh (AS) and lesson.",
+     "Describe Prophet Ibrahim (AS) breaking idols."
+    ]
+   },
+   "Rights of Others": {
+    "mcqs": [
+     {
+      "q": "Parents have the right to:",
+      "o": [
+       "Kindness and respect",
+       "Obedience in sin",
+       "Being ignored",
+       "Harsh words"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A neighbour has the right to:",
+      "o": [
+       "Our property",
+       "Our secrets",
+       "Being disturbed",
+       "Safety from our harm"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Teachers have the right to:",
+      "o": [
+       "Disobedience",
+       "Mockery",
+       "Respect and attention",
+       "Being ignored"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Orphans should be treated with:",
+      "o": [
+       "Neglect",
+       "Kindness and protection of their property",
+       "Harshness",
+       "Taking their wealth"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The poor have a right in:",
+      "o": [
+       "The wealth of the rich through Zakat",
+       "Only prayers",
+       "Nothing",
+       "Only Eid food"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A guest should be:",
+      "o": [
+       "Ignored",
+       "Turned away rudely",
+       "Charged for water",
+       "Honoured and fed"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Workers should be paid:",
+      "o": [
+       "Late always",
+       "Less than agreed",
+       "Promptly and fairly",
+       "Only with praise"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Children have the right to:",
+      "o": [
+       "Neglect",
+       "Care, education and kind upbringing",
+       "Harsh punishment always",
+       "No play ever"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Elderly people deserve:",
+      "o": [
+       "Respect and help",
+       "Mockery",
+       "Neglect",
+       "Being pushed aside"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Animals have the right to:",
+      "o": [
+       "Overloading",
+       "Starvation",
+       "Beating",
+       "Food, water and no cruelty"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write rights of parents and neighbours.",
+     "Explain rights of orphans and poor."
+    ]
+   },
+   "Cleanliness and Honesty": {
+    "mcqs": [
+     {
+      "q": "Cleanliness is described in hadith as:",
+      "o": [
+       "Half of faith",
+       "Unimportant",
+       "Only for Eid",
+       "Only in mosque"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Washing hands before eating is:",
+      "o": [
+       "Forbidden",
+       "Waste",
+       "Only for guests",
+       "Good hygiene and Sunnah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Brushing teeth with Miswak is:",
+      "o": [
+       "Forbidden",
+       "Only in Ramadan",
+       "Sunnah",
+       "Harmful"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Keeping clothes clean is:",
+      "o": [
+       "Pride",
+       "Part of purity",
+       "Waste",
+       "Only for rich"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Littering in public places is:",
+      "o": [
+       "Wrong and harmful",
+       "Allowed",
+       "Fun",
+       "Recommended"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Washing after using toilet is:",
+      "o": [
+       "Optional always",
+       "Forbidden",
+       "Only with soap",
+       "Necessary cleanliness (Istinja)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Trimming nails is:",
+      "o": [
+       "Forbidden",
+       "Only for adults",
+       "Fitrah (natural cleanliness)",
+       "Unimportant"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Bathing on Friday (Ghusl) is:",
+      "o": [
+       "Forbidden",
+       "Recommended / Sunnah",
+       "Only in summer",
+       "Obligatory for children"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Honesty in speech is called:",
+      "o": [
+       "Sidq",
+       "Kidhb",
+       "Hasad",
+       "Ghibah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Cheating in exams is:",
+      "o": [
+       "Cleverness",
+       "Allowed if hard",
+       "Recommended",
+       "Dishonesty and sin"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write five cleanliness habits from Islam.",
+     "Explain Miswak, Wudu and Ghusl importance."
+    ]
+   }
+  }
+ },
+ "6": {
+  "Islamiat": {
+   "Imaan and Beliefs": {
+    "mcqs": [
+     {
+      "q": "Ar-Rahman means Allah is:",
+      "o": [
+       "All-Knowing",
+       "All-Hearing",
+       "The Provider",
+       "Most Merciful"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Aleem means Allah is:",
+      "o": [
+       "Most Forgiving",
+       "The Creator",
+       "All-Knowing",
+       "The King"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Associating partners with Allah is called:",
+      "o": [
+       "Tawhid",
+       "Shirk",
+       "Ihsan",
+       "Taqwa"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The angels are created from:",
+      "o": [
+       "Light (Noor)",
+       "Clay",
+       "Fire",
+       "Water"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Human beings were created from:",
+      "o": [
+       "Light",
+       "Fire",
+       "Air",
+       "Clay"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Jinn were created from:",
+      "o": [
+       "Clay",
+       "Light",
+       "Smokeless fire",
+       "Water"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which angel is responsible for rain and sustenance by Allah's command?",
+      "o": [
+       "Jibreel (AS)",
+       "Mikaeel (AS)",
+       "Israfeel (AS)",
+       "Ridwan (AS)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which angel will blow the trumpet?",
+      "o": [
+       "Israfeel (AS)",
+       "Mikaeel (AS)",
+       "Jibreel (AS)",
+       "Malik (AS)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Kiraman Katibeen are angels who:",
+      "o": [
+       "Guard Paradise",
+       "Bring rain",
+       "Blow the trumpet",
+       "Record human deeds"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Belief in Qadr means belief in:",
+      "o": [
+       "Only human power",
+       "Chance without Allah",
+       "Allah's decree and divine measure",
+       "The stars controlling life"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain Tawhid and why shirk is forbidden.",
+     "Write about belief in angels with two examples."
+    ]
+   },
+   "Seerat of Prophet Muhammad (SAW)": {
+    "mcqs": [
+     {
+      "q": "The first person to believe in the Prophet (SAW) was:",
+      "o": [
+       "Abu Bakr (RA)",
+       "Ali (RA)",
+       "Zayd (RA)",
+       "Khadijah (RA)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The first man to accept Islam was:",
+      "o": [
+       "Umar (RA)",
+       "Uthman (RA)",
+       "Abu Bakr (RA)",
+       "Bilal (RA)"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The first muezzin of Islam was:",
+      "o": [
+       "Zayd ibn Harithah (RA)",
+       "Bilal ibn Rabah (RA)",
+       "Salman al-Farsi (RA)",
+       "Ammar ibn Yasir (RA)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The migration from Makkah to Madinah is called:",
+      "o": [
+       "Hijrah",
+       "Isra",
+       "Miraj",
+       "Bayt"
+      ],
+      "a": 0
+     },
+     {
+      "q": "During Hijrah, the Prophet (SAW) stayed in Cave Thawr with:",
+      "o": [
+       "Ali (RA)",
+       "Umar (RA)",
+       "Hamzah (RA)",
+       "Abu Bakr (RA)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The first mosque built in Islam at Quba was:",
+      "o": [
+       "Masjid Nabawi",
+       "Masjid al-Haram",
+       "Masjid Quba",
+       "Masjid al-Aqsa"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Prophet's Mosque in Madinah is:",
+      "o": [
+       "Masjid Quba",
+       "Masjid an-Nabawi",
+       "Masjid al-Qiblatain",
+       "Masjid al-Haram"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Muslims who migrated from Makkah were called:",
+      "o": [
+       "Muhajireen",
+       "Ansar",
+       "Quraysh",
+       "Sahabah only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Muslims of Madinah who helped the migrants were called:",
+      "o": [
+       "Muhajireen",
+       "Tabieen",
+       "Quraysh",
+       "Ansar"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The change of Qibla was from Jerusalem to:",
+      "o": [
+       "Masjid Nabawi",
+       "Taif",
+       "The Kaaba in Makkah",
+       "Mount Safa"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe first revelation in Cave Hira.",
+     "Write about Hijrah and its lessons."
+    ]
+   },
+   "Prayer (Namaz)": {
+    "mcqs": [
+     {
+      "q": "How many Fard rakahs are in Fajr?",
+      "o": [
+       "3",
+       "4",
+       "1",
+       "2"
+      ],
+      "a": 3
+     },
+     {
+      "q": "How many Fard rakahs are in Zuhr?",
+      "o": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How many Fard rakahs are in Asr?",
+      "o": [
+       "2",
+       "4",
+       "3",
+       "5"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many Fard rakahs are in Maghrib?",
+      "o": [
+       "3",
+       "2",
+       "4",
+       "5"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many Fard rakahs are in Isha?",
+      "o": [
+       "2",
+       "3",
+       "5",
+       "4"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Bowing in prayer is called:",
+      "o": [
+       "Sujood",
+       "Qiyam",
+       "Ruku",
+       "Tashahhud"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prostration in prayer is called:",
+      "o": [
+       "Ruku",
+       "Sujood",
+       "Qaada",
+       "Takbir"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Standing in prayer is called:",
+      "o": [
+       "Qiyam",
+       "Ruku",
+       "Sujood",
+       "Salam"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prayer ends with:",
+      "o": [
+       "Adhan",
+       "Iqamah",
+       "Khutbah",
+       "Salam to right and left"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Friday congregational prayer is:",
+      "o": [
+       "Eid",
+       "Janaza",
+       "Jumuah",
+       "Taraweeh"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain importance of praying on time.",
+     "Describe Adhan and Iqamah difference."
+    ]
+   },
+   "Fasting and Zakat": {
+    "mcqs": [
+     {
+      "q": "Zakat is paid after wealth remains for:",
+      "o": [
+       "One month",
+       "Ten years",
+       "One week",
+       "One lunar year"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Charity given voluntarily is:",
+      "o": [
+       "Zakat",
+       "Fitrana only",
+       "Sadaqah",
+       "Jizyah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Zakat al-Fitr is given:",
+      "o": [
+       "After Eid al-Adha",
+       "Before Eid al-Fitr prayer",
+       "In Muharram",
+       "Only in Hajj"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Who may receive Zakat?",
+      "o": [
+       "The poor and needy among eligible categories",
+       "Anyone wealthy",
+       "Only relatives",
+       "Only mosque staff"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fasting is exempted for:",
+      "o": [
+       "Healthy adults",
+       "Students always",
+       "Workers always",
+       "The sick and travellers (with making up)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Missed Ramadan fasts due to illness are:",
+      "o": [
+       "Ignored forever",
+       "Paid as Zakat",
+       "Made up later (Qaza)",
+       "Replaced by prayer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fidya is:",
+      "o": [
+       "Eid gift",
+       "Feeding the poor for those unable to fast permanently",
+       "Zakat on gold",
+       "A voluntary fast"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Voluntary fasts on Mondays and Thursdays are:",
+      "o": [
+       "Sunnah",
+       "Obligatory",
+       "Forbidden",
+       "Only in Ramadan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fasting on the Day of Arafah is recommended for:",
+      "o": [
+       "Pilgrims at Arafah",
+       "Everyone obligatory",
+       "No one",
+       "Non-pilgrims"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Ashura fast is on:",
+      "o": [
+       "1 Ramadan",
+       "27 Rajab",
+       "10 Muharram",
+       "15 Shaban"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Define Zakat, Nisab and rate on money.",
+     "Who can receive Zakat? Name categories."
+    ]
+   },
+   "Good Manners (Akhlaq)": {
+    "mcqs": [
+     {
+      "q": "Backbiting someone is called:",
+      "o": [
+       "Hasad",
+       "Sidq",
+       "Sabr",
+       "Ghibah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Envy is called:",
+      "o": [
+       "Shukr",
+       "Sabr",
+       "Hasad",
+       "Ihsan"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Patience is called:",
+      "o": [
+       "Shukr",
+       "Sabr",
+       "Sidq",
+       "Adl"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Gratitude is called:",
+      "o": [
+       "Shukr",
+       "Sabr",
+       "Hasad",
+       "Kibr"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Arrogance is called:",
+      "o": [
+       "Tawadu",
+       "Sidq",
+       "Rahmah",
+       "Kibr"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Humility is called:",
+      "o": [
+       "Kibr",
+       "Hasad",
+       "Tawadu",
+       "Ghibah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Forgiving others is:",
+      "o": [
+       "Weakness always",
+       "Loved by Allah",
+       "Forbidden",
+       "Only for prophets"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Controlling anger is:",
+      "o": [
+       "A quality of the righteous",
+       "Impossible",
+       "Unimportant",
+       "A sign of pride"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Prophet (SAW) said the strong person is one who:",
+      "o": [
+       "Defeats everyone",
+       "Shouts loudest",
+       "Never forgives",
+       "Controls himself in anger"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Helping a neighbour in need shows:",
+      "o": [
+       "Showing off always",
+       "Wasting time",
+       "Good Akhlaq",
+       "Pride"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Why is truthfulness important? Give example.",
+     "Write about controlling anger in Islam."
+    ]
+   },
+   "Stories of Prophets": {
+    "mcqs": [
+     {
+      "q": "Prophet Sulaiman (AS) could understand:",
+      "o": [
+       "Only humans",
+       "Only angels",
+       "No one",
+       "The speech of birds and animals by Allah's gift"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prophet Musa (AS) led Bani Israel out of:",
+      "o": [
+       "Babylon",
+       "Makkah",
+       "Egypt",
+       "Yemen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Pharaoh drowned while pursuing:",
+      "o": [
+       "Yusuf (AS)",
+       "Musa (AS) and Bani Israel",
+       "Ibrahim (AS)",
+       "Lut (AS)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prophet Hud (AS) was sent to:",
+      "o": [
+       "People of Aad",
+       "People of Thamud",
+       "People of Madyan",
+       "Bani Israel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet Salih (AS) was sent to:",
+      "o": [
+       "People of Aad",
+       "People of Lut",
+       "Quraysh",
+       "People of Thamud"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The she-camel was a sign for the people of:",
+      "o": [
+       "Hud (AS)",
+       "Shuayb (AS)",
+       "Salih (AS)",
+       "Lut (AS)"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Shuayb (AS) warned his people against:",
+      "o": [
+       "Building towers",
+       "Cheating in measure and weight",
+       "Worshipping sun only",
+       "Refusing rain"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prophet Lut (AS) warned his people against:",
+      "o": [
+       "Immoral acts",
+       "Cheating scales",
+       "Killing camel",
+       "Building ark"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet Yaqub (AS) was father of:",
+      "o": [
+       "Musa (AS)",
+       "Isa (AS)",
+       "Ismail (AS)",
+       "Yusuf (AS)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prophet Ishaq (AS) was son of:",
+      "o": [
+       "Nuh (AS)",
+       "Adam (AS)",
+       "Ibrahim (AS)",
+       "Zakariya (AS)"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write about Prophet Yusuf (AS) patience and forgiveness.",
+     "Explain Musa (AS) and Pharaoh story lessons."
+    ]
+   },
+   "Rights of Others": {
+    "mcqs": [
+     {
+      "q": "Public property should be:",
+      "o": [
+       "Stolen",
+       "Wasted",
+       "Written on",
+       "Protected, not damaged"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Roads should be kept:",
+      "o": [
+       "Blocked",
+       "Dirty",
+       "Clear of harm and litter",
+       "For parking only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Borrowed items must be:",
+      "o": [
+       "Kept forever",
+       "Returned to owner",
+       "Sold",
+       "Damaged"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A trust (Amanah) must be:",
+      "o": [
+       "Delivered to its rightful owner",
+       "Used for oneself",
+       "Hidden",
+       "Sold"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In trade, a buyer has the right to:",
+      "o": [
+       "Cheating",
+       "Hidden defects",
+       "False oaths",
+       "Honest description and fair measure"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A seller must not:",
+      "o": [
+       "Tell truth",
+       "Give fair weight",
+       "Hide defects in goods",
+       "Be polite"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Backbiting violates a person's right to:",
+      "o": [
+       "Property",
+       "Honour and reputation",
+       "Food",
+       "Travel"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Spying on others is:",
+      "o": [
+       "Forbidden",
+       "Allowed",
+       "A hobby",
+       "Recommended"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Entering a house requires:",
+      "o": [
+       "Force",
+       "Secret entry",
+       "No greeting",
+       "Permission and greeting"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Privacy of others should be:",
+      "o": [
+       "Exposed",
+       "Sold",
+       "Respected",
+       "Mocked"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write about guest, worker and animal rights.",
+     "Explain Amanah and returning trusts."
+    ]
+   },
+   "Cleanliness and Honesty": {
+    "mcqs": [
+     {
+      "q": "Returning lost property is:",
+      "o": [
+       "Foolishness",
+       "Optional if valuable",
+       "Allowed to keep",
+       "Honesty"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Telling truth even when difficult shows:",
+      "o": [
+       "Weakness",
+       "Pride",
+       "Strong faith",
+       "Fear"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Clean water should be:",
+      "o": [
+       "Wasted",
+       "Protected from pollution",
+       "Dirtied",
+       "Only for rich"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wasting water during Wudu is:",
+      "o": [
+       "Extravagance to avoid",
+       "Sunnah",
+       "Required",
+       "Allowed always"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Keeping mosque clean is:",
+      "o": [
+       "Cleaner's job only",
+       "Unimportant",
+       "Forbidden to help",
+       "Respect for house of Allah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Spitting in public places is:",
+      "o": [
+       "Allowed",
+       "Fun",
+       "Unclean and harmful",
+       "Recommended"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Covering mouth when sneezing is:",
+      "o": [
+       "Forbidden",
+       "Good manners and hygiene",
+       "Only at home",
+       "Unimportant"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Washing hands after toilet prevents:",
+      "o": [
+       "Disease",
+       "Prayer",
+       "Hunger",
+       "Sleep"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pure place for prayer is:",
+      "o": [
+       "Unimportant",
+       "Only in mosque",
+       "Only on Eid",
+       "A condition of prayer"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Impurity (Najasah) must be:",
+      "o": [
+       "Ignored",
+       "Covered only",
+       "Removed before prayer",
+       "Washed after prayer"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Why is littering wrong? Write solutions.",
+     "Explain honesty in exams and trade."
+    ]
+   }
+  },
+  "Tarjuma-tul-Quran": {
+   "Surah Al-Fatiha": {
+    "mcqs": [
+     {
+      "q": "How many verses are in Surah Al-Fatiha?",
+      "o": [
+       "7",
+       "5",
+       "6",
+       "8"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Surah Al-Fatiha is also called:",
+      "o": [
+       "Al-Ikhlas",
+       "Al-Kausar",
+       "Ya Sin",
+       "Umm al-Kitab (Mother of the Book)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Fatiha means:",
+      "o": [
+       "The Cow",
+       "The Light",
+       "The Opening",
+       "The Victory"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Alhamdu lillahi Rabbil Aalameen means:",
+      "o": [
+       "Guide us to straight path",
+       "All praise is for Allah, Lord of the worlds",
+       "You alone we worship",
+       "Master of Day of Judgement"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ar-Rahman Ar-Rahim means Allah is:",
+      "o": [
+       "Most Gracious, Most Merciful",
+       "King and Judge",
+       "Creator and Provider",
+       "Hearing and Seeing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Maliki Yawmid Deen means:",
+      "o": [
+       "Lord of the worlds",
+       "Guide us",
+       "You alone we ask help",
+       "Master of the Day of Judgement"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Iyyaka Na'budu means:",
+      "o": [
+       "You alone we ask help",
+       "Guide us",
+       "You alone we worship",
+       "All praise for Allah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wa Iyyaka Nasta'een means:",
+      "o": [
+       "You alone we worship",
+       "And You alone we ask for help",
+       "Master of Judgement",
+       "Straight path"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ihdinas Siratal Mustaqeem means:",
+      "o": [
+       "Guide us along the Straight Path",
+       "Forgive us",
+       "Give us wealth",
+       "Protect us from fire"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Siratal Lazeena An'amta Alayhim means:",
+      "o": [
+       "Path of those who earned anger",
+       "Path of those astray",
+       "Path of prophets only",
+       "Path of those You have blessed"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write translation of Surah Al-Fatiha.",
+     "Explain Alhamdu lillahi Rabbil Aalameen."
+    ]
+   },
+   "Surah Al-Ikhlas": {
+    "mcqs": [
+     {
+      "q": "How many verses are in Surah Al-Ikhlas?",
+      "o": [
+       "4",
+       "3",
+       "5",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Ikhlas means:",
+      "o": [
+       "The Opening",
+       "The Dawn",
+       "Mankind",
+       "Sincerity / Purity of faith"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Qul Huwallahu Ahad means:",
+      "o": [
+       "Allah is Merciful",
+       "Guide us",
+       "Say: He is Allah, the One",
+       "Praise to Allah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allahus Samad means:",
+      "o": [
+       "Allah is One",
+       "Allah, the Eternal Refuge / Absolute",
+       "Allah has no son",
+       "None like Him"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Lam Yalid means:",
+      "o": [
+       "He neither begets",
+       "Nor is He begotten",
+       "None equal",
+       "He is One"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wa Lam Yoolad means:",
+      "o": [
+       "He begets not",
+       "He is Eternal",
+       "Say He is One",
+       "Nor was He born"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Wa Lam Yakul Lahu Kufuwan Ahad means:",
+      "o": [
+       "He is Merciful",
+       "He created all",
+       "There is nothing comparable to Him",
+       "He guides us"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Surah Al-Ikhlas teaches mainly:",
+      "o": [
+       "Prayer times",
+       "Tawhid (Oneness of Allah)",
+       "Zakat rates",
+       "Stories"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Ikhlas is equal in reward to:",
+      "o": [
+       "One-third of Quran (hadith)",
+       "Half Quran",
+       "Whole Quran",
+       "One verse"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Ikhlas is a:",
+      "o": [
+       "Madani surah",
+       "Last surah",
+       "Longest surah",
+       "Makki surah"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write translation of Surah Al-Ikhlas.",
+     "Explain Qul Huwallahu Ahad."
+    ]
+   },
+   "Surah Al-Falaq and An-Nas": {
+    "mcqs": [
+     {
+      "q": "Surah Al-Falaq and An-Nas together are called:",
+      "o": [
+       "Al-Muawwidhatan (two surahs of refuge)",
+       "Al-Mathani",
+       "Al-Kahf",
+       "Az-Zahrawan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Falaq means:",
+      "o": [
+       "Mankind",
+       "Sincerity",
+       "Abundance",
+       "The Daybreak / Dawn"
+      ],
+      "a": 3
+     },
+     {
+      "q": "An-Nas means:",
+      "o": [
+       "Dawn",
+       "Time",
+       "Mankind",
+       "Opening"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How many verses in Al-Falaq?",
+      "o": [
+       "6",
+       "5",
+       "4",
+       "3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many verses in An-Nas?",
+      "o": [
+       "6",
+       "5",
+       "4",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Qul A'udhu bi Rabbil Falaq means:",
+      "o": [
+       "I seek refuge with Lord of mankind",
+       "Allah is One",
+       "Guide us",
+       "Say: I seek refuge with Lord of daybreak"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Min Sharri Ma Khalaq means:",
+      "o": [
+       "From darkness",
+       "From envier",
+       "From evil of what He created",
+       "From whisperer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wa Min Sharri Ghasiqin Iza Waqab means refuge from:",
+      "o": [
+       "Envier",
+       "Darkness when it settles",
+       "Blowers on knots",
+       "Whisperer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wa Min Sharrin Naffathati fil Uqad means refuge from:",
+      "o": [
+       "Those who blow on knots (sorcery)",
+       "Darkness",
+       "Envy",
+       "Whispering"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wa Min Sharri Hasidin Iza Hasad means refuge from:",
+      "o": [
+       "Darkness",
+       "Created evil",
+       "Whisperer",
+       "Envier when he envies"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write translation of Surah Al-Falaq.",
+     "Write translation of Surah An-Nas."
+    ]
+   },
+   "Surah Al-Asr": {
+    "mcqs": [
+     {
+      "q": "How many verses in Surah Al-Asr?",
+      "o": [
+       "3",
+       "4",
+       "5",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Asr means:",
+      "o": [
+       "Dawn",
+       "Mankind",
+       "Abundance",
+       "Time / Afternoon"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Wal Asr means:",
+      "o": [
+       "By dawn",
+       "By mankind",
+       "By Time (Allah swears by time)",
+       "By abundance"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Innal Insana Lafi Khusr means:",
+      "o": [
+       "Mankind is successful",
+       "Indeed mankind is in loss",
+       "Time is short only",
+       "Believers are saved"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Illal Lazeena Aamanu means:",
+      "o": [
+       "Except those who believe",
+       "Except those who pray only",
+       "Except wealthy",
+       "Except prophets"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wa Amilus Saalihaat means:",
+      "o": [
+       "And give charity only",
+       "And fast",
+       "And travel",
+       "And do righteous deeds"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Wa Tawasaw bil Haqq means:",
+      "o": [
+       "Advise to patience",
+       "Advise to wealth",
+       "And advise each other to truth",
+       "Advise to silence"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wa Tawasaw bis Sabr means:",
+      "o": [
+       "Advise to truth",
+       "And advise each other to patience",
+       "Advise to prayer",
+       "Advise to charity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Surah Al-Asr teaches value of:",
+      "o": [
+       "Time",
+       "Wealth",
+       "Fame",
+       "Sleep"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Loss in Al-Asr is avoided by:",
+      "o": [
+       "Wealth alone",
+       "Family alone",
+       "Knowledge without action",
+       "Faith, righteous deeds, truth and patience"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write translation of Surah Al-Asr.",
+     "Explain Wal Asr and value of time."
+    ]
+   },
+   "Surah Al-Kausar": {
+    "mcqs": [
+     {
+      "q": "How many verses in Surah Al-Kausar?",
+      "o": [
+       "3",
+       "4",
+       "5",
+       "7"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Kausar means:",
+      "o": [
+       "Time",
+       "Dawn",
+       "Sincerity",
+       "Abundance / River in Paradise"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Inna A'taynakal Kausar means:",
+      "o": [
+       "Pray and sacrifice",
+       "Your enemy is cut off",
+       "Indeed We have granted you Al-Kausar",
+       "Allah is One"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fasalli li Rabbika Wanhar means:",
+      "o": [
+       "Guide us",
+       "So pray to your Lord and sacrifice",
+       "Seek refuge",
+       "By time"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Inna Shaani'aka Huwal Abtar means:",
+      "o": [
+       "Indeed your enemy is cut off",
+       "You are cut off",
+       "We gave abundance",
+       "Pray to Lord"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Kausar is:",
+      "o": [
+       "Longest surah",
+       "First surah",
+       "Last surah",
+       "Shortest surah in Quran"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Kausar was revealed to comfort:",
+      "o": [
+       "Musa (AS)",
+       "Isa (AS)",
+       "Prophet Muhammad (SAW)",
+       "Nuh (AS)"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Abtar means:",
+      "o": [
+       "Abundant",
+       "Cut off from good / posterity",
+       "Blessed",
+       "Successful"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Enemies mocked Prophet (SAW) after death of:",
+      "o": [
+       "His son",
+       "His wife",
+       "His uncle",
+       "His father"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Allah honoured Prophet (SAW) with:",
+      "o": [
+       "Wealth of Makkah",
+       "Kingdom",
+       "Army",
+       "Al-Kausar abundance"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write translation of Surah Al-Kausar.",
+     "Explain Inna A'taynakal Kausar."
+    ]
+   },
+   "Selected Verses: Prayer": {
+    "mcqs": [
+     {
+      "q": "Quran commands: Aqimus Salah means:",
+      "o": [
+       "Establish prayer",
+       "Give zakat only",
+       "Fast Ramadan",
+       "Perform Hajj"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prayer prevents:",
+      "o": [
+       "Hunger",
+       "Sleep",
+       "Work",
+       "Immorality and wrongdoing (29:45)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Surah Al-Ankabut verse 45 says prayer is:",
+      "o": [
+       "Optional",
+       "Only Friday",
+       "Greater / remembrance of Allah is greatest",
+       "Only mosque"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allah says establish prayer for:",
+      "o": [
+       "Fame",
+       "My remembrance (20:14)",
+       "Wealth",
+       "People"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prayer is prescribed at:",
+      "o": [
+       "Fixed times (4:103)",
+       "Any time only",
+       "Night only",
+       "Friday only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Guard prayers especially:",
+      "o": [
+       "Eid prayer",
+       "Janaza",
+       "Taraweeh",
+       "Middle prayer (2:238)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Middle prayer is commonly understood as:",
+      "o": [
+       "Fajr",
+       "Maghrib",
+       "Asr",
+       "Isha"
+      ],
+      "a": 2
+     },
+     {
+      "q": "When call for Jumuah is made, believers should:",
+      "o": [
+       "Continue trade",
+       "Leave trade and hasten to remembrance (62:9)",
+       "Sleep",
+       "Travel"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wudu verses are in:",
+      "o": [
+       "Surah Al-Ma'idah 5:6",
+       "Surah Al-Fatiha",
+       "Surah Al-Asr",
+       "Surah Al-Kausar"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Qibla change verse is in:",
+      "o": [
+       "Surah Al-Ikhlas",
+       "Surah Al-Falaq",
+       "Surah An-Nas",
+       "Surah Al-Baqarah 2:144"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write Quran command Aqimus Salah and meaning.",
+     "Explain prayer prevents immorality 29:45."
+    ]
+   },
+   "Selected Verses: Good Deeds": {
+    "mcqs": [
+     {
+      "q": "Whoever does atom's weight of good will:",
+      "o": [
+       "See it (99:7)",
+       "Lose it",
+       "Forget it",
+       "Be punished"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Surah Az-Zalzalah teaches:",
+      "o": [
+       "Only big deeds",
+       "Deeds ignored",
+       "Wealth counts",
+       "Every small good and evil counts"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Righteousness (Birr) in 2:177 includes:",
+      "o": [
+       "Facing east/west only",
+       "Wealth only",
+       "Faith, giving wealth, prayer, zakat, keeping promises, patience",
+       "Fame"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allah loves:",
+      "o": [
+       "Arrogant",
+       "Those who do good (Muhsineen)",
+       "Wasteful",
+       "Oppressors"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Cooperate in righteousness and piety is in:",
+      "o": [
+       "Surah Al-Ma'idah 5:2",
+       "Surah Al-Asr",
+       "Surah Al-Fil",
+       "Surah An-Nas"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Do not cooperate in:",
+      "o": [
+       "Good",
+       "Charity",
+       "Prayer",
+       "Sin and aggression (5:2)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Charity example in 2:261 is like:",
+      "o": [
+       "Stone",
+       "River",
+       "Grain producing seven ears, hundred grains each",
+       "Mountain"
+      ],
+      "a": 2
+     },
+     {
+      "q": "You will not attain righteousness until you spend:",
+      "o": [
+       "What you hate only",
+       "From what you love (3:92)",
+       "Nothing",
+       "Others' wealth"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Noblest in Allah's sight is:",
+      "o": [
+       "Most righteous / God-conscious (49:13)",
+       "Richest",
+       "Strongest",
+       "Most famous"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Lasting good deeds (Baqiyat as-Salihat) are better in:",
+      "o": [
+       "Surah Al-Fil",
+       "Surah Al-Asr",
+       "Surah An-Nas",
+       "Surah Al-Kahf 18:46"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain atom's weight good deed 99:7.",
+     "Write Birr definition from 2:177."
+    ]
+   },
+   "Selected Verses: Patience": {
+    "mcqs": [
+     {
+      "q": "Allah is with:",
+      "o": [
+       "The patient (2:153)",
+       "Arrogant",
+       "Liars",
+       "Wasteful"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In the patience verses, 2:153 instructs seeking help through patience and:",
+      "o": [
+       "Wealth",
+       "Anger",
+       "Sleep",
+       "Prayer"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Allah tests believers with fear, hunger, loss of wealth/lives/fruits in:",
+      "o": [
+       "Surah Al-Asr",
+       "Surah Al-Fil",
+       "Surah Al-Baqarah 2:155",
+       "Surah An-Nas"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Give glad tidings to:",
+      "o": [
+       "Rich",
+       "The patient (2:155)",
+       "Kings",
+       "Poets"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Patient say when calamity strikes:",
+      "o": [
+       "Inna lillahi wa inna ilayhi raji'un (2:156)",
+       "Why me only",
+       "We are ruined",
+       "No hope"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Inna lillahi means:",
+      "o": [
+       "We belong to ourselves",
+       "Allah is One",
+       "Praise Allah",
+       "Indeed we belong to Allah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Wa inna ilayhi raji'un means:",
+      "o": [
+       "We return home",
+       "We are successful",
+       "And to Him we return",
+       "Guide us"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Patient will receive:",
+      "o": [
+       "Wealth guaranteed",
+       "Blessings and mercy from Lord (2:157)",
+       "No test",
+       "Fame"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Be patient, persevere, remain stationed, fear Allah in:",
+      "o": [
+       "Surah Aal-e-Imran 3:200",
+       "Surah Al-Asr",
+       "Surah Al-Kausar",
+       "Surah Al-Falaq"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Reward of patient given:",
+      "o": [
+       "Small",
+       "Only world",
+       "Never",
+       "Without measure (39:10)"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write Allah is with patient 2:153 explanation.",
+     "Explain test verses 2:155-157."
+    ]
+   }
+  }
+ },
+ "7": {
+  "Islamiat": {
+   "Imaan and Beliefs": {
+    "mcqs": [
+     {
+      "q": "The first prophet was:",
+      "o": [
+       "Prophet Nuh (AS)",
+       "Prophet Ibrahim (AS)",
+       "Prophet Adam (AS)",
+       "Prophet Idris (AS)"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The last prophet is:",
+      "o": [
+       "Prophet Isa (AS)",
+       "Prophet Muhammad (SAW)",
+       "Prophet Musa (AS)",
+       "Prophet Ibrahim (AS)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prophets are called Ulul Azm because they showed:",
+      "o": [
+       "Great resolve and patience",
+       "Great wealth",
+       "Great armies",
+       "Great kingdoms"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which of these is NOT one of the Ulul Azm prophets?",
+      "o": [
+       "Prophet Nuh (AS)",
+       "Prophet Musa (AS)",
+       "Prophet Isa (AS)",
+       "Prophet Yusuf (AS)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Iman-e-Mujmal is a declaration of faith in:",
+      "o": [
+       "Only angels",
+       "Only the Quran",
+       "Allah, His names and attributes, and His commands",
+       "Only the prophets"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The grave questioning is associated with angels:",
+      "o": [
+       "Harut and Marut",
+       "Munkar and Nakeer",
+       "Kiraman Katibeen",
+       "Ridwan and Malik"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Barzakh refers to:",
+      "o": [
+       "The period between death and resurrection",
+       "The Day of Judgement itself",
+       "Paradise",
+       "Hell"
+      ],
+      "a": 0
+     },
+     {
+      "q": "As-Sirat is:",
+      "o": [
+       "A river in Paradise",
+       "A gate of Paradise",
+       "The scale of deeds",
+       "The bridge over Hell on the Day of Judgement"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Mizan on the Day of Judgement is:",
+      "o": [
+       "The bridge",
+       "The trumpet",
+       "The scale weighing deeds",
+       "The book of deeds"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The record of deeds given in the right hand signifies:",
+      "o": [
+       "Failure",
+       "Success and salvation",
+       "A delay in judgement",
+       "Forgiveness of all sins automatically"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain belief in revealed books and finality of Quran.",
+     "Describe belief in Day of Judgement and accountability."
+    ]
+   },
+   "Seerat of Prophet Muhammad (SAW)": {
+    "mcqs": [
+     {
+      "q": "The Battle of Badr took place in:",
+      "o": [
+       "1 AH",
+       "5 AH",
+       "2 AH",
+       "8 AH"
+      ],
+      "a": 2
+     },
+     {
+      "q": "At Uhud, archers leaving their post led to:",
+      "o": [
+       "Immediate victory",
+       "A setback for the Muslims",
+       "A treaty",
+       "The conquest of Makkah"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The trench at Khandaq was suggested by:",
+      "o": [
+       "Salman al-Farsi (RA)",
+       "Bilal (RA)",
+       "Khalid ibn Walid (RA)",
+       "Abu Sufyan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Treaty of Hudaybiyyah was made in:",
+      "o": [
+       "2 AH",
+       "8 AH",
+       "10 AH",
+       "6 AH"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The conquest of Makkah took place in:",
+      "o": [
+       "6 AH",
+       "10 AH",
+       "8 AH",
+       "11 AH"
+      ],
+      "a": 2
+     },
+     {
+      "q": "At the conquest of Makkah, the Prophet (SAW) showed:",
+      "o": [
+       "Revenge",
+       "General forgiveness",
+       "Expulsion of all people",
+       "Destruction of homes"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The Farewell Sermon was delivered during:",
+      "o": [
+       "The Farewell Hajj",
+       "The Battle of Badr",
+       "Hijrah",
+       "The conquest of Makkah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In the Farewell Sermon, the Prophet (SAW) stressed:",
+      "o": [
+       "Tribal pride",
+       "Revenge",
+       "Wealth over faith",
+       "Sanctity of life, property and equality"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The Prophet (SAW) passed away in:",
+      "o": [
+       "Makkah",
+       "Taif",
+       "Madinah",
+       "Tabuk"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The year of the Prophet's (SAW) death was:",
+      "o": [
+       "10 AH",
+       "11 AH",
+       "8 AH",
+       "13 AH"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Describe brotherhood between Muhajireen and Ansar.",
+     "Write lessons from Battle of Uhud."
+    ]
+   },
+   "Prayer (Namaz)": {
+    "mcqs": [
+     {
+      "q": "The sermon before Jumuah prayer is:",
+      "o": [
+       "Adhan",
+       "Dua",
+       "Khutbah",
+       "Tasbeeh"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prayer for a deceased Muslim is:",
+      "o": [
+       "Eid",
+       "Janaza",
+       "Witr",
+       "Istikhara"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Night prayers in Ramadan after Isha are:",
+      "o": [
+       "Taraweeh",
+       "Tahajjud only",
+       "Duha",
+       "Janaza"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Voluntary night prayer in the last part of night is:",
+      "o": [
+       "Duha",
+       "Eid",
+       "Jumuah",
+       "Tahajjud"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Forenoon voluntary prayer is:",
+      "o": [
+       "Taraweeh",
+       "Witr",
+       "Duha (Chasht)",
+       "Janaza"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Witr prayer is offered:",
+      "o": [
+       "At dawn only",
+       "At night after Isha",
+       "At noon",
+       "Before Maghrib"
+      ],
+      "a": 1
+     },
+     {
+      "q": "If a person forgets something in prayer, they may perform:",
+      "o": [
+       "Sajdah Sahw",
+       "Ghusl",
+       "Tayammum",
+       "Iqamah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Dry ablution when water is unavailable is:",
+      "o": [
+       "Wudu",
+       "Ghusl",
+       "Masah",
+       "Tayammum"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Full ritual bath is called:",
+      "o": [
+       "Wudu",
+       "Tayammum",
+       "Ghusl",
+       "Istinja"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The opening Takbir of prayer is:",
+      "o": [
+       "Takbir of Eid",
+       "Takbir-e-Tahrima",
+       "Adhan",
+       "Iqamah"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write about Jumuah prayer and Khutbah.",
+     "Explain Taraweeh, Tahajjud and Duha."
+    ]
+   },
+   "Fasting and Zakat": {
+    "mcqs": [
+     {
+      "q": "Breaking a Ramadan fast intentionally without excuse requires:",
+      "o": [
+       "Only apology",
+       "Zakat",
+       "Qaza and Kaffarah",
+       "Nothing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Kaffarah for intentionally breaking a Ramadan fast includes:",
+      "o": [
+       "One day fast",
+       "Fasting sixty consecutive days if able",
+       "Eid prayer",
+       "Hajj"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Zakat purifies:",
+      "o": [
+       "Wealth and the soul",
+       "Only clothes",
+       "Water",
+       "Land"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Gold Nisab is approximately:",
+      "o": [
+       "10 grams",
+       "500 grams",
+       "1 kilogram",
+       "87.48 grams"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Silver Nisab is approximately:",
+      "o": [
+       "100 grams",
+       "87 grams",
+       "612.36 grams",
+       "1 kilogram"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Zakat on agricultural produce watered by rain is generally:",
+      "o": [
+       "2.5 percent",
+       "10 percent (Ushr)",
+       "20 percent",
+       "1 percent"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ushr is Zakat on:",
+      "o": [
+       "Agricultural produce",
+       "Gold",
+       "Trade goods",
+       "Animals only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Recipients of Zakat are listed in:",
+      "o": [
+       "Surah Al-Fatiha",
+       "Surah Al-Ikhlas",
+       "Surah Al-Asr",
+       "Surah At-Tawbah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "How many categories of Zakat recipients are in the Quran?",
+      "o": [
+       "Five",
+       "Three",
+       "Eight",
+       "Ten"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A person employed to collect Zakat is called:",
+      "o": [
+       "Faqir",
+       "Amil",
+       "Miskin",
+       "Gharim"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write about Zakat al-Fitr and its purpose.",
+     "Explain Qaza, Fidya and Kaffarah differences."
+    ]
+   },
+   "Good Manners (Akhlaq)": {
+    "mcqs": [
+     {
+      "q": "Visiting the sick is:",
+      "o": [
+       "Forbidden",
+       "Only for relatives",
+       "A recommended good deed",
+       "Useless"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Removing harm from the road is:",
+      "o": [
+       "Wasting time",
+       "A branch of faith / charity",
+       "Forbidden",
+       "Only for workers"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Speaking gently is:",
+      "o": [
+       "Better than harsh speech",
+       "Weakness",
+       "Lying",
+       "Forbidden"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A smile to your brother is:",
+      "o": [
+       "Wasted",
+       "Forbidden",
+       "Pride",
+       "Charity"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Justice is called:",
+      "o": [
+       "Zulm",
+       "Hasad",
+       "Adl",
+       "Kibr"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Oppression is called:",
+      "o": [
+       "Adl",
+       "Zulm",
+       "Sidq",
+       "Shukr"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mercy to animals is:",
+      "o": [
+       "Rewarded by Allah",
+       "Forbidden",
+       "Unimportant",
+       "Only for pets"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Cruelty to animals is:",
+      "o": [
+       "Allowed",
+       "A sport",
+       "Rewarded",
+       "Sinful"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Good manners are heaviest on the scale according to hadith:",
+      "o": [
+       "Wealth",
+       "Fame",
+       "Good character",
+       "Strength"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Prophet (SAW) was sent to perfect:",
+      "o": [
+       "Trade",
+       "Noble character",
+       "Poetry",
+       "Kingdoms"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain Ghibah and Hasad and their harms.",
+     "Describe mercy to animals with example."
+    ]
+   },
+   "Stories of Prophets": {
+    "mcqs": [
+     {
+      "q": "Maryam (AS) was mother of:",
+      "o": [
+       "Yahya (AS)",
+       "Musa (AS)",
+       "Isa (AS)",
+       "Harun (AS)"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Zakariya (AS) prayed for:",
+      "o": [
+       "Wealth",
+       "A righteous child",
+       "A kingdom",
+       "Rain"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prophet Yahya (AS) was son of:",
+      "o": [
+       "Zakariya (AS)",
+       "Imran",
+       "Ibrahim (AS)",
+       "Yaqub (AS)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet Harun (AS) was brother of:",
+      "o": [
+       "Yusuf (AS)",
+       "Isa (AS)",
+       "Hud (AS)",
+       "Musa (AS)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prophet Idris (AS) is described in Quran as:",
+      "o": [
+       "King of Egypt",
+       "Builder of ark",
+       "Truthful prophet raised to high place",
+       "Father of Yusuf"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Ibrahim (AS) broke:",
+      "o": [
+       "The ark",
+       "The idols of his people",
+       "The tablets",
+       "Pharaoh's throne"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Namrud argued with:",
+      "o": [
+       "Ibrahim (AS)",
+       "Musa (AS)",
+       "Nuh (AS)",
+       "Yusuf (AS)"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Qarun was destroyed because of:",
+      "o": [
+       "Poverty",
+       "Illness",
+       "Old age",
+       "Arrogance and ingratitude for wealth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The brothers of Yusuf (AS) threw him into:",
+      "o": [
+       "A river",
+       "A cave",
+       "A well",
+       "A prison"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Yusuf (AS) was imprisoned in:",
+      "o": [
+       "Makkah",
+       "Egypt",
+       "Babylon",
+       "Madyan"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write about Ayyub (AS) patience.",
+     "Compare Hud (AS) and Salih (AS) peoples."
+    ]
+   },
+   "Rights of Others": {
+    "mcqs": [
+     {
+      "q": "Non-Muslim neighbours should be treated:",
+      "o": [
+       "Unjustly",
+       "With harm",
+       "Justly and kindly",
+       "Ignored in need"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Justice must be upheld even against:",
+      "o": [
+       "Strangers only",
+       "Oneself and relatives",
+       "Enemies only",
+       "Poor only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "False witness is:",
+      "o": [
+       "A major sin",
+       "Allowed for family",
+       "A joke",
+       "Recommended"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Inheritance shares are:",
+      "o": [
+       "Decided by eldest son",
+       "Only for men in all cases",
+       "Optional to deny daughters",
+       "Fixed by Allah in Quran"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Denying a daughter her inheritance is:",
+      "o": [
+       "Custom to follow",
+       "Allowed",
+       "Injustice",
+       "Recommended"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A wife has rights to:",
+      "o": [
+       "Harshness",
+       "Kind treatment and maintenance",
+       "No dowry",
+       "Neglect"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mahr is:",
+      "o": [
+       "Wife's right given by husband",
+       "Husband's property",
+       "Optional gift to parents",
+       "Dowry from bride"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Husband and wife should treat each other with:",
+      "o": [
+       "Cruelty",
+       "Silence always",
+       "Competition",
+       "Kindness (Ma'ruf)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Road users have the right to:",
+      "o": [
+       "Being blocked",
+       "Horns at night",
+       "Safe passage",
+       "Litter"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Environment is a trust; wasting water is:",
+      "o": [
+       "Allowed always",
+       "Forbidden extravagance",
+       "Recommended",
+       "Only in drought"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write rights in trade and fair measure.",
+     "Explain privacy and permission to enter homes."
+    ]
+   },
+   "Cleanliness and Honesty": {
+    "mcqs": [
+     {
+      "q": "Honest trade brings:",
+      "o": [
+       "Loss always",
+       "Fame only",
+       "Blessing (Barakah)",
+       "Pride"
+      ],
+      "a": 2
+     },
+     {
+      "q": "False oath to sell goods is:",
+      "o": [
+       "Clever marketing",
+       "Sinful and removes blessing",
+       "Allowed",
+       "Recommended"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Giving full measure is commanded in:",
+      "o": [
+       "Surah Al-Mutaffifin warning against short measure",
+       "Surah Al-Fil",
+       "Surah Al-Kausar",
+       "Surah An-Nas"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Short measure in trade is:",
+      "o": [
+       "Profit",
+       "Allowed",
+       "Sunnah",
+       "Cheating"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Adulterating food (mixing bad with good) is:",
+      "o": [
+       "Smart business",
+       "Allowed",
+       "Cheating and forbidden",
+       "Recommended"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A trustworthy person is called:",
+      "o": [
+       "Kazzab",
+       "Amin",
+       "Hasid",
+       "Zalim"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Liar in Arabic is:",
+      "o": [
+       "Kazzab",
+       "Amin",
+       "Sadiq",
+       "Adil"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Truthful person is called:",
+      "o": [
+       "Kazzab",
+       "Hasid",
+       "Bakheel",
+       "Sadiq"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Keeping secrets entrusted to you is:",
+      "o": [
+       "Betrayal",
+       "Optional",
+       "Honesty",
+       "Allowed to share"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Admitting a mistake honestly is:",
+      "o": [
+       "Shame always",
+       "Courage and good character",
+       "Forbidden",
+       "Weakness"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write about full measure from Surah Al-Mutaffifin.",
+     "Describe cleanliness of heart."
+    ]
+   }
+  },
+  "Tarjuma-tul-Quran": {
+   "Surah Al-Fatiha": {
+    "mcqs": [
+     {
+      "q": "Ghayril Maghdubi Alayhim refers to:",
+      "o": [
+       "Those You blessed",
+       "Those astray",
+       "Believers",
+       "Not those who earned Your anger"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Wa Lad-Daalleen means:",
+      "o": [
+       "Nor those blessed",
+       "Nor angels",
+       "Nor those who went astray",
+       "Nor prophets"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Surah Al-Fatiha is recited in:",
+      "o": [
+       "Only Fajr",
+       "Every rakah of prayer",
+       "Only Jumuah",
+       "Only Janaza"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Fatiha is a:",
+      "o": [
+       "Makki surah",
+       "Madani surah",
+       "Surah revealed in Taif",
+       "Last surah revealed"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The theme of Al-Fatiha includes:",
+      "o": [
+       "Stories of prophets",
+       "Laws of inheritance",
+       "Battle rules",
+       "Praise, worship and seeking guidance"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Rabbil Aalameen teaches Allah is Lord of:",
+      "o": [
+       "Arabs only",
+       "Humans only",
+       "All worlds / all creation",
+       "Angels only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Saying Ameen after Al-Fatiha means:",
+      "o": [
+       "Praise be to Allah",
+       "O Allah, accept / answer",
+       "Allah is Greatest",
+       "Peace be upon you"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Fatiha is called As-Sab' al-Mathani meaning:",
+      "o": [
+       "Seven oft-repeated verses",
+       "Seven heavens",
+       "Seven gates",
+       "Seven prophets"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Worship and seeking help in Al-Fatiha are directed to:",
+      "o": [
+       "Prophets",
+       "Angels",
+       "Saints",
+       "Allah alone"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The Straight Path in Al-Fatiha is:",
+      "o": [
+       "Shortest road",
+       "Path of wealth",
+       "Path of obedience to Allah",
+       "Path of ancestors always"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain Iyyaka Na'budu wa Iyyaka Nasta'een.",
+     "Write meaning of Ihdinas Siratal Mustaqeem."
+    ]
+   },
+   "Surah Al-Ikhlas": {
+    "mcqs": [
+     {
+      "q": "Ahad means:",
+      "o": [
+       "Eternal",
+       "Merciful",
+       "Creator",
+       "The One / Unique"
+      ],
+      "a": 3
+     },
+     {
+      "q": "As-Samad means all creation:",
+      "o": [
+       "Worships idols",
+       "Is eternal",
+       "Depends on Allah, He depends on none",
+       "Is equal to Allah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Ikhlas rejects:",
+      "o": [
+       "Prayer",
+       "Associating partners / children with Allah",
+       "Charity",
+       "Fasting"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reciting Al-Ikhlas in morning/evening adhkar is:",
+      "o": [
+       "Recommended with Muawwidhat",
+       "Forbidden",
+       "Only in Ramadan",
+       "Only in Hajj"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Ikhlas is recited in:",
+      "o": [
+       "Janaza only",
+       "Eid only",
+       "Never in prayer",
+       "Witr and Sunnah prayers often"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The surah begins with command:",
+      "o": [
+       "Iqra (Read)",
+       "Alhamdu (Praise)",
+       "Qul (Say)",
+       "Tabarak"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allah's uniqueness means:",
+      "o": [
+       "Others are equal",
+       "No one shares His essence, attributes perfectly",
+       "Angels are partners",
+       "Prophets are divine"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ikhlas in worship means:",
+      "o": [
+       "Doing deeds sincerely for Allah alone",
+       "Showing off",
+       "Praying fast",
+       "Giving charity publicly"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Ikhlas answers questions about:",
+      "o": [
+       "Prayer direction",
+       "Fasting",
+       "Inheritance",
+       "Who Allah is"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which name of Allah is in Al-Ikhlas?",
+      "o": [
+       "Ar-Rahman",
+       "Al-Malik",
+       "As-Samad",
+       "Al-Quddus"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain Allahus Samad.",
+     "Why does Al-Ikhlas equal one-third Quran in reward?"
+    ]
+   },
+   "Surah Al-Falaq and An-Nas": {
+    "mcqs": [
+     {
+      "q": "Qul A'udhu bi Rabbin Nas means:",
+      "o": [
+       "Lord of dawn",
+       "Allah is One",
+       "Master of Judgement",
+       "Say: I seek refuge with Lord of mankind"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Malikin Nas means:",
+      "o": [
+       "God of mankind",
+       "Lord of dawn",
+       "King of mankind",
+       "Lord of worlds"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ilahin Nas means:",
+      "o": [
+       "King of mankind",
+       "God of mankind",
+       "Lord of mankind",
+       "Creator of jinn"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Min Sharril Waswasil Khannas means refuge from:",
+      "o": [
+       "Evil of retreating whisperer",
+       "Envier",
+       "Darkness",
+       "Sorcery"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Khannas refers to Shaytan who:",
+      "o": [
+       "Blows knots",
+       "Envies",
+       "Creates darkness",
+       "Whispers then retreats when Allah remembered"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Allazi Yuwaswisu fi Sudurin Nas means:",
+      "o": [
+       "Who envies",
+       "Who blows knots",
+       "Who whispers into chests of mankind",
+       "Who created mankind"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Minal Jinnati wan Nas means whisperers can be from:",
+      "o": [
+       "Angels only",
+       "Jinn and mankind",
+       "Animals",
+       "Prophets"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Muawwidhat are recited for:",
+      "o": [
+       "Protection by Allah's permission",
+       "Wealth",
+       "Rain",
+       "Travel only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Reciting Muawwidhat before sleep is:",
+      "o": [
+       "Forbidden",
+       "Only Ramadan",
+       "Only children",
+       "Sunnah of Prophet (SAW)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prophet (SAW) would blow into hands after reciting Muawwidhat and:",
+      "o": [
+       "Sleep immediately",
+       "Pray Eid",
+       "Wipe over body",
+       "Give charity"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain Muawwidhatan and when recited.",
+     "Explain refuge from darkness, sorcery and envy."
+    ]
+   },
+   "Surah Al-Asr": {
+    "mcqs": [
+     {
+      "q": "Al-Asr is a:",
+      "o": [
+       "Madani surah",
+       "Longest surah",
+       "Last surah",
+       "Makki surah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Imam Shafi'i said if people reflected on Al-Asr:",
+      "o": [
+       "They would be rich",
+       "They would memorise Quran",
+       "It would suffice them as guidance",
+       "They need no prayer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Companions would recite Al-Asr before parting to:",
+      "o": [
+       "Say goodbye only",
+       "Remind each other of truth and patience",
+       "Trade",
+       "Plan travel"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Time passing means:",
+      "o": [
+       "Life decreasing, deeds should increase",
+       "Nothing",
+       "Wealth increases",
+       "Youth returns"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Khusr means:",
+      "o": [
+       "Profit",
+       "Time",
+       "Patience",
+       "Loss"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Haqq means:",
+      "o": [
+       "Patience",
+       "Faith",
+       "Truth",
+       "Deeds"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sabr means:",
+      "o": [
+       "Truth",
+       "Patience",
+       "Faith",
+       "Charity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Righteous deeds are:",
+      "o": [
+       "Actions pleasing to Allah",
+       "Showing off",
+       "Only prayer",
+       "Only charity"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Faith without deeds is:",
+      "o": [
+       "Sufficient always",
+       "Better",
+       "Forbidden to act",
+       "Incomplete in Al-Asr teaching"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Deeds without faith are:",
+      "o": [
+       "Sufficient",
+       "Better",
+       "Not accepted as righteous salvation",
+       "Equal"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Who is in loss according to Al-Asr?",
+     "Explain four qualities saving from loss."
+    ]
+   },
+   "Surah Al-Kausar": {
+    "mcqs": [
+     {
+      "q": "River Al-Kausar is in:",
+      "o": [
+       "Makkah",
+       "Madinah",
+       "Egypt",
+       "Paradise"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prayer in Al-Kausar teaches:",
+      "o": [
+       "Showing off",
+       "Only Eid prayer",
+       "Gratitude through worship",
+       "Optional prayer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sacrifice (Nahr) in Al-Kausar is for:",
+      "o": [
+       "Idols",
+       "Allah alone",
+       "People's praise",
+       "Ancestors"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Kausar is surah number:",
+      "o": [
+       "108",
+       "103",
+       "112",
+       "114"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Surah before Al-Kausar is:",
+      "o": [
+       "Al-Kafirun",
+       "An-Nasr",
+       "Al-Asr",
+       "Al-Ma'un"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Surah after Al-Kausar is:",
+      "o": [
+       "Al-Ma'un",
+       "An-Nasr",
+       "Al-Kafirun",
+       "Al-Ikhlas"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Kausar is generally:",
+      "o": [
+       "Madani law surah",
+       "Makki surah",
+       "Longest",
+       "First revealed"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Gratitude for blessings is shown by:",
+      "o": [
+       "Prayer and sacrifice / obedience",
+       "Arrogance",
+       "Waste",
+       "Showing off"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet's (SAW) legacy continues through:",
+      "o": [
+       "Sons only",
+       "Wealth",
+       "Tribe",
+       "Ummah and Sunnah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Enemy cut off means:",
+      "o": [
+       "Rich",
+       "Successful",
+       "Deprived of lasting good and honour",
+       "Blessed"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain Fasalli li Rabbika Wanhar.",
+     "Who is Abtar and why?"
+    ]
+   },
+   "Selected Verses: Prayer": {
+    "mcqs": [
+     {
+      "q": "Seek help through patience and:",
+      "o": [
+       "Wealth",
+       "People",
+       "Sleep",
+       "Prayer (2:153)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Command family to pray is in:",
+      "o": [
+       "Surah Al-Asr",
+       "Surah Al-Fil",
+       "Surah Ta-Ha 20:132",
+       "Surah Al-Kausar"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prayer at two ends of day and night is in:",
+      "o": [
+       "Surah Yusuf",
+       "Surah Hud 11:114",
+       "Surah Al-Kahf",
+       "Surah Maryam"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Establish prayer at decline of sun till darkness is in:",
+      "o": [
+       "Surah Al-Isra 17:78",
+       "Surah Al-Fatiha",
+       "Surah An-Nas",
+       "Surah Al-Ikhlas"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Successful believers are humble in:",
+      "o": [
+       "Wealth",
+       "Speech",
+       "Clothes",
+       "Their prayers (23:2)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Surah Al-Mu'minun begins with success of:",
+      "o": [
+       "Wealthy",
+       "Kings",
+       "Believers humble in prayer",
+       "Poets"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Woe to those who are:",
+      "o": [
+       "Poor",
+       "Neglectful of prayer (107:5)",
+       "Ill",
+       "Travellers"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Surah Al-Ma'un condemns those who:",
+      "o": [
+       "Neglect prayer and refuse small kindness",
+       "Pray",
+       "Give charity",
+       "Fast"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prayer is first deed judged on:",
+      "o": [
+       "Eid",
+       "Friday",
+       "Ramadan",
+       "Day of Judgement (hadith)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Between person and shirk/kufr is:",
+      "o": [
+       "Fasting",
+       "Charity",
+       "Abandoning prayer (hadith)",
+       "Hajj"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write about prayer at fixed times 4:103.",
+     "Explain middle prayer and guarding prayers."
+    ]
+   },
+   "Selected Verses: Good Deeds": {
+    "mcqs": [
+     {
+      "q": "Whoever does righteous deed male or female with faith will have:",
+      "o": [
+       "No reward",
+       "Only men reward",
+       "Wealth guaranteed",
+       "Good life and reward (16:97)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Allah does not waste reward of:",
+      "o": [
+       "Liars",
+       "Arrogant",
+       "Those who do good (9:120 / 18:30)",
+       "Wasteful"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Good deed is multiplied:",
+      "o": [
+       "Never",
+       "Ten times to many times by Allah",
+       "Once only always",
+       "Reduced"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Removing harm from road is:",
+      "o": [
+       "Charity / branch of faith",
+       "Waste",
+       "Forbidden",
+       "Only workers"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Smile is:",
+      "o": [
+       "Waste",
+       "Forbidden",
+       "Pride",
+       "Charity"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Kind word is:",
+      "o": [
+       "Useless",
+       "Forbidden",
+       "Charity",
+       "Lying"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Helping brother in need, Allah helps:",
+      "o": [
+       "No one",
+       "Helper as long as he helps brother (hadith)",
+       "Only rich",
+       "Only scholars"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Best people are:",
+      "o": [
+       "Most beneficial to people (hadith)",
+       "Richest",
+       "Famous",
+       "Strongest"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sadaqah Jariyah examples:",
+      "o": [
+       "One meal only",
+       "Showing off",
+       "Lying",
+       "Well, tree, beneficial knowledge, mosque"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Planting tree, bird eats from it is:",
+      "o": [
+       "Waste",
+       "Forbidden",
+       "Charity for planter",
+       "Only farmer"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Explain charity grain example 2:261.",
+     "Write cooperate in righteousness 5:2 lesson."
+    ]
+   },
+   "Selected Verses: Patience": {
+    "mcqs": [
+     {
+      "q": "Surah Az-Zumar 39:10 says patient reward:",
+      "o": [
+       "Ten times only",
+       "One coin",
+       "Delayed forever",
+       "Without account / measure"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Luqman advised son:",
+      "o": [
+       "Be rich",
+       "Be famous",
+       "Establish prayer, enjoin good, forbid evil, be patient (31:17)",
+       "Avoid people"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Be patient as Ulul Azm messengers were patient in:",
+      "o": [
+       "Surah Al-Fil",
+       "Surah Al-Ahqaf 46:35",
+       "Surah An-Nas",
+       "Surah Al-Ikhlas"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Forgiving and patience is:",
+      "o": [
+       "Matter of great resolve (42:43)",
+       "Weakness",
+       "Forbidden",
+       "Optional always"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Surah Ash-Shura 42:43 praises:",
+      "o": [
+       "Revenge",
+       "Anger",
+       "Arrogance",
+       "Patience and forgiveness"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Advise each other to patience is in:",
+      "o": [
+       "Surah Al-Fatiha",
+       "Surah Al-Kausar",
+       "Surah Al-Asr",
+       "Surah Al-Falaq"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ayyub (AS) patience example is in:",
+      "o": [
+       "Surah Yusuf",
+       "Surah Sad / Al-Anbiya",
+       "Surah Hud",
+       "Surah Al-Kahf"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Yaqub (AS) said:",
+      "o": [
+       "Beautiful patience (Sabrun Jameel) 12:18",
+       "Revenge",
+       "Despair",
+       "Anger"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sabrun Jameel means:",
+      "o": [
+       "Silent anger",
+       "Giving up",
+       "Complaining",
+       "Beautiful patience without complaint to people"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Patience in obedience means:",
+      "o": [
+       "Skipping",
+       "Delaying",
+       "Continuing prayer/fasting despite difficulty",
+       "Showing off"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Write meaning Inna lillahi wa inna ilayhi raji'un.",
+     "Explain reward without measure 39:10."
+    ]
+   }
+  }
+ },
+ "9": {
+  "Islamiat": {
+   "Imaan and Beliefs": {
+    "mcqs": [
+     {
+      "q": "Al-Khaliq means Allah is:",
+      "o": [
+       "The Sustainer",
+       "The Creator",
+       "The Judge",
+       "The Forgiver"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ar-Razzaq means Allah is:",
+      "o": [
+       "The Provider of sustenance",
+       "The All-Hearing",
+       "The Most Just",
+       "The Eternal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "As-Samee means Allah is:",
+      "o": [
+       "All-Seeing",
+       "All-Knowing",
+       "Most Merciful",
+       "All-Hearing"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Baseer means Allah is:",
+      "o": [
+       "All-Hearing",
+       "The King",
+       "All-Seeing",
+       "The Holy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which belief distinguishes Tawhid ar-Rububiyyah?",
+      "o": [
+       "Allah alone deserves worship",
+       "Allah alone is Lord and Creator",
+       "Allah's names are unique",
+       "Angels obey Allah"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Tawhid al-Uluhiyyah means:",
+      "o": [
+       "Worship is for Allah alone",
+       "Allah created the heavens",
+       "Allah knows everything",
+       "Allah is Eternal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A Muslim's faith should increase through:",
+      "o": [
+       "Disobedience",
+       "Ignoring prayer",
+       "Arrogance",
+       "Obedience, knowledge and remembrance of Allah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Hypocrisy in belief is called:",
+      "o": [
+       "Shirk",
+       "Kufr",
+       "Nifaq",
+       "Bidah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Rejecting the truth after knowing it is:",
+      "o": [
+       "Tawhid",
+       "Kufr",
+       "Ihsan",
+       "Sabr"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Ihsan means:",
+      "o": [
+       "Worshipping Allah as though you see Him",
+       "Giving charity only",
+       "Fasting in Ramadan",
+       "Performing Hajj"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain Qadr and human responsibility.",
+     "Compare Tawhid ar-Rububiyyah and al-Uluhiyyah with examples."
+    ]
+   },
+   "Seerat of Prophet Muhammad (SAW)": {
+    "mcqs": [
+     {
+      "q": "The Year of Sorrow refers to the year when:",
+      "o": [
+       "Badr occurred",
+       "Khadijah (RA) and Abu Talib died",
+       "Hijrah occurred",
+       "Makkah was conquered"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The night journey to Jerusalem is called:",
+      "o": [
+       "Isra",
+       "Miraj",
+       "Hijrah",
+       "Laylatul Qadr"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The ascension to the heavens is called:",
+      "o": [
+       "Isra",
+       "Hijrah",
+       "Umrah",
+       "Miraj"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The Charter of Madinah established:",
+      "o": [
+       "A trade tax",
+       "A new calendar",
+       "Rights and duties of Madinah's communities",
+       "The Qibla change"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The first constitution-like agreement in Madinah included:",
+      "o": [
+       "Forced conversion",
+       "Mutual defence and religious freedom",
+       "Tribal revenge",
+       "Exile of Ansar"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Khalid ibn Walid (RA) earned the title Sayfullah after:",
+      "o": [
+       "The Battle of Mutah",
+       "Badr",
+       "Uhud",
+       "Khandaq"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The expedition to Tabuk took place in:",
+      "o": [
+       "5 AH",
+       "7 AH",
+       "11 AH",
+       "9 AH"
+      ],
+      "a": 3
+     },
+     {
+      "q": "9 AH is known as the Year of:",
+      "o": [
+       "Sorrow",
+       "Elephant",
+       "Delegations",
+       "Conquest"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The Prophet's (SAW) camel during Hijrah was named:",
+      "o": [
+       "Buraq",
+       "Qaswa",
+       "Adba only in battle",
+       "Duldul"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Buraq was the mount associated with:",
+      "o": [
+       "Isra and Miraj",
+       "Hijrah",
+       "Badr",
+       "The Farewell Hajj"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain Treaty of Hudaybiyyah and its benefits.",
+     "Summarise main points of Farewell Sermon."
+    ]
+   },
+   "Prayer (Namaz)": {
+    "mcqs": [
+     {
+      "q": "Surah Al-Fatiha in prayer is:",
+      "o": [
+       "Recited only in Fajr",
+       "Recited in every rakah",
+       "Optional in Fard",
+       "Recited after Salam"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Congregational prayer reward is greater than praying alone by:",
+      "o": [
+       "27 degrees (in hadith)",
+       "2 degrees",
+       "100 degrees",
+       "No difference"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The person leading prayer is the:",
+      "o": [
+       "Muezzin",
+       "Mufti",
+       "Qadi",
+       "Imam"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The person who calls Adhan is the:",
+      "o": [
+       "Imam",
+       "Khatib",
+       "Muezzin",
+       "Muazzin's assistant only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prayer at fixed times is mentioned in Quran as:",
+      "o": [
+       "Only for Fridays",
+       "An obligation at prescribed times",
+       "Only in Ramadan",
+       "Optional for travellers always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Shortening four-rakah prayers while travelling is:",
+      "o": [
+       "Qasr",
+       "Jama",
+       "Qaza",
+       "Nafl"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Combining prayers under specific conditions is:",
+      "o": [
+       "Qasr",
+       "Qaza",
+       "Sahw",
+       "Jama"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Making up a missed obligatory prayer is:",
+      "o": [
+       "Qasr",
+       "Jama",
+       "Qaza",
+       "Taraweeh"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Eid prayer has extra:",
+      "o": [
+       "Rukus",
+       "Takbirs",
+       "Sujoods",
+       "Khutbahs before prayer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Istikhara prayer is for:",
+      "o": [
+       "Seeking Allah's guidance in a decision",
+       "Rain",
+       "A funeral",
+       "Eclipse"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write rules for traveller prayer Qasr and Jama.",
+     "Explain Khushu and how to achieve it in prayer."
+    ]
+   },
+   "Fasting and Zakat": {
+    "mcqs": [
+     {
+      "q": "A debtor eligible for Zakat is:",
+      "o": [
+       "Amil",
+       "Gharim",
+       "Muallaf",
+       "Ibn as-Sabil"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A stranded traveller eligible for Zakat is:",
+      "o": [
+       "Ibn as-Sabil",
+       "Faqir",
+       "Amil",
+       "Riqab"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fasting from dawn to sunset includes abstaining from:",
+      "o": [
+       "Sleep",
+       "Work",
+       "Speaking",
+       "Food, drink and marital relations"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The month after Ramadan is:",
+      "o": [
+       "Shaban",
+       "Dhul Hijjah",
+       "Shawwal",
+       "Safar"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Six voluntary fasts after Ramadan are in:",
+      "o": [
+       "Muharram",
+       "Shawwal",
+       "Rajab",
+       "Dhul Qadah"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Itikaf is:",
+      "o": [
+       "Retreat in mosque for worship, especially last ten days of Ramadan",
+       "Eid gathering",
+       "Charity dinner",
+       "Pilgrimage rite"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Zakat on trade goods is based on:",
+      "o": [
+       "Their weight only",
+       "Number of items",
+       "Shop rent",
+       "Their value at Zakat date"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sadaqah Jariyah means:",
+      "o": [
+       "One-time Eid gift",
+       "Zakat al-Fitr",
+       "Ongoing charity whose benefit continues",
+       "Fasting charity"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Giving Zakat to a wealthy person is:",
+      "o": [
+       "Always required",
+       "Not valid as Zakat generally",
+       "Better than poor",
+       "Obligatory"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The purpose of Zakat includes:",
+      "o": [
+       "Reducing poverty and circulating wealth",
+       "Making rich richer",
+       "Funding luxuries",
+       "Avoiding prayer"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Calculate Zakat on Rs 200,000 savings and explain.",
+     "Explain Ushr and Zakat on trade goods."
+    ]
+   },
+   "Good Manners (Akhlaq)": {
+    "mcqs": [
+     {
+      "q": "Avoiding suspicion is taught in:",
+      "o": [
+       "Surah Al-Kausar",
+       "Surah Al-Hujurat",
+       "Surah Al-Asr",
+       "Surah Al-Fil"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mocking others is:",
+      "o": [
+       "Forbidden in Quran",
+       "Fun allowed",
+       "A Sunnah",
+       "Rewarded"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Calling people by offensive nicknames is:",
+      "o": [
+       "Allowed among friends",
+       "A joke always",
+       "Recommended",
+       "Forbidden"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Reconciling between two people is:",
+      "o": [
+       "Forbidden",
+       "Useless",
+       "A great charity / good deed",
+       "Only for judges"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Lowering the voice shows:",
+      "o": [
+       "Fear only",
+       "Respect and humility",
+       "Weakness",
+       "Pride"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Eating with the right hand is:",
+      "o": [
+       "Sunnah etiquette",
+       "Forbidden",
+       "Only in Ramadan",
+       "Unimportant"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Saying Bismillah before eating is:",
+      "o": [
+       "Forbidden",
+       "Only for guests",
+       "After eating",
+       "Sunnah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Thanking people is part of:",
+      "o": [
+       "Pride",
+       "Showing off",
+       "Thanking Allah",
+       "Lying"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Keeping family ties is called:",
+      "o": [
+       "Ghibah",
+       "Silat ar-Rahim",
+       "Hasad",
+       "Kibr"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Cutting family ties is:",
+      "o": [
+       "A major sin",
+       "Recommended",
+       "Allowed for money",
+       "Unimportant"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain justice and avoiding mockery from Surah Al-Hujurat.",
+     "Write how Prophet (SAW) perfected noble character."
+    ]
+   },
+   "Stories of Prophets": {
+    "mcqs": [
+     {
+      "q": "Musa (AS) received the Torah on:",
+      "o": [
+       "Mount Arafat",
+       "Mount Tur",
+       "Mount Uhud",
+       "Mount Safa"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The staff of Musa (AS) turned into:",
+      "o": [
+       "A serpent by Allah's command",
+       "A sword",
+       "A tree",
+       "A river"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ibrahim (AS) was ready to sacrifice:",
+      "o": [
+       "His wealth only",
+       "His home",
+       "His camel",
+       "His son Ismail (AS) in obedience to Allah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Allah replaced the sacrifice with:",
+      "o": [
+       "A camel",
+       "Gold",
+       "A great ram",
+       "Nothing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Zamzam water sprang for:",
+      "o": [
+       "Maryam and Isa (AS)",
+       "Hajar and Ismail (AS)",
+       "Asiyah and Musa (AS)",
+       "Sarah and Ishaq (AS)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Asiyah was wife of:",
+      "o": [
+       "Pharaoh",
+       "Namrud",
+       "Qarun",
+       "Abu Lahab"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The people of the cave are mentioned in:",
+      "o": [
+       "Surah Yusuf",
+       "Surah Hud",
+       "Surah Maryam",
+       "Surah Al-Kahf"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Uzair / the man who passed a ruined town is in:",
+      "o": [
+       "Surah Al-Kahf",
+       "Surah Al-Fil",
+       "Surah Al-Baqarah",
+       "Surah Al-Asr"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prophet Muhammad (SAW) is described as:",
+      "o": [
+       "First prophet",
+       "Seal of the Prophets",
+       "Only for Arabs",
+       "A king prophet"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Stories of prophets in Quran are mainly for:",
+      "o": [
+       "Guidance and lessons",
+       "Entertainment only",
+       "History dates only",
+       "Poetry"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write about Maryam (AS) and Isa (AS) respectfully.",
+     "Explain why Quran tells prophet stories."
+    ]
+   },
+   "Rights of Others": {
+    "mcqs": [
+     {
+      "q": "Planting a tree is:",
+      "o": [
+       "Waste",
+       "Ongoing charity",
+       "Forbidden",
+       "Only for farmers"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Killing a person unjustly is:",
+      "o": [
+       "A grave major sin",
+       "Allowed in anger",
+       "Minor",
+       "Forgiven by people"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Saving a life is like:",
+      "o": [
+       "Nothing",
+       "Only for doctors",
+       "Optional",
+       "Saving all mankind (Quran)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Contracts should be:",
+      "o": [
+       "Broken",
+       "Hidden",
+       "Fulfilled and written fairly",
+       "Changed secretly"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Debt should be:",
+      "o": [
+       "Forgotten",
+       "Repaid promptly",
+       "Denied",
+       "Increased by lying"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Delaying debt repayment while able is:",
+      "o": [
+       "Injustice",
+       "Cleverness",
+       "Allowed",
+       "Recommended"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Charity should not be followed by:",
+      "o": [
+       "Prayer",
+       "Kind words",
+       "Secrecy",
+       "Reminding and hurting feelings"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Begging without need is:",
+      "o": [
+       "Honourable",
+       "Obligatory",
+       "Discouraged",
+       "A profession"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Helping someone in debt is:",
+      "o": [
+       "Forbidden",
+       "Rewarded greatly",
+       "Waste",
+       "Only for relatives"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Rights of Allah and rights of people both must be:",
+      "o": [
+       "Fulfilled; people's rights need their forgiveness",
+       "Ignored",
+       "Only prayer matters",
+       "Only charity matters"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write about inheritance rights and justice.",
+     "Explain rights of Allah vs rights of people."
+    ]
+   },
+   "Cleanliness and Honesty": {
+    "mcqs": [
+     {
+      "q": "Cleanliness of heart means:",
+      "o": [
+       "Only bathing",
+       "Freedom from envy, hatred and pride",
+       "Wearing white",
+       "Perfume only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Purifying wealth is through:",
+      "o": [
+       "Zakat",
+       "Hiding it",
+       "Spending on luxury",
+       "Lying"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Honesty leads to:",
+      "o": [
+       "Hell",
+       "Loss",
+       "Shame",
+       "Righteousness and Paradise (hadith)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Lying leads to:",
+      "o": [
+       "Success",
+       "Respect",
+       "Wickedness and Hell (hadith)",
+       "Wealth"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A merchant who is truthful and trustworthy will be with:",
+      "o": [
+       "Cheaters",
+       "Prophets, truthful and martyrs (hadith)",
+       "Liars",
+       "Oppressors"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Removing dirt from mosque is:",
+      "o": [
+       "Rewarded deed",
+       "Forbidden",
+       "Only imam's job",
+       "Useless"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Perfume / pleasant smell for Jumuah is:",
+      "o": [
+       "Forbidden",
+       "Only for women",
+       "Waste",
+       "Recommended"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cleanliness in kitchen prevents:",
+      "o": [
+       "Hunger",
+       "Cooking",
+       "Food poisoning and disease",
+       "Guests"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Honest earning (Halal Rizq) is:",
+      "o": [
+       "Unimportant",
+       "Blessed and accepted",
+       "Only for poor",
+       "Less than haram"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bribery is:",
+      "o": [
+       "Forbidden; giver and taker cursed in hadith",
+       "Gift always",
+       "Allowed for work",
+       "Recommended"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain honest earning and bribery prohibition.",
+     "Write hadith lessons on honesty leading to Paradise."
+    ]
+   }
+  },
+  "Tarjuma-tul-Quran": {
+   "Surah Al-Fatiha": {
+    "mcqs": [
+     {
+      "q": "Bismillah ir-Rahman ir-Rahim means:",
+      "o": [
+       "Praise to Allah",
+       "Allah is One",
+       "In name of Allah, Most Gracious, Most Merciful",
+       "Guide us"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which verse teaches accountability?",
+      "o": [
+       "Iyyaka Na'budu",
+       "Maliki Yawmid Deen",
+       "Alhamdu lillah",
+       "Ihdinas Sirat"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which verse teaches Tawhid in worship?",
+      "o": [
+       "Iyyaka Na'budu wa Iyyaka Nasta'een",
+       "Maliki Yawmid Deen",
+       "Ar-Rahman",
+       "Alhamdu"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Fatiha begins with:",
+      "o": [
+       "A story",
+       "A law",
+       "An oath",
+       "Praise of Allah"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Fatiha ends with:",
+      "o": [
+       "A battle command",
+       "Inheritance law",
+       "A prayer for guidance and protection from wrong paths",
+       "Fasting law"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The blessed path is the path of:",
+      "o": [
+       "Wealthy only",
+       "Prophets, truthful, martyrs and righteous",
+       "Kings only",
+       "Ancestors"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Learning Al-Fatiha with meaning helps prayer become:",
+      "o": [
+       "Mindful and heartfelt",
+       "Faster",
+       "Shorter",
+       "Silent"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Fatiha is first surah in:",
+      "o": [
+       "Revelation order",
+       "Length",
+       "Alphabetical order",
+       "Mushaf order"
+      ],
+      "a": 3
+     },
+     {
+      "q": "First revealed verses were from:",
+      "o": [
+       "Al-Fatiha",
+       "Al-Ikhlas",
+       "Surah Al-Alaq, not Al-Fatiha",
+       "Al-Kausar"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Fatiha is also called Ash-Shifa meaning:",
+      "o": [
+       "The Opening",
+       "The Cure / Healing",
+       "The Light",
+       "The Victory"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain Maliki Yawmid Deen and accountability.",
+     "Why is Al-Fatiha called Umm al-Kitab?"
+    ]
+   },
+   "Surah Al-Ikhlas": {
+    "mcqs": [
+     {
+      "q": "Lam Yalid wa Lam Yoolad negates:",
+      "o": [
+       "Allah creating",
+       "Allah knowing",
+       "Allah having parents or children",
+       "Allah hearing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Kufuwan means:",
+      "o": [
+       "Merciful",
+       "Equal / comparable",
+       "Eternal",
+       "One"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Ikhlas is number in Mushaf:",
+      "o": [
+       "112",
+       "1",
+       "36",
+       "114"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Surah after Al-Ikhlas is:",
+      "o": [
+       "An-Nas",
+       "Al-Kausar",
+       "Al-Asr",
+       "Al-Falaq"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Surah before Al-Ikhlas is:",
+      "o": [
+       "Al-Falaq",
+       "Al-Kafirun",
+       "Al-Masad (Al-Lahab)",
+       "An-Nasr"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Loving Al-Ikhlas led a companion to Paradise according to:",
+      "o": [
+       "Quran verse",
+       "Hadith",
+       "History book",
+       "Poem"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Ikhlas purifies belief from:",
+      "o": [
+       "Shirk",
+       "Prayer",
+       "Charity",
+       "Knowledge"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Tawhid in Al-Ikhlas is:",
+      "o": [
+       "Hidden",
+       "Only for scholars",
+       "Optional",
+       "Pure and concise"
+      ],
+      "a": 3
+     },
+     {
+      "q": "As-Samad also implies Allah is:",
+      "o": [
+       "Needing worshippers",
+       "Dependent",
+       "Perfect, free of need",
+       "Limited"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Ahad differs from Wahid emphasizing:",
+      "o": [
+       "Number only",
+       "Absolute uniqueness",
+       "First",
+       "Single in counting"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain Lam Yalid wa Lam Yoolad.",
+     "Explain Kufuwan Ahad and Allah uniqueness."
+    ]
+   },
+   "Surah Al-Falaq and An-Nas": {
+    "mcqs": [
+     {
+      "q": "Al-Falaq seeks refuge from external evils like:",
+      "o": [
+       "Inner whisper only",
+       "Hunger",
+       "Darkness, sorcery, envy",
+       "Exams"
+      ],
+      "a": 2
+     },
+     {
+      "q": "An-Nas seeks refuge from:",
+      "o": [
+       "Darkness",
+       "Inner whispering of Shaytan",
+       "Envy",
+       "Sorcery"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Allah is described in An-Nas as:",
+      "o": [
+       "Lord, King and God of mankind",
+       "Only Creator",
+       "Only Merciful",
+       "Lord of dawn"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Seeking refuge (Isti'adha) means:",
+      "o": [
+       "Asking idols",
+       "Hiding from people",
+       "Running away",
+       "Asking Allah's protection"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Hasad (envy) is:",
+      "o": [
+       "Wanting same blessing (Ghibtah)",
+       "Charity",
+       "Wishing blessing removed from another",
+       "Patience"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sorcery (Sihr) in Islam is:",
+      "o": [
+       "Allowed",
+       "Forbidden major sin",
+       "Fun",
+       "Recommended"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Darkness evil includes:",
+      "o": [
+       "Harm that spreads at night",
+       "Sleep",
+       "Stars",
+       "Moon"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Remembering Allah makes Khannas:",
+      "o": [
+       "Stronger",
+       "Speak louder",
+       "Appear",
+       "Retreat"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Waswasa means:",
+      "o": [
+       "Prayer",
+       "Charity",
+       "Evil whispering / insinuation",
+       "Dream"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Muawwidhat are last two surahs of Quran:",
+      "o": [
+       "1 and 2",
+       "113 and 114",
+       "36 and 67",
+       "112 and 113"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain Waswasil Khannas.",
+     "Compare external evils in Falaq vs inner whisper in Nas."
+    ]
+   },
+   "Surah Al-Asr": {
+    "mcqs": [
+     {
+      "q": "Advising to truth includes:",
+      "o": [
+       "Backbiting",
+       "Mocking",
+       "Enjoining good and forbidding evil kindly",
+       "Forcing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Advising to patience helps believers:",
+      "o": [
+       "Avoid deeds",
+       "Endure trials and obedience",
+       "Sleep more",
+       "Complain"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Asr is surah number:",
+      "o": [
+       "103",
+       "112",
+       "108",
+       "114"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Surah before Al-Asr is:",
+      "o": [
+       "Al-Humazah",
+       "Al-Fil",
+       "Quraysh",
+       "At-Takathur"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Surah after Al-Asr is:",
+      "o": [
+       "At-Takathur",
+       "Al-Fil",
+       "Al-Humazah",
+       "Al-Kausar"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allah swearing by time shows:",
+      "o": [
+       "Time is god",
+       "Its great importance",
+       "Afternoon prayer only",
+       "History"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mankind in loss refers to those who:",
+      "o": [
+       "Waste life without faith and deeds",
+       "Are poor",
+       "Are ill",
+       "Are old"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Success in Al-Asr is:",
+      "o": [
+       "Wealth",
+       "Long life",
+       "Fame",
+       "Faith plus deeds plus mutual advice"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Using time well includes:",
+      "o": [
+       "Games all day",
+       "Sleep all day",
+       "Prayer, learning, family, good deeds",
+       "Social media endless"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Procrastination contradicts:",
+      "o": [
+       "Charity",
+       "Lesson of Al-Asr",
+       "Fasting",
+       "Hajj"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write about advising to truth and patience.",
+     "Why did Imam Shafi'i praise Al-Asr?"
+    ]
+   },
+   "Surah Al-Kausar": {
+    "mcqs": [
+     {
+      "q": "Al-Kausar teaches believers in hardship:",
+      "o": [
+       "Revenge",
+       "Despair",
+       "Allah's gifts outweigh mockery",
+       "Silence always"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wanhar specifically refers to:",
+      "o": [
+       "Praying",
+       "Sacrificing camel / animal for Allah",
+       "Fasting",
+       "Charity money"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Fasalli means:",
+      "o": [
+       "So pray",
+       "So fast",
+       "So give",
+       "So travel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Li Rabbika means:",
+      "o": [
+       "For people",
+       "For yourself",
+       "For idols",
+       "For your Lord"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A'tayna means:",
+      "o": [
+       "We have taken",
+       "We have commanded",
+       "We have granted",
+       "We have forgiven"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Shaani'aka means:",
+      "o": [
+       "Your friend",
+       "Your hater / enemy",
+       "Your son",
+       "Your Lord"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Kausar abundance includes:",
+      "o": [
+       "Prophethood, Quran, Ummah, river",
+       "Only money",
+       "Only children",
+       "Only fame"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Eid al-Adha sacrifice lesson connects to:",
+      "o": [
+       "Showing off meat",
+       "Waste",
+       "Pride",
+       "Obedience and gratitude in Al-Kausar"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prayer and sacrifice together show:",
+      "o": [
+       "Only wealth",
+       "Only body",
+       "Worship with body and wealth for Allah",
+       "No worship"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Mockery of believers is answered by:",
+      "o": [
+       "Revenge",
+       "Allah's honour and patience",
+       "Insults",
+       "Despair"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write background of mockery and comfort.",
+     "Explain gratitude through prayer and sacrifice."
+    ]
+   },
+   "Selected Verses: Prayer": {
+    "mcqs": [
+     {
+      "q": "Prayer is pillar of:",
+      "o": [
+       "Wealth",
+       "Family",
+       "Religion (hadith)",
+       "Trade"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Coolness of Prophet's (SAW) eyes was in:",
+      "o": [
+       "Wealth",
+       "Prayer",
+       "Food",
+       "Travel"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Pray as you have seen me pray is:",
+      "o": [
+       "Prophet's (SAW) instruction",
+       "Quran verse",
+       "Poem",
+       "Custom"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Khushu in prayer means:",
+      "o": [
+       "Speed",
+       "Loud voice",
+       "Showing off",
+       "Humility, focus and presence of heart"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prayer connects servant with:",
+      "o": [
+       "People only",
+       "Angels only",
+       "Allah",
+       "Self only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Fajr prayer witnessed by:",
+      "o": [
+       "People only",
+       "Angels (17:78 Quran recitation of Fajr)",
+       "No one",
+       "Jinn only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prayer in congregation in mosque for men is:",
+      "o": [
+       "Highly emphasised Sunnah / obligation views",
+       "Forbidden",
+       "Optional always",
+       "Only Ramadan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Women praying at home is:",
+      "o": [
+       "Forbidden",
+       "Invalid",
+       "Only Eid",
+       "Permitted and rewarded"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Prayer while ill can be:",
+      "o": [
+       "Skipped always",
+       "Only standing",
+       "Sitting or lying according to ability",
+       "Delayed forever"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Tayammum verse permits dry ablution when:",
+      "o": [
+       "Water available",
+       "No water / illness / travel",
+       "Lazy",
+       "In mosque"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write Jumuah verse 62:9 lesson.",
+     "Explain seek help through patience and prayer."
+    ]
+   },
+   "Selected Verses: Good Deeds": {
+    "mcqs": [
+     {
+      "q": "Feeding hungry is:",
+      "o": [
+       "Waste",
+       "Only Ramadan",
+       "Great good deed",
+       "Only rich"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Visiting sick, angels pray for visitor:",
+      "o": [
+       "Quran law",
+       "Hadith teaching",
+       "Custom",
+       "Forbidden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reconciling people is:",
+      "o": [
+       "Better than voluntary prayer/fasting/charity degree (hadith)",
+       "Forbidden",
+       "Useless",
+       "Only judges"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Good deeds erase:",
+      "o": [
+       "Prayer",
+       "Faith",
+       "Zakat",
+       "Bad deeds (11:114)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Surah Hud 11:114 says good deeds:",
+      "o": [
+       "Increase evil",
+       "Are ignored",
+       "Remove evil deeds",
+       "Only Friday"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Intention determines:",
+      "o": [
+       "Wealth",
+       "Reward of deeds (hadith)",
+       "Fame",
+       "Age"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Deeds are by intentions hadith is:",
+      "o": [
+       "First hadith in Bukhari / Arba'in",
+       "Quran verse",
+       "Poem",
+       "History"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sincerity (Ikhlas) is condition for:",
+      "o": [
+       "Wealth",
+       "Fame",
+       "Health",
+       "Acceptance of deeds"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Following Sunnah is condition for:",
+      "o": [
+       "Trade",
+       "Travel",
+       "Accepted worship",
+       "Eating only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Showing off (Riya) destroys:",
+      "o": [
+       "Wealth",
+       "Reward of deeds",
+       "Health",
+       "Family"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain spending from what you love 3:92.",
+     "Describe Sadaqah Jariyah examples."
+    ]
+   },
+   "Selected Verses: Patience": {
+    "mcqs": [
+     {
+      "q": "Patience from sin means:",
+      "o": [
+       "Doing sin secretly",
+       "Anger",
+       "Restraining self from haram",
+       "Pride"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Patience in calamity means:",
+      "o": [
+       "Despair",
+       "Accepting Allah's decree with hope",
+       "Blaming Allah",
+       "Suicide"
+      ],
+      "a": 1
+     },
+     {
+      "q": "First strike patience hadith:",
+      "o": [
+       "True patience is at first shock",
+       "After year",
+       "Never",
+       "When rich"
+      ],
+      "a": 0
+     },
+     {
+      "q": "No one given gift better and vaster than:",
+      "o": [
+       "Wealth",
+       "Fame",
+       "Strength",
+       "Patience (hadith)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Patience is:",
+      "o": [
+       "Darkness",
+       "Weakness",
+       "Light (Diya) hadith",
+       "Loss"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prayer is light, patience is:",
+      "o": [
+       "Charity",
+       "Illumination / Diya",
+       "Proof",
+       "Purity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Believer's affair is amazing:",
+      "o": [
+       "Gratitude in ease, patience in hardship (hadith)",
+       "Complaining always",
+       "Arrogance",
+       "Despair"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fatigue, illness, sorrow expiate sins if:",
+      "o": [
+       "Complained",
+       "Hidden",
+       "Ignored",
+       "Borne with patience (hadith)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Even thorn prick expiates:",
+      "o": [
+       "Wealth",
+       "Prayer",
+       "Sins for patient believer",
+       "Fasting"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Surah Aal-e-Imran 3:146 says Allah loves:",
+      "o": [
+       "Arrogant",
+       "The patient",
+       "Liars",
+       "Wasteful"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write Luqman advice on patience 31:17.",
+     "Explain Sabrun Jameel of Yaqub (AS)."
+    ]
+   }
+  }
+ },
+ "10": {
+  "Tarjuma-tul-Quran": {
+   "Surah Al-Fatiha": {
+    "mcqs": [
+     {
+      "q": "In Al-Fatiha, Allah's mercy is mentioned:",
+      "o": [
+       "Only at end",
+       "At beginning with Ar-Rahman Ar-Rahim",
+       "Never",
+       "Only in Ameen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Human need for guidance is shown by:",
+      "o": [
+       "Ihdinas Siratal Mustaqeem",
+       "Alhamdu lillah",
+       "Maliki Yawmid Deen",
+       "Bismillah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Fatiha teaches gratitude through:",
+      "o": [
+       "Iyyaka Na'budu",
+       "Wa Lad-Daalleen",
+       "Ameen",
+       "Alhamdu lillah (all praise for Allah)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Who is Master of Day of Judgement?",
+      "o": [
+       "Angels",
+       "Prophets",
+       "Allah alone",
+       "Humans"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Fatiha is a dialogue where Allah responds to servant according to:",
+      "o": [
+       "A poem",
+       "Hadith Qudsi",
+       "History",
+       "Fiqh book"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reciting Al-Fatiha behind imam is discussed in:",
+      "o": [
+       "Fiqh of prayer",
+       "Zakat",
+       "Hajj",
+       "Fasting"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The word Deen in Yawmid Deen means:",
+      "o": [
+       "Religion only here",
+       "Debt",
+       "Custom",
+       "Judgement / Recompense"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Aalameen includes:",
+      "o": [
+       "Only earth",
+       "Only humans",
+       "All creation / worlds",
+       "Only jinn"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Fatiha summarises Quran's message of:",
+      "o": [
+       "Only stories",
+       "Tawhid, worship, guidance and accountability",
+       "Only laws",
+       "Only history"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Best way to benefit from Al-Fatiha is to:",
+      "o": [
+       "Understand, recite mindfully and follow guidance",
+       "Recite without meaning only",
+       "Memorise for exam only",
+       "Recite fast"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain blessed path vs anger/astray paths.",
+     "Write how Al-Fatiha summarises Quran message."
+    ]
+   },
+   "Surah Al-Ikhlas": {
+    "mcqs": [
+     {
+      "q": "Reciting Al-Ikhlas three times morning/evening:",
+      "o": [
+       "Replaces prayer",
+       "Suffices protection with Muawwidhat (hadith)",
+       "Replaces fasting",
+       "Is forbidden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Ikhlas teaches Allah is not:",
+      "o": [
+       "Born, begetting, or comparable",
+       "Creator",
+       "Merciful",
+       "Knowing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Faith in Allah's Oneness should lead to:",
+      "o": [
+       "Arrogance",
+       "Neglect",
+       "Shirk",
+       "Worshipping Him alone sincerely"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Ikhlas is short but:",
+      "o": [
+       "Unimportant",
+       "Only for children",
+       "Profound in meaning",
+       "Without reward"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which verse declares Allah Eternal Refuge?",
+      "o": [
+       "Qul Huwallahu Ahad",
+       "Allahus Samad",
+       "Lam Yalid",
+       "Kufuwan Ahad"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which verse declares nothing like Allah?",
+      "o": [
+       "Wa Lam Yakul Lahu Kufuwan Ahad",
+       "Allahus Samad",
+       "Qul Huwallahu Ahad",
+       "Lam Yalid"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Al-Ikhlas is called Ikhlas because it:",
+      "o": [
+       "Is longest",
+       "Was revealed in Madinah",
+       "Contains laws",
+       "Purifies Tawhid from shirk"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Understanding Al-Ikhlas protects from:",
+      "o": [
+       "Hunger",
+       "Illness always",
+       "False beliefs about Allah",
+       "Exams"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Allah alone deserves:",
+      "o": [
+       "Partners",
+       "Worship, love, fear and hope ultimately",
+       "Intermediaries as gods",
+       "Idols"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Best response to Al-Ikhlas is:",
+      "o": [
+       "Believe, worship sincerely, avoid shirk",
+       "Memorise only",
+       "Recite fast",
+       "Ignore meaning"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write meaning of Ikhlas in worship.",
+     "How does Al-Ikhlas protect from shirk?"
+    ]
+   },
+   "Surah Al-Falaq and An-Nas": {
+    "mcqs": [
+     {
+      "q": "Al-Falaq is surah number:",
+      "o": [
+       "114",
+       "113",
+       "112",
+       "110"
+      ],
+      "a": 1
+     },
+     {
+      "q": "An-Nas is surah number:",
+      "o": [
+       "114",
+       "113",
+       "112",
+       "111"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Both surahs begin with:",
+      "o": [
+       "Alhamdu",
+       "Iqra",
+       "Tabarak",
+       "Qul A'udhu (Say: I seek refuge)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Protection ultimately comes from:",
+      "o": [
+       "Amulets with shirk",
+       "Stars",
+       "Allah alone",
+       "Fortune tellers"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wearing amulets believing they protect independently is:",
+      "o": [
+       "Sunnah",
+       "Shirk / forbidden",
+       "Required",
+       "Allowed always"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reciting Muawwidhat morning/evening three times:",
+      "o": [
+       "Recommended protection",
+       "Replaces prayer",
+       "Forbidden",
+       "Only Friday"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Envy harms:",
+      "o": [
+       "Only envied",
+       "No one",
+       "Angels",
+       "Envier's heart and may lead to harming others"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Cure for envy includes:",
+      "o": [
+       "Backbiting",
+       "Hatred",
+       "Gratitude, dua for other, contentment",
+       "Showing off"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Cure for waswasa includes:",
+      "o": [
+       "Obeying whispers",
+       "Seeking refuge, dhikr, ignoring whispers",
+       "Isolation always",
+       "Anger"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Muawwidhat teach dependence on:",
+      "o": [
+       "Allah for protection from seen and unseen evil",
+       "Self only",
+       "People",
+       "Charms"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Write cure for envy and waswasa.",
+     "Explain Allah as Lord, King, God of mankind."
+    ]
+   },
+   "Surah Al-Asr": {
+    "mcqs": [
+     {
+      "q": "Al-Asr summarises:",
+      "o": [
+       "Laws of inheritance",
+       "Path to salvation in four qualities",
+       "Stories",
+       "Prayer times"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Four qualities in Al-Asr are:",
+      "o": [
+       "Iman, righteous deeds, truth, patience",
+       "Prayer, fasting, zakat, hajj",
+       "Truth, wealth, fame, health",
+       "Knowledge, money, family, power"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Mutual advice shows Islam is:",
+      "o": [
+       "Individual only",
+       "Secret",
+       "For scholars only",
+       "Communal, believers support each other"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Patience in Al-Asr includes patience in:",
+      "o": [
+       "Sleep",
+       "Eating",
+       "Obedience, avoiding sin, trials",
+       "Travel"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Truth in Al-Asr includes:",
+      "o": [
+       "Lying for benefit",
+       "Belief and speaking truth",
+       "Silence always",
+       "Opinion"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Al-Asr warns against:",
+      "o": [
+       "Wasting life",
+       "Earning halal",
+       "Learning",
+       "Family time"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Every day passing is:",
+      "o": [
+       "Guaranteed tomorrow",
+       "Unimportant",
+       "Wealth",
+       "Opportunity decreasing"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Best investment of time is:",
+      "o": [
+       "Entertainment only",
+       "Sleep",
+       "Deeds for Akhirah with halal worldly needs",
+       "Showing off"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Asr is short but:",
+      "o": [
+       "Unimportant",
+       "Comprehensive guidance",
+       "Only for children",
+       "Without meaning"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Reflecting on Al-Asr should lead to:",
+      "o": [
+       "Urgency in good deeds and advising others",
+       "Despair",
+       "Arrogance",
+       "Laziness"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Give daily timetable applying Al-Asr lessons.",
+     "Explain faith and deeds relationship in Al-Asr."
+    ]
+   },
+   "Surah Al-Kausar": {
+    "mcqs": [
+     {
+      "q": "Al-Kausar comforts those who:",
+      "o": [
+       "Are wealthy",
+       "Lose loved ones / face mockery",
+       "Are kings",
+       "Travel"
+      ],
+      "a": 1
+     },
+     {
+      "q": "True honour comes from:",
+      "o": [
+       "Allah",
+       "People's praise",
+       "Wealth",
+       "Lineage alone"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet (SAW) is not abtar because:",
+      "o": [
+       "He had many sons",
+       "He was king",
+       "He was rich",
+       "His name and message live forever"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Al-Kausar is recited in prayer:",
+      "o": [
+       "Never",
+       "Only Janaza",
+       "Often in Sunnah / voluntary prayers",
+       "Only Eid"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Learning Al-Kausar teaches:",
+      "o": [
+       "Zakat rates",
+       "Gratitude, prayer, sacrifice, patience",
+       "Inheritance",
+       "Battle"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Sacrifice meat should be:",
+      "o": [
+       "Shared with poor and family",
+       "Wasted",
+       "Shown off",
+       "Sold only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Allah giving Al-Kausar shows His:",
+      "o": [
+       "Need",
+       "Limitation",
+       "Forgetfulness",
+       "Generosity to Prophet (SAW)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Believers should respond to blessings with:",
+      "o": [
+       "Kufr",
+       "Arrogance",
+       "Shukr and obedience",
+       "Waste"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Al-Kausar's three verses contain:",
+      "o": [
+       "Story, law, oath",
+       "Gift, gratitude command, enemy's end",
+       "Prayer times",
+       "Fasting rules"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Best lesson of Al-Kausar for students:",
+      "o": [
+       "Thank Allah, pray, be patient under mockery",
+       "Seek fame",
+       "Revenge",
+       "Give up"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Describe river Al-Kausar in Paradise.",
+     "Write lessons of Al-Kausar for hardship."
+    ]
+   },
+   "Selected Verses: Prayer": {
+    "mcqs": [
+     {
+      "q": "Prayer teaches discipline through:",
+      "o": [
+       "Random times",
+       "Fixed daily times",
+       "Once year",
+       "Only feelings"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Prayer teaches equality as:",
+      "o": [
+       "Rich and poor stand in same row",
+       "Rich front always",
+       "Poor back always",
+       "Kings separate"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Adhan words Hayya alas Salah mean:",
+      "o": [
+       "Come to success",
+       "Allah Greatest",
+       "Peace",
+       "Come to prayer"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Hayya alal Falah means:",
+      "o": [
+       "Come to prayer",
+       "Allah Greatest",
+       "Come to success",
+       "No god but Allah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Prayer success (Falah) is:",
+      "o": [
+       "Wealth only",
+       "True success in world and Akhirah",
+       "Fame",
+       "Power"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Neglecting prayer leads to:",
+      "o": [
+       "Loss and punishment warned in Quran",
+       "Success",
+       "Wealth",
+       "Honour"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prayer with presence prevents sin because:",
+      "o": [
+       "Magic",
+       "People watch",
+       "Time passes",
+       "Remembering Allah restrains wrongdoing"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Best prayer is offered:",
+      "o": [
+       "Late always",
+       "Fast",
+       "On time with khushu",
+       "For showing off"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Children should be taught prayer from:",
+      "o": [
+       "Age twenty",
+       "Age seven (hadith guidance)",
+       "Never",
+       "Age three obligatory"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Selected prayer verses teach prayer is:",
+      "o": [
+       "Obligation, remembrance, discipline and protection",
+       "Optional ritual",
+       "Only cultural",
+       "Only Friday"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Describe Khushu from Surah Al-Mu'minun.",
+     "Write consequences of neglecting prayer from Al-Ma'un."
+    ]
+   },
+   "Selected Verses: Good Deeds": {
+    "mcqs": [
+     {
+      "q": "Secret charity is:",
+      "o": [
+       "Forbidden",
+       "Better generally, extinguishes anger of Lord",
+       "Useless",
+       "Only public"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Charity does not decrease:",
+      "o": [
+       "Wealth (hadith)",
+       "Reward",
+       "Faith",
+       "Health"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Upper hand (giving) is better than:",
+      "o": [
+       "Working",
+       "Saving",
+       "Earning",
+       "Lower hand (taking)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Good deed in Ramadan reward is:",
+      "o": [
+       "Same always",
+       "Less",
+       "Multiplied greatly",
+       "Ignored"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Laylatul Qadr deeds better than:",
+      "o": [
+       "Year",
+       "Thousand months",
+       "Week",
+       "Day"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Helping orphan, Prophet (SAW) said he and sponsor will be:",
+      "o": [
+       "Close in Paradise like two fingers",
+       "Far",
+       "Enemies",
+       "Unknown"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Caring for widow and poor is like:",
+      "o": [
+       "Sleeping",
+       "Trading",
+       "Travelling",
+       "Mujahid / night prayer / fasting (hadith)"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Good treatment of parents is:",
+      "o": [
+       "Optional",
+       "Only Eid",
+       "Among best deeds",
+       "After wealth"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Jihad of serving parents was told to man who wanted:",
+      "o": [
+       "Hajj",
+       "Jihad but parents alive (hadith)",
+       "Trade",
+       "Migration"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Selected good-deed verses teach:",
+      "o": [
+       "Small sincere deeds count and multiply",
+       "Only big charity",
+       "Showing off",
+       "Wealth only"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain intention and sincerity in deeds.",
+     "Write good deeds erase bad deeds 11:114."
+    ]
+   },
+   "Selected Verses: Patience": {
+    "mcqs": [
+     {
+      "q": "How many small groups overcame large by Allah's permission, Allah with patient in:",
+      "o": [
+       "Surah Al-Asr",
+       "Surah Al-Baqarah 2:249",
+       "Surah Al-Fil",
+       "Surah An-Nas"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Be patient over what they say and glorify Allah in:",
+      "o": [
+       "Surah Ta-Ha 20:130",
+       "Surah Al-Ikhlas",
+       "Surah Al-Kausar",
+       "Surah Al-Falaq"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Prophet (SAW) patience in Taif showed:",
+      "o": [
+       "Revenge",
+       "Curse",
+       "Despair",
+       "Forgiveness and dua for people"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Khadijah (RA) and Abu Talib death year taught:",
+      "o": [
+       "Wealth",
+       "Victory",
+       "Patience in sorrow",
+       "Ease"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Patience does not mean:",
+      "o": [
+       "Enduring trial",
+       "Accepting oppression without lawful action",
+       "Obeying Allah",
+       "Forgiving"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Seeking justice patiently is:",
+      "o": [
+       "Allowed and required",
+       "Impatience",
+       "Forbidden",
+       "Revenge"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Patience with family/children is:",
+      "o": [
+       "Weakness",
+       "Forbidden",
+       "Unimportant",
+       "Rewarded good character"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Patience in seeking knowledge is:",
+      "o": [
+       "Waste",
+       "Only scholars",
+       "Necessary for success",
+       "Optional"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Imam Ahmad / scholars patience in trials shows:",
+      "o": [
+       "Wealth",
+       "Steadfastness on truth",
+       "Fame",
+       "Power"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Selected patience verses teach:",
+      "o": [
+       "Allah with patient, reward unlimited, beautiful patience",
+       "Despair",
+       "Revenge",
+       "Giving up"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Describe three types of patience.",
+     "Write hadith lessons on patience as light."
+    ]
+   }
+  }
+ }
+}

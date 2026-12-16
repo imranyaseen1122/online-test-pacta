@@ -53,8 +53,14 @@ body{background:#fff}
 .ocol button{width:100%;margin:5px 0}.ocol .t1{background:#0fb5ba}.ocol .t2{background:#facc15;color:#122}.ocol .t3{background:#ff4f9a}.ocol .view{background:#0b2a5b}
 .vfoot{background:#0b2a5b;color:#fff;margin-top:36px;padding:34px 18px}.vfootin{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 2fr;gap:26px}.vfoot a{color:#fff;display:block;margin:8px 0;text-decoration:none}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.heroleft{flex-direction:column}.akgrid{grid-template-columns:1fr}.other{grid-template-columns:1fr}.vfootin{grid-template-columns:1fr}}
+</style><style id="browser-bar">
+.browserbar{position:sticky;top:0;z-index:1000;background:#0b2a5b;display:flex;align-items:center;gap:8px;padding:7px 10px;box-shadow:0 3px 10px #0b2a5b55}
+.bbtn{width:42px;height:42px;flex:0 0 auto;border-radius:50%!important;background:#ffffff2e!important;color:#fff!important;font-size:19px;padding:0!important;margin:0!important;display:flex;align-items:center;justify-content:center;box-shadow:none!important}
+.bbtn:disabled{opacity:.3;cursor:default;transform:none!important;filter:none!important}
+.addr{flex:1;background:#fff;color:#334155;border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vnav{top:56px!important}.langbar{top:56px!important}#adminNav{top:56px!important}
 </style></head>
-<body><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
+<body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app — Home</div></div><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
 <div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!</div></div>
 <nav class="vnav"><a href="#" onclick="back();return false">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test ▾</a><a href="#" onclick="showRecords();return false">Records ▾</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><span id="navUser" style="display:none;color:#fff;font-weight:bold"></span><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
 <div class="crumb homeOnly">Home › Online test PACTA › Chapter-wise Test</div>
@@ -211,26 +217,44 @@ g.innerHTML='<div class="grouphead">👥 Class '+c+' Group</div>'
 +Object.keys(DATA[selClass]||{}).map(s=>'<button onclick="weeklyMode=false;weeklyEntry=null;choose(\''+s+'\')">'+subjName(s)+' ('+DATA[selClass][s].length+' '+t('chapters')+')</button>').join('')
 +'<div class="navrow"><button class="backb" onclick="openGroup('+prev+')">⬅ Back: Class '+prev+' Group</button><button class="next" onclick="openGroup('+next+')">Next: Class '+next+' Group ➡</button></div>'
 +'<button class="alt" style="width:100%" onclick="back()">⬅ Home</button>';
-window.scrollTo(0,0)}
+navPush({v:'group',c:String(c),label:'Class '+c+' Group'});window.scrollTo(0,0)}
+let NAV_STACK=[{v:'home',label:'Home'}],NAV_IDX=0,NAV_RESTORING=false;
+function navUpdateBtns(){el('navBackBtn').disabled=NAV_IDX<=0;el('navFwdBtn').disabled=NAV_IDX>=NAV_STACK.length-1;el('navAddr').textContent='🔒 online-test-pacta.vercel.app — '+NAV_STACK[NAV_IDX].label}
+function navPush(st){if(NAV_RESTORING)return;let cur=NAV_STACK[NAV_IDX];if(cur&&cur.v===st.v&&cur.c===st.c&&cur.subject===st.subject){navUpdateBtns();return}NAV_STACK=NAV_STACK.slice(0,NAV_IDX+1);NAV_STACK.push(st);NAV_IDX++;try{history.pushState({navIdx:NAV_IDX},'','#'+st.v)}catch(e){}navUpdateBtns()}
+function navBack(){if(NAV_IDX>0)history.back()}
+function navForward(){if(NAV_IDX<NAV_STACK.length-1)history.forward()}
+function navHome(){back()}
+window.addEventListener('popstate',e=>{let i=e.state&&typeof e.state.navIdx==='number'?e.state.navIdx:0;if(i<0)i=0;if(i>NAV_STACK.length-1)i=NAV_STACK.length-1;NAV_IDX=i;NAV_RESTORING=true;try{navRestore(NAV_STACK[NAV_IDX])}finally{NAV_RESTORING=false}navUpdateBtns()});
+try{history.replaceState({navIdx:0},'','#home')}catch(e){}
+function navRestore(st){if(!st)return back();
+if(st.v==='group')return openGroup(st.c);
+if(st.v==='weekly')return showWeeklyPage();
+if(st.v==='login')return showLoginPage();
+if(st.v==='records')return showRecords();
+if(st.v==='form'){subject=st.subject;selClass=String(st.c||selClass);weeklyMode=!!st.weekly;weeklyEntry=null;if(st.weeklyId){let x=WEEKLY.find(y=>y.id===st.weeklyId);if(x)weeklyEntry=x}hideAll();el('form').classList.remove('hide');applyLang();fillForm(false);let acc=getAccount();if(acc){el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}window.scrollTo(0,0);return}
+if(st.v==='paper'){if(current){showPaper();window.scrollTo(0,0)}else back();return}
+if(st.v==='result'){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');window.scrollTo(0,0)}else back();return}
+back()}
+navUpdateBtns();
 function hideAll(){['home','groupPage','weeklyPage','loginPage','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));document.querySelectorAll('.homeOnly').forEach(x=>x.classList.add('hide'));el('langBar').classList.add('hide')}
-function showPage(id){hideAll();el(id).classList.remove('hide');if(id==='home')document.querySelectorAll('.homeOnly').forEach(x=>x.classList.remove('hide'));window.scrollTo(0,0)}
+function showPage(id){hideAll();el(id).classList.remove('hide');if(id==='home'){document.querySelectorAll('.homeOnly').forEach(x=>x.classList.remove('hide'));navPush({v:'home',label:'Home'})}if(id==='weeklyPage')navPush({v:'weekly',label:'Weekly Test'});window.scrollTo(0,0)}
 function showWeeklyPage(){renderWeekly();el('weeklyPageBody').innerHTML=el('weekly').innerHTML;showPage('weeklyPage')}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
 function back(){showPage('home')}
 function getAccount(){try{let a=JSON.parse(localStorage.getItem('account')||'null');return(a&&a.id&&a.email)?a:null}catch(e){return null}}
 function requireAccount(){let a=getAccount();if(a)return a;showLoginPage();alert('First login or create your account. Without account you cannot give any test.');return null}
-function showLoginPage(){hideAll();el('loginPage').classList.remove('hide');let e=el('accEmail').value.trim();if(e)el('loginEmail').value=e;window.scrollTo(0,0);setTimeout(()=>el('loginEmail').focus(),100)}
+function showLoginPage(){hideAll();el('loginPage').classList.remove('hide');navPush({v:'login',label:'Login'});let e=el('accEmail').value.trim();if(e)el('loginEmail').value=e;window.scrollTo(0,0);setTimeout(()=>el('loginEmail').focus(),100)}
 function logoutAccount(){localStorage.removeItem('account');location.reload()}
 function navRow(backFn,backLabel,nextFn,nextLabel){return `<div class="navrow"><button class="backb" onclick="${backFn}">⬅ ${t('back')}: ${backLabel}</button><button class="next" onclick="${nextFn}">${t('next')}: ${nextLabel} ➡</button></div>`}
 function renderNavs(){if(el('navHome'))el('navHome').innerHTML=navRow('showRecords()',t('navRecord'),'nextFromHome()',t('navDetails'));
 if(el('navForm'))el('navForm').innerHTML=navRow('back()',t('navHome'),'startPaper()',t('navPaper'))}
 function nextFromHome(){if(!subject){alert(t('chooseSubjectFirst'));return}choose(subject)}
-function backToForm(){hideAll();el('form').classList.remove('hide');applyLang()}
-function backToPaper(){if(current){showPaper()}else back()}
+function backToForm(){hideAll();el('form').classList.remove('hide');applyLang();navPush({v:'form',subject:subject,c:selClass,weekly:weeklyMode,weeklyId:weeklyEntry?weeklyEntry.id:null,label:subject+' — Class '+selClass})}
+function backToPaper(){if(current){showPaper();navPush({v:'paper',label:'Paper — '+subject})}else back()}
 
 function choose(s){let acc=requireAccount();if(!acc)return;subject=s;selClass=String(acc.class||selClass);
 hideAll();el('form').classList.remove('hide');applyLang();fillForm(true);
-el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}
+el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||'';navPush({v:'form',subject:s,c:selClass,weekly:weeklyMode,weeklyId:weeklyEntry?weeklyEntry.id:null,label:s+' — Class '+selClass})}
 function fillForm(resetChapter){let prev=el('chapterSel').value;
 el('formTitle').textContent=subjName(subject)+' — '+t('enterDetails');
 el('paperLangNote').textContent=(paperLang()==='ur'?t('paperInUr'):t('paperIn'))+(subject==='English'?' '+t('englishAlways'):'');
@@ -297,7 +321,7 @@ localStorage.setItem('student',JSON.stringify({name:el('studentName').value,scho
 let base=DATA[selClass][subject][+el('chapterSel').value];
 current=buildFullPaper(base);
 if(weeklyMode&&weeklyEntry){current.ch=base.ch+' — Weekly Test: '+weeklyEntry.title+' ('+weeklyEntry.date+')';current._weekDate=weeklyEntry.date}
-current._submitted=false;showPaper();renderPaper(false);window.scrollTo(0,0)}
+current._submitted=false;showPaper();renderPaper(false);navPush({v:'paper',label:'Paper — '+subject});window.scrollTo(0,0)}
 function renderPaper(preserve){let ch=current,pl=paperLang(),p=el('paper'),T=k=>UI[pl][k],pat=ch._pat||patternFor(selClass,subject);
 let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelector(`input[name=q${i}]:checked`);if(s)sel[i]=s.value});ch.written.forEach((w,i)=>{if(el('w'+i))wr[i]=el('w'+i).value})}
 p.dir=pl==='ur'?'rtl':'ltr';let ur=pl==='ur';let subj=subjNamePaper(subject);
@@ -320,7 +344,7 @@ ch._short.map((w,i)=>`<p class="big">(${i+1}) ${trWritten(w,i)} <span style="flo
 `<p class="big">${L.qno} 3. ${L.long} (${pat.long} × ${pat.longMarks} = ${pat.long*pat.longMarks}) — ${L.attemptLong}</p>`+
 ch._long.map((w,i)=>{let wi=ch._short.length+i;return `<p class="big">(${i+1}) ${trWritten(w,wi)} <span style="float:${ur?'left':'right'}">[${pat.longMarks}]</span></p><textarea id="w${wi}" rows="6" placeholder="${T('writeHere')}">${wr[wi]||''}</textarea>`}).join('')+
 `<button onclick="submitPaper()">${T('submit')}</button>`+navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))}
-function submitPaper(){if(!current)return;if(current._submitted){hideAll();el('result').classList.remove('hide');window.scrollTo(0,0);return}current._submitted=true;
+function submitPaper(){if(!current)return;if(current._submitted){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0);return}current._submitted=true;
 let pl=paperLang(),T=k=>UI[pl][k],score=0;
 let details=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let chosen=sel?+sel.value:-1;let ok=chosen===m.a;if(ok)score++;
 let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('correct'):T('wrong'));
@@ -333,10 +357,10 @@ hideAll();let r=el('result');r.classList.remove('hide');r.dir=pl==='ur'?'rtl':'l
 let pct=current.mcqs.length?Math.round(score*100/current.mcqs.length):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
 let correctCount=score;
 r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p><div class="rings"><div class="ring"><small>Correct Answers</small>${correctCount}</div><div class="ring big">${score}<small>${T('obtained')} / ${current.mcqs.length} (${pct}%)</small></div><div class="ring"><small>Total Questions</small>${current.mcqs.length}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
-window.scrollTo(0,0)}
-function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
+navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0)}
+function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');navPush({v:'records',label:'My Record'});r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
 r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?[5,6,7,8,9,10].map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}
-function backToResult(){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide')}else back()}
+function backToResult(){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject})}else back()}
 applyLang();
 
 async function registerReminder(){

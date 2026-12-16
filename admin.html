@@ -68,6 +68,16 @@ body{background:#fff}
 .bbtn:disabled{opacity:.3;cursor:default;transform:none!important;filter:none!important}
 .addr{flex:1;background:#fff;color:#334155;border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #adminNav{position:sticky!important;top:52px!important;z-index:990!important}.browserbar{padding:5px 8px!important}.bbtn{width:38px!important;height:38px!important}
+</style><style id="desktop-fix">
+html,body{overflow-x:hidden}img{max-width:100%}
+@media(max-width:760px){main{padding:10px}table{display:block;overflow-x:auto}.vhead{padding:12px}.promo{min-width:0;font-size:17px}}
+@media(min-width:900px){
+ main{max-width:1180px!important;padding:22px 18px}
+ .card{padding:26px}
+ .vnav{justify-content:center;flex-wrap:wrap!important;overflow-x:visible!important}
+ #adminNav{justify-content:center;flex-wrap:wrap}
+ .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+}
 </style></head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app/admin — Admin Login</div></div><div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!<span>Free Test</span></div></div>
 <nav class="vnav"><a href="#" href="index.html">Home ▾</a><a href="index.html">Class Groups ▾</a><a href="index.html">Weekly Test ▾</a><a href="#" href="index.html">Records ▾</a><a href="#" href="index.html">Login</a><a class="adminpill" href="admin.html">Admin</a></nav>

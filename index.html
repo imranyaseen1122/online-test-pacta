@@ -135,11 +135,11 @@ html,body{overflow-x:hidden}img{max-width:100%}
 </style><meta name="google-site-verification" content="N7v8CF_bi6tDaroBEtJliePiqy5mjWFWP9EzeMyjt98">
 </head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app — Home</div></div><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
-<div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Pacta test 2027</div><div class="promo">Chapter-wise tests — Classes 1 to 10, boost your score!</div></div>
+<div class="vhead"><div class="logo"><img id="siteLogo" alt="Logo" style="display:none;width:52px;height:52px;border-radius:12px;object-fit:cover"><span class="dots" id="logoDots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span><span id="siteNameText">Pacta test 2027</span></div><div class="promo" id="bannerText">Chapter-wise tests — Classes 1 to 10, boost your score!</div></div>
 <nav class="vnav"><a href="#" onclick="back();return false">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test ▾</a><a href="#" onclick="showPactaPage();return false">PECTAA Papers ▾</a><a href="#" onclick="showTermPage();return false">Term Papers ▾</a><a href="#" onclick="showRecords();return false">Records ▾</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><a href="#" id="navUser" style="display:none" onclick="showProfilePage();return false" title="My Profile"></a><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
 <div class="searchbar"><div class="searchin"><input id="searchInput" type="search" aria-label="Search" placeholder="Search" onkeydown="if(event.key==='Enter')doSearch()"><button type="button" onclick="doSearch()">🔍 Search</button></div></div>
-<div class="crumb homeOnly">Home › Pacta test 2027 › Chapter-wise Test</div>
-<div class="hero homeOnly"><div class="heroleft"><div class="thumb">📝<br>PACTA<br>TEST<br>2027</div><div><h2>Pacta test 2027 — Classes 1 to 10</h2><div class="stars">★★★★★</div><p><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p>1st, 2nd and 3rd Term papers for Classes 1 to 8. Class 8: Science, Maths, Urdu, English. Other classes: all books.</p></div></div>
+<div class="crumb homeOnly">Home › <span class="siteNameCrumb">Pacta test 2027</span> › Chapter-wise Test</div>
+<div class="hero homeOnly"><div class="heroleft"><div class="thumb">📝<br>PACTA<br>TEST<br>2027</div><div><h2><span class="siteNameCrumb">Pacta test 2027</span> — Classes 1 to 10</h2><div class="stars">★★★★★</div><p><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p>1st, 2nd and 3rd Term papers for Classes 1 to 8. Class 8: Science, Maths, Urdu, English. Other classes: all books.</p></div></div>
 <div class="leader"><h3>🏆 Leaderboard:</h3><table><tr><th>#</th><th>User</th><th>Score</th><th>Time</th></tr><tbody id="leaderBody"><tr><td colspan="4">No test taken yet — be the first!</td></tr></tbody></table></div></div>
 <header style="display:none"><h1 id="hTitle"></h1><p id="hSub"></p></header>
 <main>
@@ -218,7 +218,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="ocol"><h4>📅 Term Papers — Class 1 to 8</h4><button class="t2" onclick="showTermPage()">✔ 1st / 2nd / 3rd Term</button><button class="view" onclick="showTermPage(8,1)">⚡ Class 8 Term Paper</button></div>
 <div class="ocol"><h4>🏆 My Record</h4><button class="t3" onclick="showRecords()">✔ View Record</button><button class="view" onclick="showLoginPage()">⚡ Login</button></div></div>
 <div id="homeAds" class="homeads homeOnly" style="display:none"></div>
-<footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" id="footLogin" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p>Pacta test 2027 — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
+<footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" id="footLogin" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p id="footerText">Pacta test 2027 — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
 <script>
 (function(){try{let r=JSON.parse(localStorage.getItem('records')||'[]');if(r.length){r.sort((a,b)=>((b.score||0)/(b.total||1))-((a.score||0)/(a.total||1)));document.getElementById('leaderBody').innerHTML=r.slice(0,5).map((x,i)=>'<tr><td>'+['🥇','🥈','🥉','4','5'][i]+'</td><td>'+String(x.name||'Student').replace(/</g,'&lt;')+'</td><td>'+(x.score??'')+'/'+(x.total??'')+'</td><td>'+String(x.date||'').slice(0,10)+'</td></tr>').join('')}}catch(e){}})();
 </script>
@@ -707,4 +707,26 @@ async function saveProfile(){let s=getAccount(),msg=el('profMsg');if(!s){showLog
  }catch(e){msg.textContent='Could not save. Check internet and try again.'}}
 
 showAccount();
-</script></body></html>
+</script>
+<script>
+(function(){
+function applyDesign(d){if(!d)return;try{
+ var css=':root{--navy:'+(d.headerColor||'#0b2a5b')+';--navy2:'+(d.navColor||d.headerColor||'#123a7a')+';--teal:'+(d.buttonColor||'#0fb5ba')+';--orange:'+(d.bannerColor2||'#ff7a1a')+';--red:'+(d.bannerColor||'#e63946')+'}'
+ +'body{background:'+(d.bgColor||'#ffffff')+'!important}'
+ +'.vnav{background:'+(d.navColor||'#0b2a5b')+'!important}'
+ +'.promo{background:linear-gradient(90deg,'+(d.bannerColor||'#ff7a1a')+','+(d.bannerColor2||'#e63946')+')!important}'
+ +'button{background:'+(d.buttonColor||'#0fb5ba')+'}'
+ +'.vfoot{background:'+(d.headerColor||'#0b2a5b')+'!important}'
+ +'.logo{color:'+(d.headerColor||'#0b2a5b')+'}';
+ var st=document.getElementById('adminDesign');if(!st){st=document.createElement('style');st.id='adminDesign';document.head.appendChild(st)}st.textContent=css;
+ if(d.siteName){document.title=d.siteName+' — Mailsi, District Vehari, Multan Board, Punjab';var n=document.getElementById('siteNameText');if(n)n.textContent=d.siteName;document.querySelectorAll('.siteNameCrumb').forEach(function(x){x.textContent=d.siteName})}
+ if(d.bannerText){var b=document.getElementById('bannerText');if(b)b.textContent=d.bannerText}
+ if(d.footerText){var f=document.getElementById('footerText');if(f)f.textContent=d.footerText}
+ var img=document.getElementById('siteLogo'),dots=document.getElementById('logoDots');
+ if(d.logo){if(img){img.src=d.logo;img.style.display='block'}if(dots)dots.style.display='none'}else{if(img)img.style.display='none';if(dots)dots.style.display='grid'}
+}catch(e){}}
+try{applyDesign(JSON.parse(localStorage.getItem('siteDesign')||'null'))}catch(e){}
+fetch('https://ronaq-deals.vercel.app/api/test-questions').then(function(r){return r.json()}).then(function(j){var d=j&&j.overrides&&j.overrides.site_design;if(d){localStorage.setItem('siteDesign',JSON.stringify(d));applyDesign(d)}else{localStorage.removeItem('siteDesign')}}).catch(function(){});
+})();
+</script>
+</body></html>

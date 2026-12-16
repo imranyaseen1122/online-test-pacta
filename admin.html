@@ -78,6 +78,19 @@ html,body{overflow-x:hidden}img{max-width:100%}
  #adminNav{justify-content:center;flex-wrap:wrap}
  .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 }
+</style><style id="desktop-wide">
+@media(min-width:1024px){
+ .vhead,.crumb,.vfootin{max-width:1440px}
+ main{max-width:1440px!important;padding:28px 32px}
+ .logo{font-size:32px}.promo{font-size:24px;padding:20px 26px}
+ .card{padding:34px}
+ .grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+ .tile{padding:30px 18px;font-size:21px}
+ button{font-size:18px;padding:15px 20px}
+ input,select,textarea{font-size:18px;padding:15px}
+ table{font-size:16px}td,th{padding:11px}
+}
+@media(min-width:1600px){.vhead,.crumb,.vfootin,main{max-width:1560px!important}}
 </style></head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app/admin — Admin Login</div></div><div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!<span>Free Test</span></div></div>
 <nav class="vnav"><a href="#" href="index.html">Home ▾</a><a href="index.html">Class Groups ▾</a><a href="index.html">Weekly Test ▾</a><a href="#" href="index.html">Records ▾</a><a href="#" href="index.html">Login</a><a class="adminpill" href="admin.html">Admin</a></nav>

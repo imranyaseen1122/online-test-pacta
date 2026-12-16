@@ -218,7 +218,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="ocol"><h4>📅 Term Papers — Class 1 to 8</h4><button class="t2" onclick="showTermPage()">✔ 1st / 2nd / 3rd Term</button><button class="view" onclick="showTermPage(8,1)">⚡ Class 8 Term Paper</button></div>
 <div class="ocol"><h4>🏆 My Record</h4><button class="t3" onclick="showRecords()">✔ View Record</button><button class="view" onclick="showLoginPage()">⚡ Login</button></div></div>
 <div id="homeAds" class="homeads homeOnly" style="display:none"></div>
-<footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" id="footLogin" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p id="aboutText">Pacta test 2027 — chapter-wise tests for Classes 1 to 10, Mailsi, District Vehari.</p><p id="footerText">Pacta test 2027 — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p id="missionText">Every student can practice every chapter, see marks at once, and improve every week.</p><p id="contactLine" style="display:none"></p></div></div></footer>
+<footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" id="footLogin" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p id="aboutText">Pacta test 2027 — chapter-wise tests for Classes 1 to 10, Mailsi, District Vehari.</p><p id="footerText">Pacta test 2027 — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p id="missionText">Every student can practice every chapter, see marks at once, and improve every week.</p><p id="contactLine" style="display:none"></p><p id="youtubeLine"></p></div></div></footer>
 <script>
 (function(){try{let r=JSON.parse(localStorage.getItem('records')||'[]');if(r.length){r.sort((a,b)=>((b.score||0)/(b.total||1))-((a.score||0)/(a.total||1)));document.getElementById('leaderBody').innerHTML=r.slice(0,5).map((x,i)=>'<tr><td>'+['🥇','🥈','🥉','4','5'][i]+'</td><td>'+String(x.name||'Student').replace(/</g,'&lt;')+'</td><td>'+(x.score??'')+'/'+(x.total??'')+'</td><td>'+String(x.date||'').slice(0,10)+'</td></tr>').join('')}}catch(e){}})();
 </script>
@@ -299,8 +299,11 @@ function showPactaPage(cls){if(cls)selClass=String(cls);renderPacta();showPage('
 function paperImgHtml(x){return x&&x.img?'<img src="'+x.img+'" alt="Paper picture" style="width:100%;max-width:640px;max-height:520px;object-fit:contain;border-radius:14px;border:2px solid #0b2a5b;display:block;margin:10px auto">':''}
 function paperPdfHtml(x){if(!x||!x.pdf)return'';let nm=escH(x.pdfName||'paper.pdf');if(!/\.pdf$/i.test(nm))nm+='.pdf';
  return '<a href="'+x.pdf+'" download="'+nm+'" target="_blank" rel="noopener" style="display:block;text-align:center;background:#0a7a42;color:#fff;font-weight:bold;font-size:19px;padding:15px;border-radius:12px;margin:12px 0;text-decoration:none">⬇ Download PDF — '+nm+'</a>'}
+function ytUrl(u){u=String(u||'').trim();if(!u)return'';if(!/^https?:\/\//i.test(u))u='https://'+u;try{let h=new URL(u).hostname.toLowerCase();if(h==='youtu.be'||h.endsWith('.youtube.com')||h==='youtube.com')return u}catch(e){}return''}
+function ytHtml(u,label){let v=ytUrl(u);if(!v)return'';return '<a href="'+escH(v)+'" target="_blank" rel="noopener" style="display:block;text-align:center;background:#ff0000;color:#fff;font-weight:bold;font-size:19px;padding:15px;border-radius:12px;margin:12px 0;text-decoration:none">▶ '+(label||'Watch Video on YouTube')+'</a>'}
+function paperYoutubeHtml(){let u=(weeklyEntry&&weeklyEntry.youtube)||(pactaEntry&&pactaEntry.youtube)||(termEntry&&termEntry.youtube)||window.YOUTUBE_LINK||'';let lbl=window.YOUTUBE_TEXT||'Watch Video on YouTube';return ytHtml(u,lbl)}
 function paperCardHtml(x,fn){return '<div class="groupbox" style="text-align:left">'+(x.img?'<img src="'+x.img+'" alt="" style="width:100%;max-height:240px;object-fit:cover;border-radius:10px">':'')
- +'<button onclick="'+fn+'('+x.id+')" style="width:100%">📄 '+escH(x.title)+(x.date?' ('+escH(x.date)+')':'')+'</button>'+paperPdfHtml(x)+'</div>'}
+ +'<button onclick="'+fn+'('+x.id+')" style="width:100%">📄 '+escH(x.title)+(x.date?' ('+escH(x.date)+')':'')+'</button>'+ytHtml(x.youtube)+paperPdfHtml(x)+'</div>'}
 function renderPacta(){let b=el('pactaBody');if(!b)return;
  let h='<h2>🏫 PECTAA Papers — Punjab Schools</h2>'
  +'<p class="big">Class-wise PECTAA pattern practice papers for Punjab school students. Class 8 papers first, Classes 5–7 SBA pattern also.</p>'
@@ -322,7 +325,7 @@ function startPactaChapter(c,sub){let acc=requireAccount();if(!acc)return;selCla
  el('chapterSel').innerHTML=DATA[selClass][subject].map((ch,i)=>'<option value="'+i+'">🏫 PECTAA Pattern — '+t('chapter')+' '+(i+1)+': '+chName(ch.ch,ch)+'</option>').join('')}
 function choosePactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
  selClass=String(x.cls);
- if(x.img||x.pdf){hideAll();let b=el('pactaBody');b.innerHTML='<h2>🏫 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+(x.full?'Full Paper':'Chapter Paper')+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+paperPdfHtml(x)
+ if(x.img||x.pdf||x.youtube){hideAll();let b=el('pactaBody');b.innerHTML='<h2>🏫 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+(x.full?'Full Paper':'Chapter Paper')+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+ytHtml(x.youtube)+paperPdfHtml(x)
   +'<button style="width:100%" onclick="startPactaEntry('+x.id+')">✔ Start Paper</button>'
   +'<button class="alt" style="width:100%" onclick="showPactaPage('+x.cls+')">⬅ Back: PECTAA Papers</button>';
   el('pactaPage').classList.remove('hide');navPush({v:'pacta',c:selClass,label:x.title});window.scrollTo(0,0);return}
@@ -362,7 +365,7 @@ function startTermPaper(c,sub,t){let acc=requireAccount();if(!acc)return;selClas
  termEntry={id:'term'+c+sub+t,cls:String(c),subject:sub,term:+t,title:'Class '+c+' '+sub+' '+termName(t)+' Paper'};termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(sub)}
 function chooseTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
  selClass=String(x.cls);termSel=+x.term||1;termEntry=x;
- if(x.text||x.img||x.pdf||!DATA[x.cls]||!DATA[x.cls][x.subject]){hideAll();let b=el('termBody');b.innerHTML='<h2>📅 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+termName(x.term)+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+paperPdfHtml(x)+(x.text?'<div class="preview" style="white-space:pre-wrap;text-align:left">'+escH(x.text)+'</div>':(x.img||x.pdf?'':'<p>No questions added in this paper yet. Admin will add them.</p>'))+((DATA[x.cls]&&DATA[x.cls][x.subject]&&!x.text)?'<button style="width:100%" onclick="startTermEntry('+x.id+')">✔ Start Paper</button>':'')+'<button class="alt" style="width:100%" onclick="showTermPage('+x.cls+','+x.term+')">⬅ Back: Term Papers</button>';el('termPage').classList.remove('hide');navPush({v:'term',c:selClass,term:termSel,label:x.title});window.scrollTo(0,0);return}
+ if(x.text||x.img||x.pdf||x.youtube||!DATA[x.cls]||!DATA[x.cls][x.subject]){hideAll();let b=el('termBody');b.innerHTML='<h2>📅 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+termName(x.term)+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+ytHtml(x.youtube)+paperPdfHtml(x)+(x.text?'<div class="preview" style="white-space:pre-wrap;text-align:left">'+escH(x.text)+'</div>':(x.img||x.pdf?'':'<p>No questions added in this paper yet. Admin will add them.</p>'))+((DATA[x.cls]&&DATA[x.cls][x.subject]&&!x.text)?'<button style="width:100%" onclick="startTermEntry('+x.id+')">✔ Start Paper</button>':'')+'<button class="alt" style="width:100%" onclick="showTermPage('+x.cls+','+x.term+')">⬅ Back: Term Papers</button>';el('termPage').classList.remove('hide');navPush({v:'term',c:selClass,term:termSel,label:x.title});window.scrollTo(0,0);return}
  termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
 function startTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
  selClass=String(x.cls);termSel=+x.term||1;termEntry=x;termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
@@ -387,7 +390,7 @@ w.innerHTML=`<div class="weekly"><p class="big">🗓️ Weekly Tests — Every C
 <p>Weekly test is prepared by Admin himself. A missed weekly test stays here — you can take it any day, late, until Admin deletes it.</p>`+
 [1,2,3,4,5,6,7,8,9,10].map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 return `<div class="groupbox"><button type="button" class="grouphead" style="width:100%;cursor:pointer" onclick="openGroup(${c})">👥 Class ${c} Group — Weekly Test ➡</button>`+
-(list.length?list.map(x=>`<button onclick="chooseWeeklyEntry(${x.id})">🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date})</button>`).join(''):'<p>No weekly test for Class '+c+' yet.</p>')+'</div>'}).join('')+'</div>'}
+(list.length?list.map(x=>`<button onclick="chooseWeeklyEntry(${x.id})">🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date})</button>`+ytHtml(x.youtube)).join(''):'<p>No weekly test for Class '+c+' yet.</p>')+'</div>'}).join('')+'</div>'}
 function chooseWeeklyEntry(id){let x=WEEKLY.find(y=>y.id===id);if(!x)return;selClass=String(x.cls);weeklyEntry=x;weeklyMode=true;renderClasses();choose(x.subject)}
 function renderClasses(){let cs=['1','2','3','4','5','6','7','8','9','10'];
 el('classes').className='classgrid';
@@ -584,7 +587,7 @@ let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelect
 p.dir=pl==='ur'?'rtl':'ltr';let ur=pl==='ur';let subj=subjNamePaper(subject);
 let L=ur?{board:'پنجاب ایجوکیشن، نصاب، تربیت و جائزہ اتھارٹی',partA:'حصہ اول (معروضی)',partB:'حصہ دوم (تحریری)',obj:'معروضی سوالات',short:'مختصر سوالات',long:'تفصیلی سوالات',total:'کل نمبر',time:'وقت',date:'تاریخ',attemptAll:'تمام سوالات حل کریں۔ ہر سوال کا 1 نمبر ہے۔ درست جواب پر نشان لگائیں۔',attemptShort:'مختصر جواب لکھیں۔',attemptLong:'تفصیلی جواب لکھیں۔',instr:'ہدایات: تمام سوالات غور سے پڑھیں۔ نیلے/کالے قلم کا استعمال کریں۔ معروضی حصے میں صرف ایک درست جواب منتخب کریں۔',qno:'سوال نمبر',marks:'نمبر'}:{board:pat.board+' — Annual Examination',partA:'PART – A (Objective Type)',partB:'PART – B (Subjective Type)',obj:'Multiple Choice Questions',short:'Short Questions',long:'Long Questions',total:'Total Marks',time:'Time Allowed',date:'Date',attemptAll:'Attempt all questions. Each question carries 1 mark. Encircle / tick the correct option.',attemptShort:'Write short answers.',attemptLong:'Write detailed answers.',instr:'Instructions: Read all questions carefully. Use blue/black ink. In Part-A select only one correct option for each question.',qno:'Q.No.',marks:'Marks'};
 let today=new Date().toLocaleDateString(ur?'ur-PK':'en-GB');
-p.innerHTML=navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))+
+p.innerHTML=navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))+paperYoutubeHtml()+
 `<div class="paperhead"><div class="big">${L.board}</div><h2>${subj} — ${ur?'جماعت':'Class'} ${selClass}</h2>
 <p><b>Part-A: ${pat.obj} ${L.marks} &nbsp;|&nbsp; Part-B: ${pat.total-pat.obj} ${L.marks} &nbsp;|&nbsp; ${L.total}: ${pat.total}</b></p>
 <table><tr><td><b>${T('name')}:</b> ${el('studentName').value}</td><td><b>${T('roll')}:</b> ${el('rollNo').value}</td></tr>
@@ -775,6 +778,8 @@ function applyDesign(d){if(!d)return;try{
  dst.textContent=dark?'body{background:#0f172a!important;color:#e2e8f0!important}.card,.sheet,.groupbox,.detail,.opt{background:#1e293b!important;color:#e2e8f0!important}.heroleft h2{color:#fff!important}input,select,textarea{background:#0f172a!important;color:#fff!important}.vhead{background:#1e293b!important}.logo{color:#fff!important}tr:nth-child(even) td{background:#334155!important}.weekly{background:#334155!important}':'';
  var mo=document.getElementById('maintOverlay');
  if(mo){mo.style.display=d.maintenanceOn?'block':'none';setT('maintText',d.maintenanceText)}
+ window.YOUTUBE_LINK=d.youtubeLink||'';window.YOUTUBE_TEXT=d.youtubeText||'';
+ var yl=document.getElementById('youtubeLine');if(yl)yl.innerHTML=(typeof ytHtml==='function')?ytHtml(d.youtubeLink,d.youtubeText||'Watch Video on YouTube'):'';
  window.REGISTRATION_OFF=!!d.registrationOff;
  window.ONE_ATTEMPT=d.oneAttempt!==false;
  var af=document.getElementById('accForm'),as=document.getElementById('accStatus');

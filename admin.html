@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Online test PACTA Admin</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}.groupbox{border:3px solid #7f1d1d;border-radius:14px;padding:14px;margin:14px 0;background:#fff}.grouphead{background:#7f1d1d;color:#fff;border-radius:10px;padding:12px;font-size:21px;font-weight:800;text-align:center}.classtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.classtabs button{flex:1 1 30%;margin:0;background:#fff;color:#7f1d1d;border:2px solid #7f1d1d}.classtabs button.on{background:#facc15;color:#111}.pagenav{display:flex;gap:10px;margin:14px 0}.pagenav button{flex:1;margin:0}</style><script>var PAGE_ORDER=['dashboard','group5','group6','group7','group8','group9','group10','testMaker','weeklyPage','studentsPage','recordsPage','messagesPage','settingsPage'];
-var PAGE_NAMES={dashboard:'Dashboard',group5:'Class 5 Group',group6:'Class 6 Group',group7:'Class 7 Group',group8:'Class 8 Group',group9:'Class 9 Group',group10:'Class 10 Group',testMaker:'Test Maker',weeklyPage:'Weekly Test',studentsPage:'Students',recordsPage:'Records',messagesPage:'Messages',settingsPage:'Settings'};
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}.groupbox{border:3px solid #7f1d1d;border-radius:14px;padding:14px;margin:14px 0;background:#fff}.grouphead{background:#7f1d1d;color:#fff;border-radius:10px;padding:12px;font-size:21px;font-weight:800;text-align:center}.classtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.classtabs button{flex:1 1 30%;margin:0;background:#fff;color:#7f1d1d;border:2px solid #7f1d1d}.classtabs button.on{background:#facc15;color:#111}.pagenav{display:flex;gap:10px;margin:14px 0}.pagenav button{flex:1;margin:0}</style><script>var PAGE_ORDER=['dashboard','group5','group6','group7','group8','group9','group10','testMaker','weeklyPage','studentsPage','recordsPage','messagesPage','adsPage','settingsPage'];
+var PAGE_NAMES={dashboard:'Dashboard',group5:'Class 5 Group',group6:'Class 6 Group',group7:'Class 7 Group',group8:'Class 8 Group',group9:'Class 9 Group',group10:'Class 10 Group',testMaker:'Test Maker',weeklyPage:'Weekly Test',studentsPage:'Students',recordsPage:'Records',messagesPage:'Messages',adsPage:'Home Ads',settingsPage:'Settings'};
 var NAV_STACK=[],NAV_IDX=-1,NAV_RESTORING=false;
 function navUpdateBtns(){var b=document.getElementById('navBackBtn'),f=document.getElementById('navFwdBtn'),a=document.getElementById('navAddr');if(!b)return;b.disabled=NAV_IDX<=0;f.disabled=NAV_IDX>=NAV_STACK.length-1;if(a&&NAV_STACK[NAV_IDX])a.textContent='🔒 online-test-pacta.vercel.app/admin — '+PAGE_NAMES[NAV_STACK[NAV_IDX]]}
 function navPushAdmin(id){if(NAV_RESTORING)return;if(!NAV_STACK.length){NAV_STACK=[id];NAV_IDX=0;try{history.replaceState({navIdx:0},'','#'+id)}catch(e){}navUpdateBtns();return}if(NAV_STACK[NAV_IDX]===id){navUpdateBtns();return}NAV_STACK=NAV_STACK.slice(0,NAV_IDX+1);NAV_STACK.push(id);NAV_IDX++;try{history.pushState({navIdx:NAV_IDX},'','#'+id)}catch(e){}navUpdateBtns()}
@@ -117,6 +117,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <button type="button" data-p="weeklyPage" onclick="showPage('weeklyPage')">🗓️ Weekly Test</button>
 <button type="button" data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
 <button type="button" data-p="messagesPage" onclick="showPage('messagesPage')">✉️ Messages</button>
+<button type="button" data-p="adsPage" onclick="showPage('adsPage')">📢 Home Ads</button>
 <button type="button" data-p="settingsPage" onclick="showPage('settingsPage')">⚙️ Settings</button>
 </nav>
 <section class="card page" id="dashboard"><h2>🏠 Dashboard</h2>
@@ -126,6 +127,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="tile" onclick="showPage('weeklyPage')">🗓️ Weekly Tests<br><span id="cWeekly">-</span></div>
 <div class="tile" onclick="showPage('testMaker')">🧪 Test Maker</div>
 <div class="tile" onclick="showPage('messagesPage')">✉️ Messages</div>
+<div class="tile" onclick="showPage('adsPage')">📢 Home Ads<br><span id="cAds">-</span></div>
 <div class="tile" onclick="showPage('settingsPage')">⚙️ Settings</div>
 </div><p>Tap a box to open that page. Only one page opens at a time.</p><h3>👥 Class Groups — Every Class Separate Group</h3><div class="grid" id="classGroups"></div></section>
 <section class="card page" id="group5"><div class="pagenav" data-for="group5"></div>
@@ -294,6 +296,25 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <h2>📋 Every Student Full Record — Tests Given + Marks</h2><p>Each student: which test he gave, marks, date. Press <b>Send Result Email</b> to email his success/result. Result emails also queue automatically after every test for Muse to send.</p><div id="studentRecords"></div>
 </section>
 <section class="card page" id="recordsPage"><h2>Test Records / Results — by Class Group</h2><div id="records"></div></section>
+<section class="card page" id="adsPage"><div class="pagenav" data-for="adsPage"></div>
+<h2>📢 Home Ads — Full Marks Students</h2>
+<p>When a student passes with <b>full marks</b>, he comes in the list below automatically. Tap <b>📢 Put Ad on Home</b> and his ad (name, picture, class, test, marks) will run on the home page. You can edit, ON/OFF or delete any ad.</p>
+<h3>🏆 Full Marks Students (automatic list)</h3><div id="adCandidates">Loading...</div>
+<h3>➕ Add / Edit Home Ad</h3>
+<input type="hidden" id="adId"><input type="hidden" id="adRecordId">
+<label>Student Name<input id="adName" placeholder="Student name"></label>
+<label>Class<select id="adClass"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<label>Test (Subject — Chapter)<input id="adTest" placeholder="e.g. Science — Acids, Bases and Salts"></label>
+<label>Marks<input id="adMarks" placeholder="e.g. 10/10"></label>
+<label>Ad Text<input id="adText" placeholder="e.g. Full Marks! Congratulations!"></label>
+<label>Picture (optional)<input id="adPicFile" type="file" accept="image/*" onchange="adPicChosen(this)"></label>
+<div id="adPicPrev"></div>
+<label style="display:block;margin:10px 0"><input type="checkbox" id="adOn" checked style="width:auto;transform:scale(1.4);margin-right:10px">Ad ON — show on home page</label>
+<button class="bigbtn" onclick="saveAd()">✔ Save Ad on Home</button>
+<button class="alt bigbtn" onclick="clearAdForm()">Clear / New Ad</button>
+<p id="adMsg" class="note"></p>
+<h3>📢 Home Ads List</h3><div id="adsList">Loading...</div>
+<div class="pagenav" data-for="adsPage"></div></section>
 <section class="card page" id="settingsPage"><h2>⚙️ Settings</h2>
 <button class="alt" onclick="loadData()">↻ Refresh Data</button>
 <button class="del" onclick="adminLogout()">Logout</button>
@@ -327,7 +348,7 @@ async function loadData(){
  el('studentRecords').innerHTML=j.students.length?j.students.map(st=>{let list=j.records.filter(x=>String(x.student_id)===String(st.id));let tot=list.reduce((a,x)=>a+(+x.score||0),0),out=list.reduce((a,x)=>a+(+x.total||0),0);
  return `<div class="groupbox"><div class="grouphead">👤 ${st.name} — Class ${st.class} — Roll ${st.roll} — ${st.school}</div><p>Email: ${st.email} | Phone: ${st.phone} | Tests given: <b>${list.length}</b> | Total marks: <b>${tot}/${out}</b></p>`+
  (list.length?'<table><tr><th>Test (Subject)</th><th>Chapter</th><th>Marks</th><th>Date</th><th>Result Email</th></tr>'+list.map(x=>{let q=(window.RESULTEMAILS||[]).find(e=>String(e.record_id)===String(x.id));return `<tr><td>${x.subject||''}</td><td>${x.chapter||''}</td><td><b>${x.score}/${x.total}</b></td><td>${new Date(x.created_at).toLocaleString()}</td><td>${q?(q.sent?'✔ Sent':'⏳ Queued'):'—'} <a href="mailto:${st.email}?subject=${encodeURIComponent('Your Test Result — Online test PACTA')}&body=${encodeURIComponent('Assalam-o-Alaikum '+st.name+',\n\nCongratulations on your test!\nClass: '+st.class+'\nSubject: '+(x.subject||'')+'\nChapter: '+(x.chapter||'')+'\nMarks: '+x.score+' / '+x.total+'\n\nKeep it up!\nOnline test PACTA')}">✉ Send Result Email</a></td></tr>`}).join('')+'</table>':'<p>No test given yet.</p>')+'</div>'}).join(''):'<p>No student account yet.</p>';
- window.STUDENTS=j.students;el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;
+ window.STUDENTS=j.students;renderAds();el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;
  let rem=j.students.map(s=>({name:s.name,class:s.class,email:s.email,phone:s.phone})).concat((j.reminders||[]).map(x=>({name:x.name,class:x.class,email:x.email||x.message||'',phone:x.phone})));
  window.REMINDERS=rem;renderReminders();
  if(false)el('reminders').innerHTML=[5,6,7,8,9,10].map(c=>{let list=rem.filter(x=>String(x.class)===String(c));
@@ -358,10 +379,50 @@ function emailAll(){let list=msgStudents().map(s=>s.email).join(',');
 function waAll(){let list=msgStudents();
  el('waLinks').innerHTML=list.length?list.map(s=>`<p>${s.name} (Class ${s.class}) — <a target="_blank" href="https://wa.me/${String(s.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(el('msgText').value)}">Send WhatsApp</a></p>`).join(''):'No students in this class yet.'}
 
+let ADS=[],ADPIC='';
+function adEsc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function fullMarksRecords(){return (window.ALLRECORDS||[]).filter(x=>+x.total>0&&+x.score===+x.total)}
+function renderAds(){
+ if(el('cAds'))el('cAds').textContent=ADS.filter(a=>a.on).length+' ON / '+ADS.length;
+ let cand=fullMarksRecords();
+ if(el('adCandidates'))el('adCandidates').innerHTML=cand.length?cand.map(x=>{let st=(window.ALLSTUDENTS||[]).find(s=>String(s.id)===String(x.student_id));let already=ADS.some(a=>String(a.record_id)===String(x.id));
+  return '<div class="qcard">'+(st&&st.picture?'<img src="'+st.picture+'" style="width:54px;height:54px;border-radius:50%;object-fit:cover;vertical-align:middle"> ':'🏆 ')+'<b>'+adEsc(x.name||(st&&st.name)||'')+'</b> — Class '+adEsc(x.class)+' — '+adEsc(x.subject||'')+(x.chapter?' — '+adEsc(x.chapter):'')+' — <b>Marks '+x.score+'/'+x.total+'</b> — '+new Date(x.created_at).toLocaleDateString()+'<br>'+(already?'<span class="note">✔ Ad already made — see Home Ads List below.</span>':'<button onclick="putAd('+x.id+')">📢 Put Ad on Home</button>')+'</div>'}).join('')
+  :'<p>No full marks student yet. When a student gets full marks, he will come here automatically.</p>';
+ if(el('adsList'))el('adsList').innerHTML=ADS.length?ADS.map((a,i)=>'<div class="qcard">'+(a.picture?'<img src="'+a.picture+'" style="width:54px;height:54px;border-radius:50%;object-fit:cover;vertical-align:middle"> ':'🏆 ')+'<b>'+adEsc(a.name)+'</b> — Class '+adEsc(a.cls)+' — '+adEsc(a.test)+' — <b>Marks '+adEsc(a.marks)+'</b> — '+(a.on?'<span class="note">ON ✔ showing on home</span>':'<span style="color:#dc2626;font-weight:700">OFF — not showing</span>')+(a.text?'<br>'+adEsc(a.text):'')+'<br><button class="alt" onclick="editAd('+i+')">✏️ Edit</button><button onclick="toggleAd('+i+')">'+(a.on?'⏸ Turn OFF':'▶ Turn ON')+'</button><button class="del" onclick="delAd('+i+')">🗑 Delete</button></div>').join('')
+  :'<p>No home ad yet. Tap Put Ad on Home above, or add an ad with the form.</p>';
+}
+async function saveAdsList(msg){
+ if(!TOKEN){el('adMsg').textContent='Login first, then save ad.';return false}
+ let value={list:ADS};
+ if(JSON.stringify(value).length>95000){el('adMsg').textContent='Ads are too big (pictures). Delete an old ad first.';return false}
+ try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'home_ads',value:value})});
+ let j={};try{j=await r.json()}catch(e){}
+ el('adMsg').textContent=r.ok?(msg||'✔ Ad saved. It is on the home page.'):('Save failed: '+(j.error||r.status));
+ if(r.ok){QOVR.home_ads=value;renderAds()}return r.ok}catch(e){el('adMsg').textContent='Save failed. Check internet.';return false}
+}
+async function putAd(recordId){
+ let x=fullMarksRecords().find(r=>String(r.id)===String(recordId));if(!x)return;
+ let st=(window.ALLSTUDENTS||[]).find(s=>String(s.id)===String(x.student_id));
+ ADS.unshift({id:Date.now(),record_id:x.id,name:x.name||(st&&st.name)||'',cls:String(x.class||(st&&st.class)||''),test:((x.subject||'')+(x.chapter?' — '+x.chapter:'')),marks:x.score+'/'+x.total,picture:(st&&st.picture)||'',text:'Full Marks! Congratulations!',on:true});
+ if(await saveAdsList('✔ Ad is now running on the home page.'))showPage('adsPage');
+}
+function clearAdForm(){el('adId').value='';el('adRecordId').value='';el('adName').value='';el('adTest').value='';el('adMarks').value='';el('adText').value='';el('adOn').checked=true;ADPIC='';el('adPicPrev').innerHTML='';el('adPicFile').value=''}
+function editAd(i){let a=ADS[i];if(!a)return;el('adId').value=a.id;el('adRecordId').value=a.record_id||'';el('adName').value=a.name||'';el('adClass').value=a.cls||'8';el('adTest').value=a.test||'';el('adMarks').value=a.marks||'';el('adText').value=a.text||'';el('adOn').checked=!!a.on;ADPIC=a.picture||'';el('adPicPrev').innerHTML=ADPIC?'<img src="'+ADPIC+'" style="width:90px;height:90px;border-radius:50%;object-fit:cover"> <button class="del" onclick="ADPIC=\'\';el(\'adPicPrev\').innerHTML=\'\'">Remove Picture</button>':'';
+ el('adName').scrollIntoView({behavior:'smooth',block:'center'})}
+async function saveAd(){
+ let name=el('adName').value.trim();if(!name){el('adMsg').textContent='Write student name first.';el('adName').focus();return}
+ let a={id:el('adId').value?+el('adId').value:Date.now(),record_id:el('adRecordId').value?+el('adRecordId').value:null,name:name,cls:el('adClass').value,test:el('adTest').value.trim(),marks:el('adMarks').value.trim(),text:el('adText').value.trim(),picture:ADPIC,on:el('adOn').checked};
+ let i=ADS.findIndex(x=>String(x.id)===String(a.id));if(i>=0)ADS[i]=a;else ADS.unshift(a);
+ if(await saveAdsList(a.on?'✔ Ad saved and ON — showing on home page.':'✔ Ad saved (OFF — not showing on home).'))clearAdForm();
+}
+async function toggleAd(i){ADS[i].on=!ADS[i].on;await saveAdsList(ADS[i].on?'✔ Ad ON — showing on home page.':'Ad OFF — hidden from home page.')}
+async function delAd(i){if(!confirm('Delete this home ad?'))return;ADS.splice(i,1);await saveAdsList('Ad deleted.')}
+function adPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,320/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);ADPIC=c.toDataURL('image/jpeg',0.72);el('adPicPrev').innerHTML='<img src="'+ADPIC+'" style="width:90px;height:90px;border-radius:50%;object-fit:cover">';URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f)}
+
 let QDATA=null,QOVR={};
 async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
- try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[]}catch(e){}renderWeeklyList();qSubjects();
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];ADS=(QOVR.home_ads&&QOVR.home_ads.list)||[]}catch(e){}renderWeeklyList();renderAds();qSubjects();
 }
 function qSubjects(){if(!QDATA||!QDATA[el('qClass').value])return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
 function qChapters(){if(!QDATA||!QDATA[el('qClass').value]||!QDATA[el('qClass').value][el('qSubject').value])return;let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}

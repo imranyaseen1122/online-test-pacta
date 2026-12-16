@@ -108,7 +108,18 @@ html,body{overflow-x:hidden}img{max-width:100%}
  .groupbox{padding:0!important}
 }
 @media(min-width:1600px){.vhead,.crumb,.hero,.other,.vfootin,.searchin,main{max-width:1560px!important}}
-</style><style id="mobile-banner-fix">@media(max-width:760px){.vhead{flex-direction:column!important;align-items:stretch!important;gap:10px}.logo{justify-content:flex-start}.promo{flex:none!important;width:100%!important;min-width:0!important;box-sizing:border-box;font-size:18px!important;line-height:1.35;padding:14px 16px!important;text-align:left;overflow-wrap:break-word}.promo span{flex:0 0 auto}}</style></head>
+</style><style id="mobile-banner-fix">@media(max-width:760px){.vhead{flex-direction:column!important;align-items:stretch!important;gap:10px}.logo{justify-content:flex-start}.promo{flex:none!important;width:100%!important;min-width:0!important;box-sizing:border-box;font-size:18px!important;line-height:1.35;padding:14px 16px!important;text-align:left;overflow-wrap:break-word}.promo span{flex:0 0 auto}}</style><style>
+.homeads{max-width:1100px;margin:14px auto;padding:0 12px}
+.adslide{display:none;background:linear-gradient(120deg,#ff7a1a,#e63946);color:#fff;border-radius:18px;padding:22px;text-align:center;box-shadow:0 8px 24px #e6394644}
+.adslide.on{display:block;animation:adfade .6s}
+@keyframes adfade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.adslide img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:5px solid #fff;background:#fff}
+.adslide .adname{font-size:30px;font-weight:900;margin:8px 0 2px}
+.adslide .admeta{font-size:19px;font-weight:700}
+.adslide .admarks{display:inline-block;background:#16a34a;color:#fff;font-size:22px;font-weight:900;border-radius:999px;padding:8px 22px;margin:10px 0}
+.addots{text-align:center;margin:8px 0}.addots button{width:14px;height:14px;border-radius:50%;border:0;background:#cbd5e1;margin:0 4px;padding:0;cursor:pointer}.addots button.on{background:#e63946}
+@media(min-width:900px){.adslide .adname{font-size:40px}.adslide img{width:140px;height:140px}}
+</style></head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app — Home</div></div><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
 <div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!</div></div>
 <nav class="vnav"><a href="#" onclick="back();return false">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test ▾</a><a href="#" onclick="showRecords();return false">Records ▾</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><a href="#" id="navUser" style="display:none" onclick="showProfilePage();return false" title="My Profile"></a><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
@@ -116,6 +127,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="crumb homeOnly">Home › Online test PACTA › Chapter-wise Test</div>
 <div class="hero homeOnly"><div class="heroleft"><div class="thumb">📝<br>ONLINE<br>TEST<br>PACTA</div><div><h2>Online Test PACTA — Classes 5 to 10</h2><div class="stars">★★★★★</div><p><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p>Class 8: Science, Maths, Urdu, English. Other classes: all books. Weekly test every Thursday.</p></div></div>
 <div class="leader"><h3>🏆 Leaderboard:</h3><table><tr><th>#</th><th>User</th><th>Score</th><th>Time</th></tr><tbody id="leaderBody"><tr><td colspan="4">No test taken yet — be the first!</td></tr></tbody></table></div></div>
+<div id="homeAds" class="homeads homeOnly" style="display:none"></div>
 <header style="display:none"><h1 id="hTitle"></h1><p id="hSub"></p></header>
 <main>
 <section id="home" class="card"><p class="big" id="chooseClass"></p><div id="classes"></div><p class="big" id="chooseSubject"></p><div id="subjects"></div>
@@ -269,9 +281,30 @@ el('classes').className='classgrid';
 el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="openGroup('${c}')">${lang==='ur'?'جماعت':'Class'} ${c} Group</button>`).join('');
 el('chooseSubject').textContent=t('chooseSubject')+' — '+(lang==='ur'?'جماعت':'Class')+' '+selClass;
 el('subjects').innerHTML=Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;weeklyEntry=null;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join('');renderWeekly()}
+
+let ADIDX=0,ADTIMER=null;
+function adEscH(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+function renderHomeAds(list){
+ let ads=(list||[]).filter(a=>a&&a.on&&a.name);let box=el('homeAds');if(!box)return;
+ if(!ads.length){box.style.display='none';box.innerHTML='';return}
+ box.style.display='';
+ box.innerHTML=ads.map((a,i)=>'<div class="adslide'+(i===0?' on':'')+'"><div style="font-size:20px;font-weight:900">🏆 FULL MARKS 🏆</div>'
+  +(a.picture?'<img src="'+a.picture+'" alt="">':'<div style="font-size:70px">🏆</div>')
+  +'<div class="adname">'+adEscH(a.name)+'</div>'
+  +'<div class="admeta">Class '+adEscH(a.cls)+(a.test?' — '+adEscH(a.test):'')+'</div>'
+  +(a.marks?'<div><span class="admarks">Marks '+adEscH(a.marks)+'</span></div>':'')
+  +(a.text?'<div class="admeta">'+adEscH(a.text)+'</div>':'')+'</div>').join('')
+  +(ads.length>1?'<div class="addots">'+ads.map((a,i)=>'<button type="button" aria-label="Ad '+(i+1)+'" class="'+(i===0?'on':'')+'" onclick="showAd('+i+')"></button>').join('')+'</div>':'');
+ ADIDX=0;clearInterval(ADTIMER);
+ if(ads.length>1)ADTIMER=setInterval(()=>showAd(ADIDX+1),4000);
+}
+function showAd(i){let slides=document.querySelectorAll('#homeAds .adslide');if(!slides.length)return;ADIDX=((i%slides.length)+slides.length)%slides.length;
+ slides.forEach((x,j)=>x.classList.toggle('on',j===ADIDX));
+ document.querySelectorAll('#homeAds .addots button').forEach((x,j)=>x.classList.toggle('on',j===ADIDX))}
+
 fetch('data.json?v=20261217j',{cache:'no-store'}).then(r=>r.json()).then(async d=>{DATA=d;
 try{let j=await (await fetch('https://ronaq-deals.vercel.app/api/test-questions')).json();
-Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'){WEEKLY=(j.overrides[k]&&j.overrides[k].list)||[];return}let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
+renderHomeAds((j.overrides&&j.overrides.home_ads&&j.overrides.home_ads.list)||[]);Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'||k==='home_ads')return;if(k==='weekly_list'){WEEKLY=(j.overrides[k]&&j.overrides[k].list)||[];return}let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
 applyLang()});
 function setClass(c){selClass=String(c);renderClasses()}
 function openGroup(c){selClass=String(c);renderClasses();hideAll();let g=el('groupPage');g.classList.remove('hide');

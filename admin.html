@@ -91,7 +91,7 @@
 <p id="qMsg" class="note"></p></div>
 </section>
 <section class="card page" id="messagesPage"><h2>Send Message (Email + Phone/WhatsApp)</h2>
-<label>Message<input id="msgText" value="Your weekly test is ready. Open: https://imranyaseen1122.github.io/online-test-pacta/"></label>
+<label>Message<input id="msgText" value="Your weekly test is ready. Open: https://online-test-pacta.vercel.app/"></label>
 <label>Send to Class<select id="msgClass"><option value="all">All Classes</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
 <button onclick="emailAll()">✉ Email All / Class</button>
 <button class="alt" onclick="waAll()">💬 WhatsApp Links All / Class</button>
@@ -107,6 +107,7 @@
 <label>Password (only for new student)<input id="sPass" type="password"></label>
 <button onclick="saveStudent()">Save Student</button><p id="sMsg" class="note"></p>
 <h2>All Student Accounts — by Class Group</h2><div id="students"></div>
+<h2>📋 Every Student Full Record — Tests Given + Marks</h2><p>Each student: which test he gave, marks, date. Press <b>Send Result Email</b> to email his success/result. Result emails also queue automatically after every test for Muse to send.</p><div id="studentRecords"></div>
 </section>
 <section class="card page" id="recordsPage"><h2>Test Records / Results — by Class Group</h2><div id="records"></div></section>
 <section class="card page" id="settingsPage"><h2>⚙️ Settings</h2>
@@ -138,6 +139,10 @@ async function loadData(){
  window.ALLSTUDENTS=j.students;window.ALLRECORDS=j.records;
  el('students').innerHTML=[5,6,7,8,9,10].map(c=>{let list=j.students.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Students (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th><th></th></tr>'+list.map(s=>`<tr><td>${s.name}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>')+'</div>'}).join('');
  el('records').innerHTML=[5,6,7,8,9,10].map(c=>{let list=j.records.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">📊 Class ${c} Group — Records (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.name||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td><td><button class="del" onclick="delRecord(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No record in Class '+c+' group yet.</p>')+'</div>'}).join('');renderClassGroups();
+ window.RESULTEMAILS=j.result_emails||[];
+ el('studentRecords').innerHTML=j.students.length?j.students.map(st=>{let list=j.records.filter(x=>String(x.student_id)===String(st.id));let tot=list.reduce((a,x)=>a+(+x.score||0),0),out=list.reduce((a,x)=>a+(+x.total||0),0);
+ return `<div class="groupbox"><div class="grouphead">👤 ${st.name} — Class ${st.class} — Roll ${st.roll} — ${st.school}</div><p>Email: ${st.email} | Phone: ${st.phone} | Tests given: <b>${list.length}</b> | Total marks: <b>${tot}/${out}</b></p>`+
+ (list.length?'<table><tr><th>Test (Subject)</th><th>Chapter</th><th>Marks</th><th>Date</th><th>Result Email</th></tr>'+list.map(x=>{let q=(window.RESULTEMAILS||[]).find(e=>String(e.record_id)===String(x.id));return `<tr><td>${x.subject||''}</td><td>${x.chapter||''}</td><td><b>${x.score}/${x.total}</b></td><td>${new Date(x.created_at).toLocaleString()}</td><td>${q?(q.sent?'✔ Sent':'⏳ Queued'):'—'} <a href="mailto:${st.email}?subject=${encodeURIComponent('Your Test Result — Online test PACTA')}&body=${encodeURIComponent('Assalam-o-Alaikum '+st.name+',\n\nCongratulations on your test!\nClass: '+st.class+'\nSubject: '+(x.subject||'')+'\nChapter: '+(x.chapter||'')+'\nMarks: '+x.score+' / '+x.total+'\n\nKeep it up!\nOnline test PACTA')}">✉ Send Result Email</a></td></tr>`}).join('')+'</table>':'<p>No test given yet.</p>')+'</div>'}).join(''):'<p>No student account yet.</p>';
  window.STUDENTS=j.students;el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;
  let rem=j.students.map(s=>({name:s.name,class:s.class,email:s.email,phone:s.phone})).concat((j.reminders||[]).map(x=>({name:x.name,class:x.class,email:x.email||x.message||'',phone:x.phone})));
  el('reminders').innerHTML=[5,6,7,8,9,10].map(c=>{let list=rem.filter(x=>String(x.class)===String(c));

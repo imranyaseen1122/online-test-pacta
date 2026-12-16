@@ -121,7 +121,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
  .groupbox{padding:0!important}
 }
 @media(min-width:1600px){.vhead,.crumb,.hero,.other,.vfootin,.searchin,main{max-width:1560px!important}}
-</style><style id="mobile-banner-fix">@media(max-width:760px){.vhead{flex-direction:column!important;align-items:stretch!important;gap:10px}.logo{justify-content:flex-start}.promo{flex:none!important;width:100%!important;min-width:0!important;box-sizing:border-box;font-size:18px!important;line-height:1.35;padding:14px 16px!important;text-align:left;overflow-wrap:break-word}.promo span{flex:0 0 auto}}</style><style>
+<style>.admgrid{display:grid;grid-template-columns:1fr;gap:0 28px}.admgrid label{font-weight:700;color:#334155}.admgrid input,.admgrid select{background:#fff}.submitadm{background:#f5b921!important;color:#122!important;display:block;margin:18px auto 6px;padding:16px 42px;border-radius:6px;font-size:18px;box-shadow:none}@media(min-width:900px){.admgrid{grid-template-columns:1fr 1fr}.admfull{grid-column:1/-1}}</style><style id="mobile-banner-fix">@media(max-width:760px){.vhead{flex-direction:column!important;align-items:stretch!important;gap:10px}.logo{justify-content:flex-start}.promo{flex:none!important;width:100%!important;min-width:0!important;box-sizing:border-box;font-size:18px!important;line-height:1.35;padding:14px 16px!important;text-align:left;overflow-wrap:break-word}.promo span{flex:0 0 auto}}</style><style>
 .homeads{max-width:1100px;margin:14px auto;padding:0 12px}
 .adslide{display:none;background:linear-gradient(120deg,#ff7a1a,#e63946);color:#fff;border-radius:18px;padding:22px;text-align:center;box-shadow:0 8px 24px #e6394644}
 .adslide.on{display:block;animation:adfade .6s}
@@ -147,18 +147,21 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div id="weekly"></div>
 <div class="weekly" id="accountCard"><p class="big">🎓 Student Admission / Account</p>
 <p id="accStatus">🔒 Without account you cannot give any test. First time? Create your account first, or login. Write your email and phone/WhatsApp number — Admin and Muse will send weekly test message on both.</p>
-<div id="accForm">
+<div id="accForm"><div class="admgrid">
 <label>Student Name<input id="accName"></label>
-<label>Profile Picture (your photo)<input id="accPicFile" type="file" accept="image/*" onchange="accPicChosen(this)"></label>
+<label>WhatsApp Number<input id="accPhone" type="tel" required placeholder="03xx xxxxxxx"></label>
+<label>Student Email<input id="accEmail" type="email" required placeholder="name@gmail.com"></label>
+<label>Student Photo<input id="accPicFile" type="file" accept="image/*" onchange="accPicChosen(this)"></label>
 <img id="accPicPreview" class="profbig" alt="Your profile picture" style="display:none">
-<label>Class<select id="accClass"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<label>Class<select id="accClass"><option value="">Select Class</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<label>Address<input id="accAddress"></label>
+<label>Gender<select id="accGender"><option value="">Select Gender</option><option>Male</option><option>Female</option></select></label>
 <label>School Name<input id="accSchool"></label>
 <label>Roll Number<input id="accRoll"></label>
-<label>Email (Google email) * Required<input id="accEmail" type="email" required placeholder="name@gmail.com"></label>
-<label>Phone / WhatsApp Number * Required<input id="accPhone" type="tel" required placeholder="03xx xxxxxxx"></label>
 <label>Password (you set it yourself)<input id="accPass" type="password"></label>
-<label style="display:block;margin:10px 0"><input type="checkbox" id="accConsent" style="width:auto;transform:scale(1.4);margin-right:10px">Yes, send me weekly test message on my email and phone/WhatsApp.</label>
-<button onclick="createAccount()">✔ Create Account</button>
+<label class="admfull" style="display:block;margin:10px 0"><input type="checkbox" id="accConsent" style="width:auto;transform:scale(1.4);margin-right:10px">Yes, send me weekly test message on my email and phone/WhatsApp.</label>
+</div>
+<button class="submitadm" onclick="createAccount()">Submit Admission</button>
 <button class="alt" onclick="showLoginPage()">Login</button>
 </div>
 <p id="accMsg" class="note"></p>
@@ -613,7 +616,7 @@ function accPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=ne
   accPicData=c.toDataURL('image/jpeg',0.82);let pv=el('accPicPreview');pv.src=accPicData;pv.style.display='block';URL.revokeObjectURL(url)};
  img.src=url}
 async function createAccount(){
- let b={picture:accPicData,name:el('accName').value.trim(),class:el('accClass').value,school:el('accSchool').value.trim(),roll:el('accRoll').value.trim(),email:el('accEmail').value.trim(),phone:el('accPhone').value.trim(),password:el('accPass').value};
+ let b={picture:accPicData,name:el('accName').value.trim(),class:el('accClass').value,school:el('accSchool').value.trim(),roll:el('accRoll').value.trim(),email:el('accEmail').value.trim(),phone:el('accPhone').value.trim(),password:el('accPass').value,gender:el('accGender').value,address:el('accAddress').value.trim()};
  let msg=el('accMsg');
  if(!b.name||!b.school||!b.roll){msg.textContent='Please write name, school name and roll number.';return}
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email)){msg.textContent='Please write your correct email. Email is required.';el('accEmail').focus();return}

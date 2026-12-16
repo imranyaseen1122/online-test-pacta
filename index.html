@@ -469,7 +469,7 @@ function showProfilePage(){let s=getAccount();if(!s){showLoginPage();return}
  profPicData=s.picture||'';el('profPic').src=profPicData||'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="130" height="130"><circle cx="65" cy="48" r="26" fill="%230b2a5b"/><ellipse cx="65" cy="112" rx="42" ry="30" fill="%230b2a5b"/></svg>';
  el('profName').value=s.name||'';el('profClass').value=String(s.class||'8');el('profSchool').value=s.school||'';
  el('profRoll').value=s.roll||'';el('profEmail').value=s.email||'';el('profPhone').value=s.phone||'';
- el('profCurPass').value='';el('profNewPass').value='';el('profMsg').textContent=s.token?'':'Please logout and login once, then profile can be saved.';
+ el('profCurPass').value='';el('profNewPass').value='';el('profMsg').textContent=s.token?'':'Write your current password below, then press Save Profile.';
  window.scrollTo(0,0)}
 function profPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image(),url=URL.createObjectURL(f);
  img.onload=function(){let c=document.createElement('canvas'),m=300,sc=Math.min(1,m/Math.max(img.width,img.height));
@@ -477,14 +477,14 @@ function profPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=n
   profPicData=c.toDataURL('image/jpeg',0.82);el('profPic').src=profPicData;URL.revokeObjectURL(url)};
  img.src=url}
 async function saveProfile(){let s=getAccount(),msg=el('profMsg');if(!s){showLoginPage();return}
- if(!s.token){msg.textContent='Please logout and login once, then save profile.';return}
- let b={id:s.id,token:s.token,name:el('profName').value.trim(),class:el('profClass').value,school:el('profSchool').value.trim(),roll:el('profRoll').value.trim(),phone:el('profPhone').value.trim(),picture:profPicData,current_password:el('profCurPass').value,new_password:el('profNewPass').value};
+ if(!s.token&&!el('profCurPass').value){msg.textContent='Write your current password above, then press Save Profile.';el('profCurPass').focus();return}
+ let b={id:s.id,token:s.token||'',email:s.email||el('profEmail').value.trim(),name:el('profName').value.trim(),class:el('profClass').value,school:el('profSchool').value.trim(),roll:el('profRoll').value.trim(),phone:el('profPhone').value.trim(),picture:profPicData,current_password:el('profCurPass').value,new_password:el('profNewPass').value};
  if(!b.name||!b.school||!b.roll){msg.textContent='Please write name, school name and roll number.';return}
  if(b.phone.replace(/\D/g,'').length<10){msg.textContent='Please write correct phone number.';return}
  if(b.new_password&&!b.current_password){msg.textContent='Write current password to change password.';return}
  msg.textContent='Saving...';
  try{let r=await fetch(API+'/api/test-profile',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});let j=await r.json();
-  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Profile saved!';updateNavAuth();showAccount()}
+  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Profile saved! Picture is now on home page.';updateNavAuth();showAccount();setTimeout(()=>{back()},900)}
   else msg.textContent=j.error||'Could not save profile.';
  }catch(e){msg.textContent='Could not save. Check internet and try again.'}}
 

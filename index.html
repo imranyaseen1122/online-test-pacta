@@ -56,7 +56,7 @@ body{background:#fff}
 </style></head>
 <body><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
 <div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!</div></div>
-<nav class="vnav"><a href="#" onclick="back();return false">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test ▾</a><a href="#" onclick="showRecords();return false">Records ▾</a><a href="#" onclick="showLoginPage();return false">Login</a></nav>
+<nav class="vnav"><a href="#" onclick="back();return false">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test ▾</a><a href="#" onclick="showRecords();return false">Records ▾</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><span id="navUser" style="display:none;color:#fff;font-weight:bold"></span><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
 <div class="crumb homeOnly">Home › Online test PACTA › Chapter-wise Test</div>
 <div class="hero homeOnly"><div class="heroleft"><div class="thumb">📝<br>ONLINE<br>TEST<br>PACTA</div><div><h2>Online Test PACTA — Classes 5 to 10</h2><div class="stars">★★★★★</div><p><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p>Class 8: Science, Maths, Urdu, English. Other classes: all books. Weekly test every Thursday.</p></div></div>
 <div class="leader"><h3>🏆 Leaderboard:</h3><table><tr><th>#</th><th>User</th><th>Score</th><th>Time</th></tr><tbody id="leaderBody"><tr><td colspan="4">No test taken yet — be the first!</td></tr></tbody></table></div></div>
@@ -110,7 +110,7 @@ body{background:#fff}
 <div class="ocol"><h4>📚 Chapter Test</h4><button class="t1" onclick="back();document.getElementById('home').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🗓️ Weekly Test</h4><button class="t2" onclick="showWeeklyPage()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🏆 My Record</h4><button class="t3" onclick="showRecords()">✔ View Record</button><button class="view" onclick="showLoginPage()">⚡ Login</button></div></div>
-<footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p>Online test PACTA — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
+<footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" id="footLogin" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p>Online test PACTA — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
 <script>
 (function(){try{let r=JSON.parse(localStorage.getItem('records')||'[]');if(r.length){r.sort((a,b)=>((b.score||0)/(b.total||1))-((a.score||0)/(a.total||1)));document.getElementById('leaderBody').innerHTML=r.slice(0,5).map((x,i)=>'<tr><td>'+['🥇','🥈','🥉','4','5'][i]+'</td><td>'+String(x.name||'Student').replace(/</g,'&lt;')+'</td><td>'+(x.score??'')+'/'+(x.total??'')+'</td><td>'+String(x.date||'').slice(0,10)+'</td></tr>').join('')}}catch(e){}})();
 </script>
@@ -355,7 +355,11 @@ async function registerReminder(){
 }
 
 const API='https://ronaq-deals.vercel.app';
-function showAccount(){let s=JSON.parse(localStorage.getItem('account')||'null');
+function updateNavAuth(){let s=null;try{s=JSON.parse(localStorage.getItem('account')||'null')}catch(e){}
+ let nl=el('navLogin'),nu=el('navUser'),no=el('navLogout'),fl=el('footLogin');
+ if(s&&s.name){if(nl)nl.style.display='none';if(fl)fl.style.display='none';if(nu){nu.style.display='';nu.textContent='👤 '+s.name}if(no)no.style.display=''}
+ else{if(nl)nl.style.display='';if(fl)fl.style.display='';if(nu)nu.style.display='none';if(no)no.style.display='none'}}
+function showAccount(){updateNavAuth();let s=JSON.parse(localStorage.getItem('account')||'null');
  if(s){el('accStatus').textContent='✔ Logged in: '+s.name+' — Class '+s.class+' — '+s.school+' — Roll '+s.roll;el('accForm').style.display='none';el('accMsg').innerHTML='You can give chapter and weekly tests. <button class="alt" onclick="logoutAccount()">Logout</button>';
   if(el('studentName')){el('studentName').value=s.name;el('schoolName').value=s.school;el('rollNo').value=s.roll}}}
 async function createAccount(){

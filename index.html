@@ -83,6 +83,7 @@ body{background:#fff}
 <button class="alt" id="recordBtn" onclick="showRecords()"></button>
 <p id="friendNote"></p><div id="navHome"></div></section>
 
+<section id="groupPage" class="card hide"></section>
 <section id="loginPage" class="card hide"><h2>🔐 Student Login</h2>
 <p>Write only your email and password — the same email and password you set when you created your account.</p>
 <label>Email<input id="loginEmail" type="email" autocomplete="email" placeholder="name@gmail.com"></label>
@@ -186,20 +187,31 @@ function renderWeekly(){let w=el('weekly');if(!w||!DATA[selClass])return;
 w.innerHTML=`<div class="weekly"><p class="big">🗓️ Weekly Tests — Every Class Group</p>
 <p>Weekly test is prepared by Admin himself. A missed weekly test stays here — you can take it any day, late, until Admin deletes it.</p>`+
 [5,6,7,8,9,10].map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-return `<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Weekly Test</div>`+
+return `<div class="groupbox"><button type="button" class="grouphead" style="width:100%;cursor:pointer" onclick="openGroup(${c})">👥 Class ${c} Group — Weekly Test ➡</button>`+
 (list.length?list.map(x=>`<button onclick="chooseWeeklyEntry(${x.id})">🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date})</button>`).join(''):'<p>No weekly test for Class '+c+' yet.</p>')+'</div>'}).join('')+'</div>'}
 function chooseWeeklyEntry(id){let x=WEEKLY.find(y=>y.id===id);if(!x)return;selClass=String(x.cls);weeklyEntry=x;weeklyMode=true;renderClasses();choose(x.subject)}
 function renderClasses(){let cs=Object.keys(DATA).sort((a,b)=>a-b);
 el('classes').className='classgrid';
-el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="setClass('${c}')">${lang==='ur'?'جماعت':'Class'} ${c} Group</button>`).join('');
+el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="openGroup('${c}')">${lang==='ur'?'جماعت':'Class'} ${c} Group</button>`).join('');
 el('chooseSubject').textContent=t('chooseSubject')+' — '+(lang==='ur'?'جماعت':'Class')+' '+selClass;
 el('subjects').innerHTML=Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;weeklyEntry=null;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join('');renderWeekly()}
 fetch('data.json?v=20261217j',{cache:'no-store'}).then(r=>r.json()).then(async d=>{DATA=d;
 try{let j=await (await fetch('https://ronaq-deals.vercel.app/api/test-questions')).json();
 Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'){WEEKLY=(j.overrides[k]&&j.overrides[k].list)||[];return}let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
 applyLang()});
-function setClass(c){selClass=c;renderClasses()}
-function hideAll(){['home','loginPage','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));el('langBar').classList.add('hide')}
+function setClass(c){selClass=String(c);renderClasses()}
+function openGroup(c){selClass=String(c);renderClasses();hideAll();let g=el('groupPage');g.classList.remove('hide');
+let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+let prev=+c>5?+c-1:10,next=+c<10?+c+1:5;
+g.innerHTML='<div class="grouphead">👥 Class '+c+' Group</div>'
++'<p class="big">🗓️ Weekly Test — Class '+c+'</p>'
++(list.length?list.map(x=>'<button onclick="chooseWeeklyEntry('+x.id+')">🗓️ '+x.title+' — '+subjName(x.subject)+': '+chName(x.chapterName)+' ('+x.date+')</button>').join(''):'<p>No weekly test for Class '+c+' yet. Admin will prepare and publish it here.</p>')
++'<p class="big">📚 Subjects & Chapters — Class '+c+'</p>'
++Object.keys(DATA[selClass]||{}).map(s=>'<button onclick="weeklyMode=false;weeklyEntry=null;choose(\''+s+'\')">'+subjName(s)+' ('+DATA[selClass][s].length+' '+t('chapters')+')</button>').join('')
++'<div class="navrow"><button class="backb" onclick="openGroup('+prev+')">⬅ Back: Class '+prev+' Group</button><button class="next" onclick="openGroup('+next+')">Next: Class '+next+' Group ➡</button></div>'
++'<button class="alt" style="width:100%" onclick="back()">⬅ Home</button>';
+window.scrollTo(0,0)}
+function hideAll(){['home','groupPage','loginPage','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));el('langBar').classList.add('hide')}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
 function back(){hideAll();el('home').classList.remove('hide')}
 function getAccount(){try{let a=JSON.parse(localStorage.getItem('account')||'null');return(a&&a.id&&a.email)?a:null}catch(e){return null}}

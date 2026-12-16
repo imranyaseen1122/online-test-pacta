@@ -387,6 +387,33 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <label>Button Color<input type="color" id="dButtonColor" value="#0fb5ba" style="height:52px;padding:4px"></label>
 <label>Background Color<input type="color" id="dBgColor" value="#ffffff" style="height:52px;padding:4px"></label>
 </div>
+<hr><h3>🌐 Website Control — Aur Options</h3>
+<label>Hero Title (bari heading)<input id="dHeroTitle" placeholder="Pacta test 2027 — Classes 1 to 10"></label>
+<label>Hero Text 1<textarea id="dHeroText" placeholder="574 chapters · 5,740 MCQs · Every chapter separate test"></textarea></label>
+<label>Hero Text 2<textarea id="dHeroText2" placeholder="1st, 2nd and 3rd Term papers for Classes 1 to 8..."></textarea></label>
+<label>Hero Picture<input type="file" id="dHeroFile" accept="image/*" onchange="designHeroChosen(this)"></label>
+<div id="dHeroPrev"></div>
+<label style="display:block;margin:10px 0"><input type="checkbox" id="dAnnounceOn" style="width:auto;transform:scale(1.4);margin-right:10px">Announcement Bar ON (upar patti)</label>
+<label>Announcement Text<input id="dAnnounceText" placeholder="e.g. Weekly test Thursday ko hai!"></label>
+<label>Contact Email (website par show)<input id="dContactEmail" placeholder="onlinetest2027.28@gmail.com"></label>
+<label>Contact Phone<input id="dContactPhone" placeholder="03xx xxxxxxx"></label>
+<label>Contact WhatsApp<input id="dContactWhatsapp" placeholder="03xx xxxxxxx"></label>
+<label>About Us Text<textarea id="dAboutText"></textarea></label>
+<label>Our Mission Text<textarea id="dMissionText"></textarea></label>
+<h4>Menu Labels (upar menu ke naam)</h4>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<label>Home<input id="dMenuHome" value="Home"></label>
+<label>Class Groups<input id="dMenuGroups" value="Class Groups"></label>
+<label>Weekly Test<input id="dMenuWeekly" value="Weekly Test"></label>
+<label>PECTAA Papers<input id="dMenuPectaa" value="PECTAA Papers"></label>
+<label>Term Papers<input id="dMenuTerm" value="Term Papers"></label>
+<label>Records<input id="dMenuRecords" value="Records"></label>
+</div>
+<label>Font Size % (80–140)<input id="dFontSize" type="number" min="80" max="140" value="100"></label>
+<label>Theme (Light / Dark)<select id="dTheme"><option value="light">☀️ Light</option><option value="dark">🌙 Dark</option></select></label>
+<label style="display:block;margin:10px 0"><input type="checkbox" id="dMaintenanceOn" style="width:auto;transform:scale(1.4);margin-right:10px">🛠️ Maintenance ON (website band, sirf message show)</label>
+<label>Maintenance Message<input id="dMaintenanceText" placeholder="Website is under maintenance. Please come back later."></label>
+<label style="display:block;margin:10px 0"><input type="checkbox" id="dRegistrationOff" style="width:auto;transform:scale(1.4);margin-right:10px">🔒 Registration OFF (naya account band, login chale ga)</label>
 <button class="bigbtn" onclick="saveDesign()">💾 Save Design — Live Karo</button>
 <button class="del" onclick="resetDesign()">↩ Reset Design (Purana)</button>
 <p id="designMsg" class="note"></p>
@@ -493,12 +520,18 @@ async function delAd(i){if(!confirm('Delete this home ad?'))return;let a=ADS.spl
 function adPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,240/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);ADPIC=c.toDataURL('image/jpeg',0.65);el('adPicPrev').innerHTML='<img src="'+ADPIC+'" style="width:90px;height:90px;border-radius:50%;object-fit:cover">';URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f)}
 
 
-let DESIGNLOGO='';
+let DESIGNLOGO='',DESIGNHERO='';
+function designHeroChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,800/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);DESIGNHERO=c.toDataURL('image/jpeg',0.72);el('dHeroPrev').innerHTML='<img src="'+DESIGNHERO+'" style="max-width:240px;border-radius:12px"> <button class="del" onclick="DESIGNHERO=\'\';el(\'dHeroPrev\').innerHTML=\'\'">Remove Hero Picture</button>';URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f)}
 function designLogoChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,300/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);DESIGNLOGO=c.toDataURL('image/png');el('dLogoPrev').innerHTML='<img src="'+DESIGNLOGO+'" style="width:90px;height:90px;border-radius:14px;object-fit:cover"> <button class="del" onclick="DESIGNLOGO=\'\';el(\'dLogoPrev\').innerHTML=\'\'">Remove Logo</button>';URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f)}
-function fillDesign(d){if(!d)return;el('dSiteName').value=d.siteName||'Pacta test 2027';el('dBannerText').value=d.bannerText||'';el('dFooterText').value=d.footerText||'';el('dHeaderColor').value=d.headerColor||'#0b2a5b';el('dNavColor').value=d.navColor||'#0b2a5b';el('dBannerColor').value=d.bannerColor||'#ff7a1a';el('dBannerColor2').value=d.bannerColor2||'#e63946';el('dButtonColor').value=d.buttonColor||'#0fb5ba';el('dBgColor').value=d.bgColor||'#ffffff';DESIGNLOGO=d.logo||'';el('dLogoPrev').innerHTML=DESIGNLOGO?'<img src="'+DESIGNLOGO+'" style="width:90px;height:90px;border-radius:14px;object-fit:cover">':''}
+function fillDesign(d){if(!d)return;el('dSiteName').value=d.siteName||'Pacta test 2027';el('dBannerText').value=d.bannerText||'';el('dFooterText').value=d.footerText||'';el('dHeaderColor').value=d.headerColor||'#0b2a5b';el('dNavColor').value=d.navColor||'#0b2a5b';el('dBannerColor').value=d.bannerColor||'#ff7a1a';el('dBannerColor2').value=d.bannerColor2||'#e63946';el('dButtonColor').value=d.buttonColor||'#0fb5ba';el('dBgColor').value=d.bgColor||'#ffffff';DESIGNLOGO=d.logo||'';el('dLogoPrev').innerHTML=DESIGNLOGO?'<img src="'+DESIGNLOGO+'" style="width:90px;height:90px;border-radius:14px;object-fit:cover">':'';
+ el('dHeroTitle').value=d.heroTitle||'';el('dHeroText').value=d.heroText||'';el('dHeroText2').value=d.heroText2||'';DESIGNHERO=d.heroPic||'';el('dHeroPrev').innerHTML=DESIGNHERO?'<img src="'+DESIGNHERO+'" style="max-width:240px;border-radius:12px">':'';
+ el('dAnnounceOn').checked=!!d.announceOn;el('dAnnounceText').value=d.announceText||'';el('dContactEmail').value=d.contactEmail||'';el('dContactPhone').value=d.contactPhone||'';el('dContactWhatsapp').value=d.contactWhatsapp||'';
+ el('dAboutText').value=d.aboutText||'';el('dMissionText').value=d.missionText||'';
+ let ml=d.menuLabels||{};el('dMenuHome').value=ml.home||'Home';el('dMenuGroups').value=ml.groups||'Class Groups';el('dMenuWeekly').value=ml.weekly||'Weekly Test';el('dMenuPectaa').value=ml.pectaa||'PECTAA Papers';el('dMenuTerm').value=ml.term||'Term Papers';el('dMenuRecords').value=ml.records||'Records';
+ el('dFontSize').value=d.fontSize||100;el('dTheme').value=d.theme||'light';el('dMaintenanceOn').checked=!!d.maintenanceOn;el('dMaintenanceText').value=d.maintenanceText||'';el('dRegistrationOff').checked=!!d.registrationOff}
 async function saveDesign(){
  if(!TOKEN){el('designMsg').textContent='Login first, then save design.';return}
- let d={siteName:el('dSiteName').value.trim()||'Pacta test 2027',bannerText:el('dBannerText').value.trim(),footerText:el('dFooterText').value.trim(),logo:DESIGNLOGO,headerColor:el('dHeaderColor').value,navColor:el('dNavColor').value,bannerColor:el('dBannerColor').value,bannerColor2:el('dBannerColor2').value,buttonColor:el('dButtonColor').value,bgColor:el('dBgColor').value};
+ let d={siteName:el('dSiteName').value.trim()||'Pacta test 2027',bannerText:el('dBannerText').value.trim(),footerText:el('dFooterText').value.trim(),logo:DESIGNLOGO,headerColor:el('dHeaderColor').value,navColor:el('dNavColor').value,bannerColor:el('dBannerColor').value,bannerColor2:el('dBannerColor2').value,buttonColor:el('dButtonColor').value,bgColor:el('dBgColor').value,heroTitle:el('dHeroTitle').value.trim(),heroText:el('dHeroText').value.trim(),heroText2:el('dHeroText2').value.trim(),heroPic:DESIGNHERO,announceOn:el('dAnnounceOn').checked,announceText:el('dAnnounceText').value.trim(),contactEmail:el('dContactEmail').value.trim(),contactPhone:el('dContactPhone').value.trim(),contactWhatsapp:el('dContactWhatsapp').value.trim(),aboutText:el('dAboutText').value.trim(),missionText:el('dMissionText').value.trim(),menuLabels:{home:el('dMenuHome').value.trim(),groups:el('dMenuGroups').value.trim(),weekly:el('dMenuWeekly').value.trim(),pectaa:el('dMenuPectaa').value.trim(),term:el('dMenuTerm').value.trim(),records:el('dMenuRecords').value.trim()},fontSize:Math.max(80,Math.min(140,parseInt(el('dFontSize').value)||100)),theme:el('dTheme').value,maintenanceOn:el('dMaintenanceOn').checked,maintenanceText:el('dMaintenanceText').value.trim(),registrationOff:el('dRegistrationOff').checked};
  el('designMsg').textContent='Saving...';
  try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'site_design',value:d})});let j={};try{j=await r.json()}catch(e){}
  el('designMsg').textContent=r.ok?'✔ Design saved and LIVE for all visitors! Website khol kar dekho.':('Save failed: '+(j.error||r.status));
@@ -506,7 +539,7 @@ async function saveDesign(){
 }
 async function resetDesign(){
  if(!confirm('Design purana (default) kar dein?'))return;
- DESIGNLOGO='';el('dLogoPrev').innerHTML='';el('dSiteName').value='Pacta test 2027';el('dBannerText').value='Chapter-wise tests — Classes 1 to 10, boost your score!';el('dFooterText').value='Pacta test 2027 — chapter-wise tests for Classes 5 to 10.';el('dHeaderColor').value='#0b2a5b';el('dNavColor').value='#0b2a5b';el('dBannerColor').value='#ff7a1a';el('dBannerColor2').value='#e63946';el('dButtonColor').value='#0fb5ba';el('dBgColor').value='#ffffff';
+ DESIGNLOGO='';el('dLogoPrev').innerHTML='';el('dSiteName').value='Pacta test 2027';el('dBannerText').value='Chapter-wise tests — Classes 1 to 10, boost your score!';el('dFooterText').value='Pacta test 2027 — chapter-wise tests for Classes 5 to 10.';el('dHeaderColor').value='#0b2a5b';el('dNavColor').value='#0b2a5b';el('dBannerColor').value='#ff7a1a';el('dBannerColor2').value='#e63946';el('dButtonColor').value='#0fb5ba';el('dBgColor').value='#ffffff';DESIGNHERO='';el('dHeroPrev').innerHTML='';['dHeroTitle','dHeroText','dHeroText2','dAnnounceText','dContactEmail','dContactPhone','dContactWhatsapp','dAboutText','dMissionText','dMaintenanceText'].forEach(i=>el(i).value='');el('dAnnounceOn').checked=false;el('dMaintenanceOn').checked=false;el('dRegistrationOff').checked=false;el('dFontSize').value=100;el('dTheme').value='light';el('dMenuHome').value='Home';el('dMenuGroups').value='Class Groups';el('dMenuWeekly').value='Weekly Test';el('dMenuPectaa').value='PECTAA Papers';el('dMenuTerm').value='Term Papers';el('dMenuRecords').value='Records';
  await saveDesign();
 }
 

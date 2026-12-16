@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Online test PACTA Admin</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}.groupbox{border:3px solid #7f1d1d;border-radius:14px;padding:14px;margin:14px 0;background:#fff}.grouphead{background:#7f1d1d;color:#fff;border-radius:10px;padding:12px;font-size:21px;font-weight:800;text-align:center}.classtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.classtabs button{flex:1 1 30%;margin:0;background:#fff;color:#7f1d1d;border:2px solid #7f1d1d}.classtabs button.on{background:#facc15;color:#111}.pagenav{display:flex;gap:10px;margin:14px 0}.pagenav button{flex:1;margin:0}</style><script>var PAGE_ORDER=['dashboard','group5','group6','group7','group8','group9','group10','testMaker','weeklyPage','studentsPage','recordsPage','messagesPage','adsPage','settingsPage'];
-var PAGE_NAMES={dashboard:'Dashboard',group5:'Class 5 Group',group6:'Class 6 Group',group7:'Class 7 Group',group8:'Class 8 Group',group9:'Class 9 Group',group10:'Class 10 Group',testMaker:'Test Maker',weeklyPage:'Weekly Test',studentsPage:'Students',recordsPage:'Records',messagesPage:'Messages',adsPage:'Home Ads',settingsPage:'Settings'};
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}.groupbox{border:3px solid #7f1d1d;border-radius:14px;padding:14px;margin:14px 0;background:#fff}.grouphead{background:#7f1d1d;color:#fff;border-radius:10px;padding:12px;font-size:21px;font-weight:800;text-align:center}.classtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.classtabs button{flex:1 1 30%;margin:0;background:#fff;color:#7f1d1d;border:2px solid #7f1d1d}.classtabs button.on{background:#facc15;color:#111}.pagenav{display:flex;gap:10px;margin:14px 0}.pagenav button{flex:1;margin:0}</style><script>var PAGE_ORDER=['dashboard','group5','group6','group7','group8','group9','group10','testMaker','weeklyPage','pactaPage','studentsPage','recordsPage','messagesPage','adsPage','settingsPage'];
+var PAGE_NAMES={dashboard:'Dashboard',group5:'Class 5 Group',group6:'Class 6 Group',group7:'Class 7 Group',group8:'Class 8 Group',group9:'Class 9 Group',group10:'Class 10 Group',testMaker:'Test Maker',weeklyPage:'Weekly Test',pactaPage:'PECTAA Papers',studentsPage:'Students',recordsPage:'Records',messagesPage:'Messages',adsPage:'Home Ads',settingsPage:'Settings'};
 var NAV_STACK=[],NAV_IDX=-1,NAV_RESTORING=false;
 function navUpdateBtns(){var b=document.getElementById('navBackBtn'),f=document.getElementById('navFwdBtn'),a=document.getElementById('navAddr');if(!b)return;b.disabled=NAV_IDX<=0;f.disabled=NAV_IDX>=NAV_STACK.length-1;if(a&&NAV_STACK[NAV_IDX])a.textContent='🔒 online-test-pacta.vercel.app/admin — '+PAGE_NAMES[NAV_STACK[NAV_IDX]]}
 function navPushAdmin(id){if(NAV_RESTORING)return;if(!NAV_STACK.length){NAV_STACK=[id];NAV_IDX=0;try{history.replaceState({navIdx:0},'','#'+id)}catch(e){}navUpdateBtns();return}if(NAV_STACK[NAV_IDX]===id){navUpdateBtns();return}NAV_STACK=NAV_STACK.slice(0,NAV_IDX+1);NAV_STACK.push(id);NAV_IDX++;try{history.pushState({navIdx:NAV_IDX},'','#'+id)}catch(e){}navUpdateBtns()}
@@ -115,6 +115,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <button type="button" data-p="studentsPage" onclick="showPage('studentsPage')">👥 Students</button>
 <button type="button" data-p="testMaker" onclick="showPage('testMaker')">🧪 Test Maker</button>
 <button type="button" data-p="weeklyPage" onclick="showPage('weeklyPage')">🗓️ Weekly Test</button>
+<button type="button" data-p="pactaPage" onclick="showPage('pactaPage')">🏫 PECTAA Papers</button>
 <button type="button" data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
 <button type="button" data-p="messagesPage" onclick="showPage('messagesPage')">✉️ Messages</button>
 <button type="button" data-p="adsPage" onclick="showPage('adsPage')">📢 Home Ads</button>
@@ -126,6 +127,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="tile" onclick="showPage('recordsPage')">📊 Records<br><span id="cRecords">-</span></div>
 <div class="tile" onclick="showPage('weeklyPage')">🗓️ Weekly Tests<br><span id="cWeekly">-</span></div>
 <div class="tile" onclick="showPage('testMaker')">🧪 Test Maker</div>
+<div class="tile" onclick="showPage('pactaPage')">🏫 PECTAA Papers<br><span id="cPacta">-</span></div>
 <div class="tile" onclick="showPage('messagesPage')">✉️ Messages</div>
 <div class="tile" onclick="showPage('adsPage')">📢 Home Ads<br><span id="cAds">-</span></div>
 <div class="tile" onclick="showPage('settingsPage')">⚙️ Settings</div>
@@ -224,6 +226,19 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <h3>Published Weekly Tests by Class Group (stay until Admin deletes)</h3>
 <div id="weeklyList">Loading...</div>
 </section>
+<section class="card page" id="pactaPage"><div class="pagenav" data-for="pactaPage"></div>
+<h2>🏫 PECTAA Papers — Punjab Schools</h2>
+<p>Add a PECTAA pattern practice paper. It will appear on the site in <b>PECTAA Papers</b> for that class. Practice papers on PECTAA pattern — not official PECTAA papers. To write your own questions, use Test Maker for that class/subject/chapter first.</p>
+<label>Paper Title<input id="pactaTitle" placeholder="Example: Class 8 Science PECTAA Paper 1"></label>
+<label>Class<select id="pactaClass" onchange="pactaSubjects()"><option value="8" selected>Class 8</option><option value="5">Class 5</option><option value="6">Class 6</option><option value="7">Class 7</option></select></label>
+<label>Subject<select id="pactaSubject" onchange="pactaChapters()"></select></label>
+<label>Paper Type<select id="pactaType" onchange="pactaChapters()"><option value="full">Full Paper — all chapters, PECTAA pattern</option><option value="chapter">Chapter Paper — one chapter</option></select></label>
+<label>Chapter (only for Chapter Paper)<select id="pactaChapter"></select></label>
+<label>Date<input id="pactaDate" type="date"></label>
+<button class="bigbtn" onclick="addPactaPaper()">➕ Add PECTAA Paper</button>
+<p id="pactaMsg" class="note"></p>
+<h3>Added PECTAA Papers</h3><div id="pactaList">Loading...</div>
+<div class="pagenav" data-for="pactaPage"></div></section>
 <section class="card page" id="testMaker"><h2>🧪 Test Maker — Make Test Step by Step</h2>
 <p><b>Follow the steps in order: 1 → 2 → 3 → 4 → 5 → 6 → 7, then Preview and Publish.</b> One test is for one class, one subject, one chapter.</p>
 
@@ -420,8 +435,28 @@ function adPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new
 let QDATA=null,QOVR={};
 async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
- try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];ADS=[].concat((QOVR.home_ads&&QOVR.home_ads.list)||[],Object.keys(QOVR).filter(k=>k.indexOf('home_ad_')===0).map(k=>QOVR[k]).filter(a=>a&&!a.deleted))}catch(e){}renderWeeklyList();renderAds();qSubjects();
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];PACTA=(QOVR.pacta_papers&&QOVR.pacta_papers.list)||[];ADS=[].concat((QOVR.home_ads&&QOVR.home_ads.list)||[],Object.keys(QOVR).filter(k=>k.indexOf('home_ad_')===0).map(k=>QOVR[k]).filter(a=>a&&!a.deleted))}catch(e){}renderWeeklyList();renderAds();qSubjects();pactaSubjects();renderPactaList();
 }
+
+let PACTA=[];
+function pactaSubjects(){if(!QDATA||!QDATA[el('pactaClass').value])return;el('pactaSubject').innerHTML=Object.keys(QDATA[el('pactaClass').value]).map(s=>`<option>${s}</option>`).join('');pactaChapters()}
+function pactaChapters(){let cls=el('pactaClass').value,sub=el('pactaSubject').value;if(!QDATA||!QDATA[cls]||!QDATA[cls][sub])return;
+ el('pactaChapter').innerHTML=QDATA[cls][sub].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');
+ el('pactaChapter').disabled=el('pactaType').value==='full'}
+function renderPactaList(){let d=el('pactaList');if(el('cPacta'))el('cPacta').textContent=PACTA.length;if(!d)return;
+ d.innerHTML=PACTA.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Type</th><th>Date</th><th></th></tr>'+PACTA.map(x=>`<tr><td>${esc(x.title)}</td><td>${x.cls}</td><td>${esc(x.subject)}</td><td>${x.full?'Full Paper':'Chapter '+(+x.chapterIdx+1)}</td><td>${esc(x.date||'')}</td><td><button class="del" onclick="delPactaPaper(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No PECTAA paper added yet. Add first paper above.</p>'}
+async function savePactaList(msg){if(!TOKEN){el('pactaMsg').textContent='Login first, then add paper.';return false}
+ try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'pacta_papers',value:{list:PACTA}})});
+  let j={};try{j=await r.json()}catch(e){}
+  el('pactaMsg').textContent=r.ok?msg:('Save failed: '+(j.error||r.status));renderPactaList();return r.ok}
+ catch(e){el('pactaMsg').textContent='Save failed. Check internet.';return false}}
+async function addPactaPaper(){let title=el('pactaTitle').value.trim();
+ if(!title){el('pactaMsg').textContent='Write paper title first.';el('pactaTitle').focus();return}
+ let full=el('pactaType').value==='full';
+ PACTA.unshift({id:Date.now(),title:title,cls:el('pactaClass').value,subject:el('pactaSubject').value,full:full,chapterIdx:full?-1:+el('pactaChapter').value,date:el('pactaDate').value,variant:1});
+ if(await savePactaList('✔ PECTAA paper added. Students will see it in PECTAA Papers.'))el('pactaTitle').value=''}
+async function delPactaPaper(id){if(!confirm('Delete this PECTAA paper?'))return;PACTA=PACTA.filter(x=>String(x.id)!==String(id));await savePactaList('PECTAA paper deleted.')}
+
 function qSubjects(){if(!QDATA||!QDATA[el('qClass').value])return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
 function qChapters(){if(!QDATA||!QDATA[el('qClass').value]||!QDATA[el('qClass').value][el('qSubject').value])return;let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}
 function qKey(){return el('qClass').value+'|'+el('qSubject').value+'|'+el('qChapter').value}

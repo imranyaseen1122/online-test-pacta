@@ -91,6 +91,11 @@ html,body{overflow-x:hidden}img{max-width:100%}
  table{font-size:16px}td,th{padding:11px}
 }
 @media(min-width:1600px){.vhead,.crumb,.vfootin,main{max-width:1560px!important}}
+</style><style id="admin-menu-all-visible">
+#adminNav{display:grid!important;grid-template-columns:repeat(3,1fr);gap:6px;overflow:visible!important;flex-wrap:wrap}
+#adminNav button{white-space:normal!important;flex:none!important;font-size:13px!important;padding:9px 4px!important;line-height:1.25;min-height:44px}
+#adminNav button[data-p="adsPage"]{background:#facc15!important;color:#111!important;font-weight:900;border:2px solid #fff}
+@media(min-width:900px){#adminNav{grid-template-columns:repeat(8,1fr)}#adminNav button{font-size:14px!important}}
 </style><style id="mobile-banner-fix">@media(max-width:760px){.vhead{flex-direction:column!important;align-items:stretch!important;gap:10px}.logo{justify-content:flex-start}.promo{flex:none!important;width:100%!important;min-width:0!important;box-sizing:border-box;font-size:18px!important;line-height:1.35;padding:14px 16px!important;text-align:left;overflow-wrap:break-word}.promo span{flex:0 0 auto}}</style></head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app/admin — Admin Login</div></div><div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!<span>Free Test</span></div></div>
 <nav class="vnav"><a href="#" href="index.html">Home ▾</a><a href="index.html">Class Groups ▾</a><a href="index.html">Weekly Test ▾</a><a href="#" href="index.html">Records ▾</a><a href="#" href="index.html">Login</a><a class="adminpill" href="admin.html">Admin</a></nav>
@@ -106,6 +111,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="hide" id="dash">
 <nav id="adminNav">
 <button type="button" data-p="dashboard" onclick="showPage('dashboard')">🏠 Dashboard</button>
+<button type="button" data-p="adsPage" onclick="showPage('adsPage')">📢 Home Ads</button>
 <button type="button" data-p="group5" onclick="showPage('group5')">👥 Class 5 Group</button>
 <button type="button" data-p="group6" onclick="showPage('group6')">👥 Class 6 Group</button>
 <button type="button" data-p="group7" onclick="showPage('group7')">👥 Class 7 Group</button>
@@ -119,11 +125,11 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <button type="button" data-p="termPage" onclick="showPage('termPage')">📅 Term Papers</button>
 <button type="button" data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
 <button type="button" data-p="messagesPage" onclick="showPage('messagesPage')">✉️ Messages</button>
-<button type="button" data-p="adsPage" onclick="showPage('adsPage')">📢 Home Ads</button>
 <button type="button" data-p="settingsPage" onclick="showPage('settingsPage')">⚙️ Settings</button>
 </nav>
 <section class="card page" id="dashboard"><h2>🏠 Dashboard</h2>
 <div class="grid">
+<div class="tile" onclick="showPage('adsPage')">📢 Home Ads<br><span id="cAds">-</span></div>
 <div class="tile" onclick="showPage('studentsPage')">👥 Students<br><span id="cStudents">-</span></div>
 <div class="tile" onclick="showPage('recordsPage')">📊 Records<br><span id="cRecords">-</span></div>
 <div class="tile" onclick="showPage('weeklyPage')">🗓️ Weekly Tests<br><span id="cWeekly">-</span></div>
@@ -131,7 +137,6 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="tile" onclick="showPage('pactaPage')">🏫 PECTAA Papers<br><span id="cPacta">-</span></div>
 <div class="tile" onclick="showPage('termPage')">📅 Term Papers<br><span id="cTerm">-</span></div>
 <div class="tile" onclick="showPage('messagesPage')">✉️ Messages</div>
-<div class="tile" onclick="showPage('adsPage')">📢 Home Ads<br><span id="cAds">-</span></div>
 <div class="tile" onclick="showPage('settingsPage')">⚙️ Settings</div>
 </div><p>Tap a box to open that page. Only one page opens at a time.</p><h3>👥 Class Groups — Every Class Separate Group</h3><div class="grid" id="classGroups"></div></section>
 <section class="card page" id="group5"><div class="pagenav" data-for="group5"></div>
@@ -564,7 +569,7 @@ function qCollect(){let c=qCurrent();
 let WEEKLY=[];
 let WEEKLYCLS='8';
 function renderClassGroups(){let d=el('classGroups');if(!d)return;let st=window.ALLSTUDENTS||[],rc=window.ALLRECORDS||[];
- d.innerHTML=[1,2,3,4,5,6,7,8,9,10].map(c=>`<div class="tile" onclick="openClassGroup(${c})">👥 Class ${c} Group<br><small>Students: ${st.filter(x=>String(x.class)===String(c)).length} | Records: ${rc.filter(x=>String(x.class)===String(c)).length} | Weekly: ${WEEKLY.filter(x=>String(x.cls)===String(c)).length}</small></div>`).join('')}
+ d.innerHTML=[5,6,7,8,9,10].map(c=>`<div class="tile" onclick="openClassGroup(${c})">👥 Class ${c} Group<br><small>Students: ${st.filter(x=>String(x.class)===String(c)).length} | Records: ${rc.filter(x=>String(x.class)===String(c)).length} | Weekly: ${WEEKLY.filter(x=>String(x.cls)===String(c)).length}</small></div>`).join('')}
 function openClassGroup(c){showPage('group'+c);renderGroupPages()}
 function showWeeklyClass(c){WEEKLYCLS=String(c);renderWeeklyList()}
 function prepareWeekly(c){el('qClass').value=String(c);qSubjects();el('weeklyTitle').value='Class '+c+' Weekly Test';el('weeklyTitle2').value='Class '+c+' Weekly Test';showPage('testMaker');el('qMsg').textContent='🗓️ Class '+c+' Group weekly test: choose Subject and Chapter, write questions, then Publish Weekly Test.'}

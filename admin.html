@@ -298,7 +298,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <section class="card page" id="recordsPage"><h2>Test Records / Results — by Class Group</h2><div id="records"></div></section>
 <section class="card page" id="adsPage"><div class="pagenav" data-for="adsPage"></div>
 <h2>📢 Home Ads — Full Marks Students</h2>
-<p>When a student passes with <b>full marks</b>, he comes in the list below automatically. Tap <b>📢 Put Ad on Home</b> and his ad (name, picture, class, test, marks) will run on the home page. You can edit, ON/OFF or delete any ad.</p>
+<p>When a student passes with <b>full marks</b>, he comes in the list below automatically. Tap <b>📢 Put Ad on Home</b> and his ad (name, picture, class, test, marks) will run in the below section of the home page. Put as many ads as you want — no limit. You can edit, ON/OFF or delete any ad.</p>
 <h3>🏆 Full Marks Students (automatic list)</h3><div id="adCandidates">Loading...</div>
 <h3>➕ Add / Edit Home Ad</h3>
 <input type="hidden" id="adId"><input type="hidden" id="adRecordId">
@@ -391,20 +391,18 @@ function renderAds(){
  if(el('adsList'))el('adsList').innerHTML=ADS.length?ADS.map((a,i)=>'<div class="qcard">'+(a.picture?'<img src="'+a.picture+'" style="width:54px;height:54px;border-radius:50%;object-fit:cover;vertical-align:middle"> ':'🏆 ')+'<b>'+adEsc(a.name)+'</b> — Class '+adEsc(a.cls)+' — '+adEsc(a.test)+' — <b>Marks '+adEsc(a.marks)+'</b> — '+(a.on?'<span class="note">ON ✔ showing on home</span>':'<span style="color:#dc2626;font-weight:700">OFF — not showing</span>')+(a.text?'<br>'+adEsc(a.text):'')+'<br><button class="alt" onclick="editAd('+i+')">✏️ Edit</button><button onclick="toggleAd('+i+')">'+(a.on?'⏸ Turn OFF':'▶ Turn ON')+'</button><button class="del" onclick="delAd('+i+')">🗑 Delete</button></div>').join('')
   :'<p>No home ad yet. Tap Put Ad on Home above, or add an ad with the form.</p>';
 }
-async function saveAdsList(msg){
+async function saveOneAd(a,msg){
  if(!TOKEN){el('adMsg').textContent='Login first, then save ad.';return false}
- let value={list:ADS};
- if(JSON.stringify(value).length>95000){el('adMsg').textContent='Ads are too big (pictures). Delete an old ad first.';return false}
- try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'home_ads',value:value})});
+ try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'home_ad_'+a.id,value:a})});
  let j={};try{j=await r.json()}catch(e){}
  el('adMsg').textContent=r.ok?(msg||'✔ Ad saved. It is on the home page.'):('Save failed: '+(j.error||r.status));
- if(r.ok){QOVR.home_ads=value;renderAds()}return r.ok}catch(e){el('adMsg').textContent='Save failed. Check internet.';return false}
+ if(r.ok){QOVR['home_ad_'+a.id]=a;renderAds()}return r.ok}catch(e){el('adMsg').textContent='Save failed. Check internet.';return false}
 }
 async function putAd(recordId){
  let x=fullMarksRecords().find(r=>String(r.id)===String(recordId));if(!x)return;
  let st=(window.ALLSTUDENTS||[]).find(s=>String(s.id)===String(x.student_id));
  ADS.unshift({id:Date.now(),record_id:x.id,name:x.name||(st&&st.name)||'',cls:String(x.class||(st&&st.class)||''),test:((x.subject||'')+(x.chapter?' — '+x.chapter:'')),marks:x.score+'/'+x.total,picture:(st&&st.picture)||'',text:'Full Marks! Congratulations!',on:true});
- if(await saveAdsList('✔ Ad is now running on the home page.'))showPage('adsPage');
+ if(await saveOneAd(ADS[0],'✔ Ad is now running on the home page (below section).'))showPage('adsPage');
 }
 function clearAdForm(){el('adId').value='';el('adRecordId').value='';el('adName').value='';el('adTest').value='';el('adMarks').value='';el('adText').value='';el('adOn').checked=true;ADPIC='';el('adPicPrev').innerHTML='';el('adPicFile').value=''}
 function editAd(i){let a=ADS[i];if(!a)return;el('adId').value=a.id;el('adRecordId').value=a.record_id||'';el('adName').value=a.name||'';el('adClass').value=a.cls||'8';el('adTest').value=a.test||'';el('adMarks').value=a.marks||'';el('adText').value=a.text||'';el('adOn').checked=!!a.on;ADPIC=a.picture||'';el('adPicPrev').innerHTML=ADPIC?'<img src="'+ADPIC+'" style="width:90px;height:90px;border-radius:50%;object-fit:cover"> <button class="del" onclick="ADPIC=\'\';el(\'adPicPrev\').innerHTML=\'\'">Remove Picture</button>':'';
@@ -413,16 +411,16 @@ async function saveAd(){
  let name=el('adName').value.trim();if(!name){el('adMsg').textContent='Write student name first.';el('adName').focus();return}
  let a={id:el('adId').value?+el('adId').value:Date.now(),record_id:el('adRecordId').value?+el('adRecordId').value:null,name:name,cls:el('adClass').value,test:el('adTest').value.trim(),marks:el('adMarks').value.trim(),text:el('adText').value.trim(),picture:ADPIC,on:el('adOn').checked};
  let i=ADS.findIndex(x=>String(x.id)===String(a.id));if(i>=0)ADS[i]=a;else ADS.unshift(a);
- if(await saveAdsList(a.on?'✔ Ad saved and ON — showing on home page.':'✔ Ad saved (OFF — not showing on home).'))clearAdForm();
+ if(await saveOneAd(a,a.on?'✔ Ad saved and ON — showing on home page (below section).':'✔ Ad saved (OFF — not showing on home).'))clearAdForm();
 }
-async function toggleAd(i){ADS[i].on=!ADS[i].on;await saveAdsList(ADS[i].on?'✔ Ad ON — showing on home page.':'Ad OFF — hidden from home page.')}
-async function delAd(i){if(!confirm('Delete this home ad?'))return;ADS.splice(i,1);await saveAdsList('Ad deleted.')}
-function adPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,320/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);ADPIC=c.toDataURL('image/jpeg',0.72);el('adPicPrev').innerHTML='<img src="'+ADPIC+'" style="width:90px;height:90px;border-radius:50%;object-fit:cover">';URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f)}
+async function toggleAd(i){ADS[i].on=!ADS[i].on;await saveOneAd(ADS[i],ADS[i].on?'✔ Ad ON — showing on home page.':'Ad OFF — hidden from home page.')}
+async function delAd(i){if(!confirm('Delete this home ad?'))return;let a=ADS.splice(i,1)[0];a.deleted=true;a.on=false;await saveOneAd(a,'Ad deleted.');renderAds()}
+function adPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image();img.onload=function(){let c=document.createElement('canvas');let sc=Math.min(1,240/Math.max(img.width,img.height));c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext('2d').drawImage(img,0,0,c.width,c.height);ADPIC=c.toDataURL('image/jpeg',0.65);el('adPicPrev').innerHTML='<img src="'+ADPIC+'" style="width:90px;height:90px;border-radius:50%;object-fit:cover">';URL.revokeObjectURL(img.src)};img.src=URL.createObjectURL(f)}
 
 let QDATA=null,QOVR={};
 async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
- try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];ADS=(QOVR.home_ads&&QOVR.home_ads.list)||[]}catch(e){}renderWeeklyList();renderAds();qSubjects();
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];ADS=[].concat((QOVR.home_ads&&QOVR.home_ads.list)||[],Object.keys(QOVR).filter(k=>k.indexOf('home_ad_')===0).map(k=>QOVR[k]).filter(a=>a&&!a.deleted))}catch(e){}renderWeeklyList();renderAds();qSubjects();
 }
 function qSubjects(){if(!QDATA||!QDATA[el('qClass').value])return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
 function qChapters(){if(!QDATA||!QDATA[el('qClass').value]||!QDATA[el('qClass').value][el('qSubject').value])return;let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}

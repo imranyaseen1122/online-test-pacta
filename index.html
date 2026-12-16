@@ -127,7 +127,6 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="crumb homeOnly">Home › Online test PACTA › Chapter-wise Test</div>
 <div class="hero homeOnly"><div class="heroleft"><div class="thumb">📝<br>ONLINE<br>TEST<br>PACTA</div><div><h2>Online Test PACTA — Classes 5 to 10</h2><div class="stars">★★★★★</div><p><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p>Class 8: Science, Maths, Urdu, English. Other classes: all books. Weekly test every Thursday.</p></div></div>
 <div class="leader"><h3>🏆 Leaderboard:</h3><table><tr><th>#</th><th>User</th><th>Score</th><th>Time</th></tr><tbody id="leaderBody"><tr><td colspan="4">No test taken yet — be the first!</td></tr></tbody></table></div></div>
-<div id="homeAds" class="homeads homeOnly" style="display:none"></div>
 <header style="display:none"><h1 id="hTitle"></h1><p id="hSub"></p></header>
 <main>
 <section id="home" class="card"><p class="big" id="chooseClass"></p><div id="classes"></div><p class="big" id="chooseSubject"></p><div id="subjects"></div>
@@ -195,6 +194,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="ocol"><h4>📚 Chapter Test</h4><button class="t1" onclick="back();document.getElementById('home').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🗓️ Weekly Test</h4><button class="t2" onclick="showWeeklyPage()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🏆 My Record</h4><button class="t3" onclick="showRecords()">✔ View Record</button><button class="view" onclick="showLoginPage()">⚡ Login</button></div></div>
+<div id="homeAds" class="homeads homeOnly" style="display:none"></div>
 <footer class="vfoot homeOnly"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false">Class Groups</a><a href="#" onclick="showWeeklyPage();return false">Weekly Test</a><a href="#" id="footLogin" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p>Online test PACTA — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
 <script>
 (function(){try{let r=JSON.parse(localStorage.getItem('records')||'[]');if(r.length){r.sort((a,b)=>((b.score||0)/(b.total||1))-((a.score||0)/(a.total||1)));document.getElementById('leaderBody').innerHTML=r.slice(0,5).map((x,i)=>'<tr><td>'+['🥇','🥈','🥉','4','5'][i]+'</td><td>'+String(x.name||'Student').replace(/</g,'&lt;')+'</td><td>'+(x.score??'')+'/'+(x.total??'')+'</td><td>'+String(x.date||'').slice(0,10)+'</td></tr>').join('')}}catch(e){}})();
@@ -304,7 +304,7 @@ function showAd(i){let slides=document.querySelectorAll('#homeAds .adslide');if(
 
 fetch('data.json?v=20261217j',{cache:'no-store'}).then(r=>r.json()).then(async d=>{DATA=d;
 try{let j=await (await fetch('https://ronaq-deals.vercel.app/api/test-questions')).json();
-renderHomeAds((j.overrides&&j.overrides.home_ads&&j.overrides.home_ads.list)||[]);Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'||k==='home_ads')return;if(k==='weekly_list'){WEEKLY=(j.overrides[k]&&j.overrides[k].list)||[];return}let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
+renderHomeAds([].concat((j.overrides&&j.overrides.home_ads&&j.overrides.home_ads.list)||[],Object.keys(j.overrides||{}).filter(k=>k.indexOf('home_ad_')===0).map(k=>j.overrides[k]).filter(a=>a&&!a.deleted)));Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'||k==='home_ads'||k.indexOf('home_ad_')===0)return;if(k==='weekly_list'){WEEKLY=(j.overrides[k]&&j.overrides[k].list)||[];return}let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
 applyLang()});
 function setClass(c){selClass=String(c);renderClasses()}
 function openGroup(c){selClass=String(c);renderClasses();hideAll();let g=el('groupPage');g.classList.remove('hide');

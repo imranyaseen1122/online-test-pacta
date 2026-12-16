@@ -33,9 +33,34 @@ input,select,textarea{border:2px solid #cbd8ee!important;border-radius:12px!impo
 footer.sitefoot{background:var(--navy);color:#fff;text-align:center;padding:28px 16px;margin-top:34px}footer.sitefoot b{font-size:20px}
 .thumbnavy{background:var(--navy);color:#fff;border-radius:14px;padding:18px;text-align:center;font-weight:900}
 </style>
-</head>
+<style id="video-layout">
+body{background:#fff}
+.vhead{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:14px 18px;background:#fff;max-width:1180px;margin:auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;color:#0b2a5b;font-size:24px}.dots{display:grid;grid-template-columns:1fr 1fr;gap:3px}.dots i{width:16px;height:16px;border-radius:50%;display:block}
+.promo{flex:1;min-width:260px;background:linear-gradient(90deg,#ff7a1a,#e63946);color:#fff;border-radius:14px;padding:16px 20px;font-weight:900;font-size:20px;display:flex;justify-content:space-between;gap:12px;align-items:center}.promo span{background:#fff;color:#e63946;border-radius:8px;padding:7px 12px;font-size:14px}
+.vnav{background:#0b2a5b;color:#fff;display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;position:sticky;top:0;z-index:90}.vnav a{color:#fff;text-decoration:none;font-weight:800;padding:9px 13px;border-radius:9px}.vnav a:hover{background:#ffffff2a}.vnav .adminpill{background:#e63946;margin-left:auto}
+.crumb{max-width:1180px;margin:10px auto 0;padding:0 18px;color:#778;font-size:14px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;max-width:1180px;margin:14px auto;padding:0 18px}
+.heroleft{display:flex;gap:18px}.thumb{background:#0b2a5b;color:#fff;border-radius:16px;min-width:170px;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;text-align:center;padding:16px;font-size:22px}
+.heroleft h2{font-size:clamp(26px,4vw,42px);margin:4px 0;color:#122}.stars{color:#f59e0b;font-size:22px;letter-spacing:2px}
+.leader h3{margin:0 0 8px}.leader table{width:100%}
+.rings{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;margin:16px 0;text-align:center}
+.ring{width:130px;height:130px;border:10px solid #16a34a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;color:#14532d;background:#fff}
+.ring.big{width:180px;height:180px;background:#dcfce7;font-size:44px}.ring small{font-size:13px}
+.akgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.akgrid .detail{margin:0}
+.qnum{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#16a34a;color:#fff;align-items:center;justify-content:center;font-weight:900;margin-right:8px}
+.other{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1180px;margin:22px auto;padding:0 18px}.other h3{grid-column:1/-1}
+.ocol button{width:100%;margin:5px 0}.ocol .t1{background:#0fb5ba}.ocol .t2{background:#facc15;color:#122}.ocol .t3{background:#ff4f9a}.ocol .view{background:#0b2a5b}
+.vfoot{background:#0b2a5b;color:#fff;margin-top:36px;padding:34px 18px}.vfootin{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 2fr;gap:26px}.vfoot a{color:#fff;display:block;margin:8px 0;text-decoration:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.heroleft{flex-direction:column}.akgrid{grid-template-columns:1fr}.other{grid-template-columns:1fr}.vfootin{grid-template-columns:1fr}}
+</style></head>
 <body><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
-<header><h1 id="hTitle"></h1><p id="hSub"></p></header>
+<div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!<span>Free Test</span></div></div>
+<nav class="vnav"><a href="#" onclick="back();return false">Home ▾</a><a href="#home">Class Groups ▾</a><a href="#weekly">Weekly Test ▾</a><a href="#" onclick="showRecords();return false">Records ▾</a><a href="#" onclick="showLoginPage();return false">Login</a><a class="adminpill" href="admin.html">Admin</a></nav>
+<div class="crumb">Home › Online test PACTA › Chapter-wise Test</div>
+<div class="hero"><div class="heroleft"><div class="thumb">📝<br>ONLINE<br>TEST<br>PACTA</div><div><h2>Online Test PACTA — Classes 5 to 10</h2><div class="stars">★★★★★</div><p><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p>Class 8: Science, Maths, Urdu, English. Other classes: all books. Weekly test every Thursday.</p></div></div>
+<div class="leader"><h3>🏆 Leaderboard:</h3><table><tr><th>#</th><th>User</th><th>Score</th><th>Time</th></tr><tbody id="leaderBody"><tr><td colspan="4">No test taken yet — be the first!</td></tr></tbody></table></div></div>
+<header style="display:none"><h1 id="hTitle"></h1><p id="hSub"></p></header>
 <main>
 <section id="home" class="card"><p class="big" id="chooseClass"></p><div id="classes"></div><p class="big" id="chooseSubject"></p><div id="subjects"></div>
 <div id="weekly"></div>
@@ -79,7 +104,15 @@ footer.sitefoot{background:var(--navy);color:#fff;text-align:center;padding:28px
 <section id="paper" class="card sheet hide"></section>
 <section id="result" class="card hide"></section>
 <section id="records" class="card hide"></section>
-</main>
+</main><div class="other"><h3>Other tests in this site:</h3>
+<div class="ocol"><h4>📚 Chapter Test</h4><button class="t1" onclick="back();document.getElementById('home').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
+<div class="ocol"><h4>🗓️ Weekly Test</h4><button class="t2" onclick="back();document.getElementById('weekly').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
+<div class="ocol"><h4>🏆 My Record</h4><button class="t3" onclick="showRecords()">✔ View Record</button><button class="view" onclick="showLoginPage()">⚡ Login</button></div></div>
+<footer class="vfoot"><div class="vfootin"><div><a href="#" onclick="back();return false">Contact Us</a><a href="#home">Class Groups</a><a href="#weekly">Weekly Test</a><a href="admin.html">Admin</a><a href="#" onclick="showLoginPage();return false">Login</a></div><div><b>About us</b><p>Online test PACTA — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
+<script>
+(function(){try{let r=JSON.parse(localStorage.getItem('records')||'[]');if(r.length){r.sort((a,b)=>((b.score||0)/(b.total||1))-((a.score||0)/(a.total||1)));document.getElementById('leaderBody').innerHTML=r.slice(0,5).map((x,i)=>'<tr><td>'+['🥇','🥈','🥉','4','5'][i]+'</td><td>'+String(x.name||'Student').replace(/</g,'&lt;')+'</td><td>'+(x.score??'')+'/'+(x.total??'')+'</td><td>'+String(x.date||'').slice(0,10)+'</td></tr>').join('')}}catch(e){}})();
+</script>
+
 <script>
 let DATA={},subject='',current=null,selClass='8',lang='en',paperLangSel=localStorage.getItem('paperLang')||'en',langExplicit=false,weeklyMode=false,selWeek=null,WEEKLY=[],weeklyEntry=null;
 const el=id=>document.getElementById(id);
@@ -276,14 +309,15 @@ function submitPaper(){if(!current)return;if(current._submitted){hideAll();el('r
 let pl=paperLang(),T=k=>UI[pl][k],score=0;
 let details=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let chosen=sel?+sel.value:-1;let ok=chosen===m.a;if(ok)score++;
 let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('correct'):T('wrong'));
-return `<div class="detail ${cls}"><p class="badge">Q${i+1}. ${badge}</p><p class="big">${trQ(m.q,m)}</p><p><b>${T('yourAnswer')}:</b> ${chosen<0?T('notAnswered'):'ABCD'[chosen]+'. '+trO(m.o[chosen],m,chosen)}</p>${ok?'':`<p><b>${T('correctAnswer')}:</b> ${'ABCD'[m.a]}. ${trO(m.o[m.a],m,m.a)}</p>`}</div>`}).join('');
+return `<div class="detail ${cls}"><p class="badge"><span class="qnum">${i+1}</span> ${badge}</p><p class="big">${trQ(m.q,m)}</p><p><b>${T('yourAnswer')}:</b> ${chosen<0?T('notAnswered'):'ABCD'[chosen]+'. '+trO(m.o[chosen],m,chosen)}</p>${ok?'':`<p><b>${T('correctAnswer')}:</b> ${'ABCD'[m.a]}. ${trO(m.o[m.a],m,m.a)}</p>`}</div>`}).join('');
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?v.replace(/</g,'&lt;'):T('blank')}</p></div>`}).join('');
 let now=new Date();let late=(weeklyMode&&current._weekDate&&current._weekDate<now.toISOString().slice(0,10))?t('late'):t('onTime');
 let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,lang:pl,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})}).then(r=>r.json()).then(j=>{let n=document.getElementById('emailNote');if(n)n.textContent=j.email_queued?'📧 Your result will be emailed to your account email.':'📧 Login with your account so your result can be emailed to you.'}).catch(()=>{})}catch(e){}
 hideAll();let r=el('result');r.classList.remove('hide');r.dir=pl==='ur'?'rtl':'ltr';
 let pct=current.mcqs.length?Math.round(score*100/current.mcqs.length):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
-r.innerHTML=`<h2 style="text-align:center">${T('result')}</h2><div class="scorebox">${successMsg}<br>${T('obtained')} (Part-A): ${score} / ${current.mcqs.length} (${pct}%)</div><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p>${details}<h3>${T('writtenAnswers')}</h3>${writtenAns}<button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
+let correctCount=score;
+r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p><div class="rings"><div class="ring"><small>Correct Answers</small>${correctCount}</div><div class="ring big">${score}<small>${T('obtained')} / ${current.mcqs.length} (${pct}%)</small></div><div class="ring"><small>Total Questions</small>${current.mcqs.length}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
 window.scrollTo(0,0)}
 function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
 r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?[5,6,7,8,9,10].map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}

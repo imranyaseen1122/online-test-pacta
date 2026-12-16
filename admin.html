@@ -35,8 +35,31 @@ input,select,textarea{border:2px solid #cbd8ee!important;border-radius:12px!impo
 footer.sitefoot{background:var(--navy);color:#fff;text-align:center;padding:28px 16px;margin-top:34px}footer.sitefoot b{font-size:20px}
 .thumbnavy{background:var(--navy);color:#fff;border-radius:14px;padding:18px;text-align:center;font-weight:900}
 </style>
-</head>
-<body><header><h1>🔐 Online test PACTA Admin</h1><p>Full control — students, records, weekly test, reminders</p></header>
+<style id="video-layout">
+body{background:#fff}
+.vhead{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:14px 18px;background:#fff;max-width:1180px;margin:auto;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;color:#0b2a5b;font-size:24px}.dots{display:grid;grid-template-columns:1fr 1fr;gap:3px}.dots i{width:16px;height:16px;border-radius:50%;display:block}
+.promo{flex:1;min-width:260px;background:linear-gradient(90deg,#ff7a1a,#e63946);color:#fff;border-radius:14px;padding:16px 20px;font-weight:900;font-size:20px;display:flex;justify-content:space-between;gap:12px;align-items:center}.promo span{background:#fff;color:#e63946;border-radius:8px;padding:7px 12px;font-size:14px}
+.vnav{background:#0b2a5b;color:#fff;display:flex;gap:6px;flex-wrap:wrap;padding:10px 16px;position:sticky;top:0;z-index:90}.vnav a{color:#fff;text-decoration:none;font-weight:800;padding:9px 13px;border-radius:9px}.vnav a:hover{background:#ffffff2a}.vnav .adminpill{background:#e63946;margin-left:auto}
+.crumb{max-width:1180px;margin:10px auto 0;padding:0 18px;color:#778;font-size:14px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;max-width:1180px;margin:14px auto;padding:0 18px}
+.heroleft{display:flex;gap:18px}.thumb{background:#0b2a5b;color:#fff;border-radius:16px;min-width:170px;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;text-align:center;padding:16px;font-size:22px}
+.heroleft h2{font-size:clamp(26px,4vw,42px);margin:4px 0;color:#122}.stars{color:#f59e0b;font-size:22px;letter-spacing:2px}
+.leader h3{margin:0 0 8px}.leader table{width:100%}
+.rings{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;margin:16px 0;text-align:center}
+.ring{width:130px;height:130px;border:10px solid #16a34a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;color:#14532d;background:#fff}
+.ring.big{width:180px;height:180px;background:#dcfce7;font-size:44px}.ring small{font-size:13px}
+.akgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.akgrid .detail{margin:0}
+.qnum{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#16a34a;color:#fff;align-items:center;justify-content:center;font-weight:900;margin-right:8px}
+.other{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1180px;margin:22px auto;padding:0 18px}.other h3{grid-column:1/-1}
+.ocol button{width:100%;margin:5px 0}.ocol .t1{background:#0fb5ba}.ocol .t2{background:#facc15;color:#122}.ocol .t3{background:#ff4f9a}.ocol .view{background:#0b2a5b}
+.vfoot{background:#0b2a5b;color:#fff;margin-top:36px;padding:34px 18px}.vfootin{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 2fr;gap:26px}.vfoot a{color:#fff;display:block;margin:8px 0;text-decoration:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.heroleft{flex-direction:column}.akgrid{grid-template-columns:1fr}.other{grid-template-columns:1fr}.vfootin{grid-template-columns:1fr}}
+</style></head>
+<body><div class="vhead"><div class="logo"><span class="dots"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span>Online test PACTA</div><div class="promo">Chapter-wise tests — Classes 5 to 10, boost your score!<span>Free Test</span></div></div>
+<nav class="vnav"><a href="#" href="index.html">Home ▾</a><a href="index.html">Class Groups ▾</a><a href="index.html">Weekly Test ▾</a><a href="#" href="index.html">Records ▾</a><a href="#" href="index.html">Login</a><a class="adminpill" href="admin.html">Admin</a></nav>
+<div class="crumb">Home › Online test PACTA › Chapter-wise Test</div>
+<header><h1>🔐 Online test PACTA Admin</h1><p>Full control — students, records, weekly test, reminders</p></header>
 <main>
 <section class="card" id="loginCard"><h2>Admin Login</h2>
 <p>Only the owner email can open this admin. First time: write owner email and choose your own admin password (8+ characters). It will be set.</p>
@@ -405,4 +428,5 @@ async function qWeekly(){
 }
 PAGE_ORDER.forEach(function(id){var sec=el(id);if(!sec||sec.querySelector('.pagenav'))return;var t=document.createElement('div');t.className='pagenav';t.dataset.for=id;sec.insertBefore(t,sec.firstChild);var b=document.createElement('div');b.className='pagenav';b.dataset.for=id;sec.appendChild(b)});
 el('aPass').addEventListener('keydown',e=>{if(e.key==='Enter')adminLogin()});el('aEmail').addEventListener('keydown',e=>{if(e.key==='Enter')adminLogin()});if(TOKEN)showDash();qInit();
-</script></body></html>
+</script><footer class="vfoot"><div class="vfootin"><div><a href="index.html">Contact Us</a><a href="index.html">Class Groups</a><a href="index.html">Weekly Test</a><a href="admin.html">Admin</a><a href="index.html">Login</a></div><div><b>About us</b><p>Online test PACTA — chapter-wise tests for Classes 5 to 10.</p><b>Our mission</b><p>Every student can practice every chapter, see marks at once, and improve every week.</p></div></div></footer>
+</body></html>

@@ -153,7 +153,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 </style><link rel="icon" type="image/png" href="logo.png"><link rel="apple-touch-icon" href="logo.png"></head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app — Home</div></div><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
 <div id="announceBar" style="display:none;background:#facc15;color:#122;text-align:center;font-weight:900;padding:12px 16px"></div><div id="maintOverlay" style="display:none;position:fixed;inset:0;z-index:9999;background:#0b2a5b;color:#fff;text-align:center;padding:20vh 24px"><h1 id="maintTitle">🛠️ Website Maintenance</h1><p id="maintText" style="font-size:20px">Website is under maintenance. Please come back later.</p></div><div class="vhead"><div class="logo"><img id="siteLogo" src="logo.png" alt="Pacta test 2027 Logo" style="display:block;width:52px;height:52px;border-radius:12px;object-fit:cover"><span class="dots" id="logoDots" style="display:none"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span><span id="siteNameText">Pacta test 2027</span></div><div class="promo" id="bannerText">Chapter-wise tests — Classes 1 to 10, boost your score!</div></div>
-<nav class="vnav"><a href="#" onclick="back();return false" data-menu="home">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false" data-menu="groups">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false" data-menu="weekly">Weekly Test ▾</a><a href="#" onclick="showPactaPage();return false" data-menu="pectaa">PECTAA Papers ▾</a><a href="#" onclick="showTermPage();return false" data-menu="term">Term Papers ▾</a><a href="#" onclick="showRecords();return false" data-menu="records">Records ▾</a><a href="#" onclick="showCardPage('card');return false">🪪 ID Card</a><a href="#" onclick="showCardPage('att');return false">✔ Attendance</a><a href="#" onclick="showCardPage('perf');return false">📈 Performance</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><a href="#" id="navUser" style="display:none" onclick="showProfilePage();return false" title="My Profile"></a><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
+<nav class="vnav"><a href="#" onclick="back();return false" data-menu="home">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false" data-menu="groups">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false" data-menu="weekly">Weekly Test ▾</a><a href="#" onclick="showPactaPage();return false" data-menu="pectaa">PECTAA Papers ▾</a><a href="#" onclick="showTermPage();return false" data-menu="term">Term Papers ▾</a><a href="#" onclick="showRecords();return false" data-menu="records">Records ▾</a><a href="#" onclick="showCardPage('card');return false">🪪 ID Card</a><a href="#" onclick="showCardPage('att');return false">✔ Attendance</a><a href="#" onclick="showCardPage('perf');return false">📈 Performance</a><a href="#" id="navBell" style="display:none;position:relative" onclick="showInboxPage();return false" title="Messages">🔔<span id="bellBadge" style="display:none;background:#e63946;color:#fff;border-radius:999px;padding:1px 7px;font-size:13px;font-weight:900;margin-left:2px">0</span></a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><a href="#" id="navUser" style="display:none" onclick="showProfilePage();return false" title="My Profile"></a><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
 <div class="searchbar"><div class="searchin"><input id="searchInput" type="search" aria-label="Search" placeholder="Search" onkeydown="if(event.key==='Enter')doSearch()"><button type="button" onclick="doSearch()">🔍 Search</button></div></div>
 <div class="crumb homeOnly">Home › <span class="siteNameCrumb">Pacta test 2027</span> › Chapter-wise Test</div>
 <div class="hero homeOnly"><div class="heroleft"><div class="thumb" id="heroThumb"><img id="heroPic" alt="Hero picture" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:16px"><span id="heroThumbText">📝<br>PACTA<br>TEST<br>2027</span></div><div><h2 id="heroTitle"><span class="siteNameCrumb">Pacta test 2027</span> — Classes 1 to 10</h2><div class="stars">★★★★★</div><p id="heroText"><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p id="heroText2">1st, 2nd and 3rd Term papers for Classes 1 to 8. Class 8: Science, Maths, Urdu, English. Other classes: all books.</p></div></div>
@@ -229,6 +229,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <section id="result" class="card hide"></section>
 <section id="records" class="card hide"></section>
 <section id="cardPage" class="card hide"><div id="cardBody"></div><div class="navrow noprint"><button class="backb" onclick="back()">⬅ Back: Home</button><button class="next" onclick="showRecords()">Next: Records ➡</button></div></section>
+<section id="inboxPage" class="card hide"><div id="inboxBody"></div><div class="navrow"><button class="backb" onclick="back()">⬅ Back: Home</button><button class="next" onclick="showRecords()">Next: Records ➡</button></div></section>
 </main><div class="other homeOnly"><h3>Other tests in this site:</h3>
 <div class="ocol"><h4>📚 Chapter Test</h4><button class="t1" onclick="back();document.getElementById('home').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🗓️ Weekly Test</h4><button class="t2" onclick="showWeeklyPage()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
@@ -470,12 +471,13 @@ if(st.v==='login')return showLoginPage();
 if(st.v==='profile')return showProfilePage();
 if(st.v==='search'){el('searchInput').value=st.q||'';return doSearch(true)}
 if(st.v==='records')return showRecords();
+if(st.v==='inbox')return showInboxPage();
 if(st.v==='form'){subject=st.subject;selClass=String(st.c||selClass);weeklyMode=!!st.weekly;weeklyEntry=null;if(st.weeklyId){let x=WEEKLY.find(y=>y.id===st.weeklyId);if(x)weeklyEntry=x}hideAll();el('form').classList.remove('hide');applyLang();fillForm(false);let acc=getAccount();if(acc){el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}window.scrollTo(0,0);return}
 if(st.v==='paper'){if(current&&current._submitted&&window.ONE_ATTEMPT!==false){showAlreadyGiven(current.ch)}else if(current){showPaper();window.scrollTo(0,0)}else back();return}
 if(st.v==='result'){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');window.scrollTo(0,0)}else back();return}
 back()}
 navUpdateBtns();
-function hideAll(){['home','groupPage','weeklyPage','pactaPage','termPage','loginPage','profilePage','searchPage','form','paper','result','records','cardPage'].forEach(i=>el(i).classList.add('hide'));document.querySelectorAll('.homeOnly').forEach(x=>x.classList.add('hide'));el('langBar').classList.add('hide')}
+function hideAll(){['home','groupPage','weeklyPage','pactaPage','termPage','loginPage','profilePage','searchPage','form','paper','result','records','cardPage','inboxPage'].forEach(i=>el(i).classList.add('hide'));document.querySelectorAll('.homeOnly').forEach(x=>x.classList.add('hide'));el('langBar').classList.add('hide')}
 function showPage(id){hideAll();el(id).classList.remove('hide');if(id==='home'){document.querySelectorAll('.homeOnly').forEach(x=>x.classList.remove('hide'));navPush({v:'home',label:'Home'})}if(id==='weeklyPage')navPush({v:'weekly',label:'Weekly Test'});if(id==='pactaPage')navPush({v:'pacta',c:selClass,label:'PECTAA Papers'});if(id==='termPage')navPush({v:'term',c:selClass,term:termSel,label:'Term Papers'});window.scrollTo(0,0)}
 function showWeeklyPage(){renderWeekly();el('weeklyPageBody').innerHTML=el('weekly').innerHTML;showPage('weeklyPage')}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
@@ -709,7 +711,7 @@ let totalScore=mcqScore+writtenScore,totalMarks=mcqTotal+writtenTotal;
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?escH(v):T('blank')}</p>${aiFeedbackHtml(writtenChecks[i],pl)}</div>`}).join('');
 let now=new Date();let late=(weeklyMode&&current._weekDate&&current._weekDate<now.toISOString().slice(0,10))?t('late'):t('onTime');
 let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score:totalScore,total:totalMarks,mcqScore,mcqTotal,writtenScore,writtenTotal,date:now.toLocaleString(),status:late,lang:pl,paperKey:current._paperKey||'',accountId:(getAccount()||{}).id||null,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
-let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})}).then(r=>r.json()).then(j=>{let n=document.getElementById('emailNote');if(n)n.textContent=j.email_queued?'📧 Your result will be emailed to your account email.':'📧 Login with your account so your result can be emailed to you.'}).catch(()=>{})}catch(e){}
+let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})}).then(r=>r.json()).then(j=>{let n=document.getElementById('emailNote');if(n)n.textContent=j.email_queued?'📧 Result email par bhi jayega aur 🔔 inbox mein bhi aa gaya hai.':'📧 Login with your account so your result can be emailed to you.';checkNotifications(true)}).catch(()=>{})}catch(e){}
 hideAll();let r=el('result');r.classList.remove('hide');r.dir=pl==='ur'?'rtl':'ltr';
 let pct=totalMarks?Math.round(totalScore*100/totalMarks):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
 let correctCount=mcqScore;
@@ -856,6 +858,41 @@ async function markAttendance(){
  }catch(e){if(m)m.textContent='Internet check karke dobara try karo.'}
 }
 
+// ---- Student inbox + browser notifications (no personal number) ----
+let NOTIF_SEEN=null,NOTIF_TIMER=null;
+function notifAcc(){let a=getAccount();return(a&&a.token)?a:null}
+async function fetchNotifications(){let acc=notifAcc();if(!acc)return null;
+ try{let r=await fetch(API+'/api/test-notifications?student_id='+acc.id+'&token='+encodeURIComponent(acc.token));let j=await r.json();return(r.ok&&j.ok)?j:null}catch(e){return null}}
+function setBell(unread){let b=el('bellBadge');if(!b)return;b.textContent=unread;b.style.display=unread?'':'none'}
+async function checkNotifications(announce){let j=await fetchNotifications();if(!j)return null;setBell(j.unread);
+ let ids=j.notifications.map(n=>n.id);
+ if(NOTIF_SEEN&&announce){let fresh=j.notifications.filter(n=>!n.is_read&&NOTIF_SEEN.indexOf(n.id)<0);
+  fresh.slice(0,3).forEach(n=>showBrowserNotif(n.title,n.body))}
+ NOTIF_SEEN=ids;return j}
+function startNotifPoll(){if(NOTIF_TIMER)return;checkNotifications(false);
+ NOTIF_TIMER=setInterval(()=>checkNotifications(true),60000)}
+function showBrowserNotif(title,body){try{
+ if(!('Notification' in window)||Notification.permission!=='granted')return;
+ let n=new Notification(title,{body:body,icon:'logo.png',tag:'pacta-test'});
+ n.onclick=function(){window.focus();showInboxPage();n.close()}}catch(e){}}
+async function enableBrowserNotif(){let m=el('notifPermMsg');
+ if(!('Notification' in window)){if(m)m.textContent='Is browser mein notification nahi chalti. Inbox yahan website par milega.';return}
+ try{let p=await Notification.requestPermission();
+  if(m)m.textContent=p==='granted'?'✔ Notification ON ho gayi. Naya result/message aate hi phone par khabar ayegi (website khuli ho to).':'Notification band hai. Browser settings se Allow karo, ya inbox yahan check karte raho.';
+  if(p==='granted')showBrowserNotif('🔔 Pacta test 2027','Notification ON ho gayi hai.')}catch(e){if(m)m.textContent='Notification ON nahi hui. Inbox yahan check karte raho.'}}
+async function showInboxPage(){let acc=requireAccount();if(!acc)return;
+ hideAll();el('inboxPage').classList.remove('hide');navPush({v:'inbox',label:'Messages'});window.scrollTo(0,0);
+ el('inboxBody').innerHTML='<h2>🔔 My Messages (Mere Paigham)</h2><p class="big">Loading…</p>';
+ let j=await fetchNotifications();
+ let perm=('Notification' in window)?Notification.permission:'unsupported';
+ let permBtn=perm==='granted'?'<p class="note">✔ Phone notification ON hai.</p>':'<button type="button" style="width:100%;font-size:19px;padding:15px;background:#e63946" onclick="enableBrowserNotif()">🔔 Phone par Notification ON karo</button><p id="notifPermMsg" class="note"></p>';
+ if(!j){el('inboxBody').innerHTML='<h2>🔔 My Messages</h2>'+permBtn+'<p class="big">Messages load nahi hue. Logout karke dobara Login karo, phir yahan dekho.</p>';return}
+ setBell(j.unread);
+ let list=j.notifications.length?j.notifications.map(n=>'<div class="detail '+(n.is_read?'':'skip')+'"><p class="big">'+escCard(n.title)+(n.is_read?'':' <span style="color:#e63946">● Naya</span>')+'</p><p>'+escCard(n.body)+'</p><p style="color:#666">'+escCard(new Date(n.created_at).toLocaleString())+'</p></div>').join(''):'<p class="big">Abhi koi message nahi. Test do ge to result yahan bhi ayega.</p>';
+ el('inboxBody').innerHTML='<h2>🔔 My Messages (Mere Paigham)</h2>'+permBtn+list;
+ if(j.unread){try{await fetch(API+'/api/test-notifications/read',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc.id,token:acc.token})});setBell(0)}catch(e){}}
+}
+
 applyLang();
 
 async function registerReminder(){
@@ -875,7 +912,7 @@ async function registerReminder(){
 
 const API='https://ronaq-deals.vercel.app';
 function updateNavAuth(){let s=null;try{s=JSON.parse(localStorage.getItem('account')||'null')}catch(e){}
- let nl=el('navLogin'),nu=el('navUser'),no=el('navLogout'),fl=el('footLogin');
+ let nl=el('navLogin'),nu=el('navUser'),no=el('navLogout'),fl=el('footLogin'),nb=el('navBell');if(nb)nb.style.display=(s&&s.name)?'':'none';if(s&&s.id&&s.token)startNotifPoll();
  if(s&&s.name){if(nl)nl.style.display='none';if(fl)fl.style.display='none';if(nu){nu.style.display='';nu.innerHTML=(s.picture?'<img class="profimg" src="'+s.picture+'" alt="">':'👤 ')+s.name.replace(/</g,'&lt;')}if(no)no.style.display=''}
  else{if(nl)nl.style.display='';if(fl)fl.style.display='';if(nu)nu.style.display='none';if(no)no.style.display='none'}}
 function showAccount(){updateNavAuth();let s=JSON.parse(localStorage.getItem('account')||'null');

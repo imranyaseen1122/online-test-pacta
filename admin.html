@@ -359,7 +359,8 @@ html,body{overflow-x:hidden}img{max-width:100%}
 </section>
 <section class="card page" id="messagesPage"><h2>Send Message (Email + Phone/WhatsApp)</h2>
 <label>Message<input id="msgText" value="Your weekly test is ready. Open: https://online-test-pacta.vercel.app/"></label>
-<p><b>One class group at a time — pages are not mixed. Or open Class 5–10 Group page above.</b></p><label>Send to Class Group<select id="msgClass" onchange="renderReminders()"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<p><b>One class group at a time — pages are not mixed. Or open Class 5–10 Group page above.</b></p><label>Send to Class Group<select id="msgClass" onchange="renderReminders()"><option value="all">All Classes (Sab)</option><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<button style="background:#e63946" onclick="notifyInbox()">🔔 Send to Student Inbox (Website par, bina number ke)</button><p id="notifyMsg" class="note"></p>
 <button onclick="emailAll()">✉ Email This Class Group</button>
 <button class="alt" onclick="waAll()">💬 WhatsApp Links This Class</button>
 <div id="waLinks"></div>
@@ -538,6 +539,14 @@ async function saveSetting(key,value){
 
 function renderReminders(){let c=el('msgClass').value,list=(window.REMINDERS||[]).filter(x=>String(x.class)===String(c));
  el('reminders').innerHTML=`<div class="groupbox"><div class="grouphead">✉️ Class ${c} Group — Message List (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>Email</th><th>Phone</th><th>Message</th></tr>'+list.map(x=>`<tr><td>${x.name}</td><td>${x.email}</td><td>${x.phone}</td><td><a href="mailto:${x.email}?subject=${encodeURIComponent('Weekly Test Reminder')}&body=${encodeURIComponent(document.getElementById('msgText').value)}">Email</a> | <a target="_blank" href="https://wa.me/${String(x.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(document.getElementById('msgText').value)}">WhatsApp</a></td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>')+'</div>'}
+
+async function notifyInbox(){let c=el('msgClass').value;let body=el('msgText').value.trim();
+ if(!body){el('notifyMsg').textContent='Pehle message likho.';return}
+ el('notifyMsg').textContent='Bhej raha hoon…';
+ try{let r=await fetch(API+'/api/test-admin/notify',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},
+  body:JSON.stringify({title:'📢 Pacta test 2027',body:body,target:c==='all'?'all':'class',class:c})});
+  let j=await r.json();el('notifyMsg').textContent=r.ok?('✔ Message student inbox mein bhej diya '+(c==='all'?'(sab classes)':'(Class '+c+')')+'. Koi personal number istemal nahi hua.'):(j.error||'Message nahi gaya.')}
+ catch(e){el('notifyMsg').textContent='Message nahi gaya. Internet check karo.'}}
 function msgStudents(){let c=el('msgClass').value;return (window.STUDENTS||[]).filter(s=>c==='all'||String(s.class)===c)}
 function emailAll(){let list=msgStudents().map(s=>s.email).join(',');
  if(!list){el('sMsg').textContent='No students in this class yet.';return}

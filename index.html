@@ -810,6 +810,7 @@ async function showCardPage(which){
  if(which==='perf')setTimeout(()=>{let b=el('perfBox');if(b)b.scrollIntoView()},80);
 }
 function renderCardPage(acc,data){
+ window._cardData=data;
  let code=data.card_code||acc.card_code||'';
  let qr=code?'https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=8&data='+encodeURIComponent(code):'';
  let today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Karachi'});
@@ -845,6 +846,7 @@ function renderCardPage(acc,data){
  '<div id="cardBtns" class="noprint" style="text-align:center"><button type="button" onclick="printOnly(\'print-card\')" style="background:#dc2626">⬇ ID Card PDF Download / Print</button></div>'+
  '<div id="attBox"><h2>✔ Daily Attendance</h2>'+
  '<p class="big">Today ('+today+'): <b>'+(todayAtt?(todayAtt.status==='present'?'✔ Present':'✖ Absent'):'Attendance not marked yet')+'</b></p>'+
+ (acc.token?'':'<p class="big" style="margin:4px 0">Write your password here — attendance will mark directly, no logout:</p><input id="attPass" type="password" placeholder="Your password" style="width:100%;box-sizing:border-box;padding:12px;font-size:17px;border-radius:10px;border:1px solid #ccc;margin-bottom:10px">')+
  '<button type="button" onclick="markAttendance()" style="width:100%;font-size:20px;padding:16px">✔ Mark Present Today</button>'+
  '<p id="attMsg" class="note"></p>'+
  '<div class="statgrid"><div class="statbox">Present Days<br><b>'+present+'</b></div><div class="statbox">Total Days<br><b>'+att.length+'</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
@@ -868,12 +870,23 @@ async function loadCardWithPassword(){
 }
 async function markAttendance(){
  let acc=getAccount();if(!acc){showLoginPage();return}
- let m=el('attMsg');if(m)m.textContent='Marking attendance…';
- if(!acc.token){if(m)m.textContent='Enter your password in the box above first, then mark attendance.';return}
+ let m=el('attMsg');
+ let pw=(el('attPass')&&el('attPass').value)||(el('cardPass')&&el('cardPass').value)||'';
+ if(!acc.token&&!pw){if(m)m.textContent='Write your password in the box above, then press Mark Present. No logout needed.';let f=el('attPass');if(f)f.focus();return}
+ if(m)m.textContent='Marking attendance…';
  try{
-  let r=await fetch(API+'/api/test-attendance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc.id,token:acc.token})});
+  let r=await fetch(API+'/api/test-attendance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc.id,token:acc.token||'',password:pw})});
   let j=await r.json();
-  if(r.ok&&j.ok){await showCardPage('att');let m2=el('attMsg');if(m2)m2.textContent=j.message||'✔ Present marked.'}
+  if(r.ok&&j.ok){
+   if(j.student){localStorage.setItem('account',JSON.stringify(j.student));updateNavAuth()}
+   await showCardPage('att');let m2=el('attMsg');if(m2)m2.textContent=j.message||'✔ Present marked.'}
+  else if(r.status===401&&acc.token){
+   // stale token: drop it and re-render with the inline password box, no logout
+   delete acc.token;localStorage.setItem('account',JSON.stringify(acc));
+   renderCardPage(acc,window._cardData||{records:[],attendance:[]});
+   let b=el('attBox');if(b)b.scrollIntoView();
+   let m3=el('attMsg');if(m3)m3.textContent='Write your password here, then press Mark Present. No logout needed.';
+   let f=el('attPass');if(f)f.focus()}
   else if(m)m.textContent=j.error||'Attendance not marked. Try again.';
  }catch(e){if(m)m.textContent='Check internet and try again.'}
 }

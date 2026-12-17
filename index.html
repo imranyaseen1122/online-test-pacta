@@ -817,6 +817,7 @@ function renderCardPage(acc,data){
  let att=data.attendance||[];
  let todayAtt=att.find(a=>String(a.att_date).slice(0,10)===today);
  let present=att.filter(a=>a.status==='present').length;
+ let absent=att.filter(a=>a.status!=='present').length;
  let attPct=att.length?Math.round(present*100/att.length):0;
  let recs=data.records||[];
  let totScore=recs.reduce((a,x)=>a+(+x.score||0),0),totOut=recs.reduce((a,x)=>a+(+x.total||0),0);
@@ -849,8 +850,9 @@ function renderCardPage(acc,data){
  (acc.token?'':'<p class="big" style="margin:4px 0">Write your password here — attendance will mark directly, no logout:</p><input id="attPass" type="password" placeholder="Your password" style="width:100%;box-sizing:border-box;padding:12px;font-size:17px;border-radius:10px;border:1px solid #ccc;margin-bottom:10px">')+
  '<button type="button" onclick="markAttendance()" style="width:100%;font-size:20px;padding:16px">✔ Mark Present Today</button>'+
  '<p id="attMsg" class="note"></p>'+
- '<div class="statgrid"><div class="statbox">Present Days<br><b>'+present+'</b></div><div class="statbox">Total Days<br><b>'+att.length+'</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
- (att.length?'<table><tr><th>Date</th><th>Attendance</th></tr>'+att.slice(0,30).map(a=>'<tr><td>'+escCard(String(a.att_date).slice(0,10))+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent')+'</td></tr>').join('')+'</table>':'<p>No attendance marked yet. Press the button above.</p>')+
+ '<p class="note">⚠ Rule: mark your attendance every day. If you do not mark within the day, that day will count as <b>Absent</b> automatically.</p>'+
+ '<div class="statgrid"><div class="statbox">Present Days<br><b>'+present+'</b></div><div class="statbox">Absent Days<br><b>'+absent+'</b></div><div class="statbox">Total Days<br><b>'+att.length+'</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
+ (att.length?'<table><tr><th>Date</th><th>Attendance</th></tr>'+att.slice(0,30).map(a=>'<tr><td>'+escCard(String(a.att_date).slice(0,10))+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent'+(a.method==='auto'?' (auto)':''))+'</td></tr>').join('')+'</table>':'<p>No attendance marked yet. Press the button above.</p>')+
  '</div>'+
  '<div id="perfBox"><h2>📈 My Performance</h2>'+
  '<div class="statgrid"><div class="statbox">Tests Given<br><b>'+recs.length+'</b></div><div class="statbox">Total Marks<br><b>'+totScore+'/'+totOut+'</b></div><div class="statbox">Average<br><b>'+avg+'%</b></div><div class="statbox">Best Test<br><b>'+best+'%</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+

@@ -387,6 +387,8 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <button type="button" class="alt" onclick="startQrScan()">📷 Camera se QR Scan Karo</button>
 <video id="qrVideo" style="display:none;width:100%;max-width:420px;border-radius:14px;margin:10px 0" playsinline></video>
 <p id="attAdminMsg" class="note"></p>
+<p class="note">⚠ Rule: jo student din ke andar hazri na lagaye, us din ki <b>Absent</b> khud-ba-khud lag jayegi (auto). Aaj ka din khatam honay tak student Present laga sakta hai.</p>
+<h3>Har Student ki Hazri (Present / Absent / %)</h3><div id="attSummary"></div>
 <h3>Aaj ki Hazri</h3><div id="attToday"></div>
 <h3>Sari Hazri (recent)</h3><div id="attAll"></div></section>
 <section class="card page" id="cardsPage"><h2>🪪 Student ID Cards (with QR Code)</h2>
@@ -802,7 +804,9 @@ function renderAttendanceAdmin(){
  let t=att.filter(a=>String(a.att_date).slice(0,10)===today);
  if(el('cAtt'))el('cAtt').textContent=t.filter(a=>a.status==='present').length+' present today';
  if(el('attToday'))el('attToday').innerHTML=t.length?'<table><tr><th>Name</th><th>Class</th><th>Roll</th><th>Hazri</th></tr>'+t.map(a=>'<tr><td>'+esc(a.name||'')+'</td><td>'+esc(a.class||'')+'</td><td>'+esc(a.roll||'')+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent')+'</td></tr>').join('')+'</table>':'<p>Aaj abhi kisi ki hazri nahi lagi.</p>';
- if(el('attAll'))el('attAll').innerHTML=att.length?'<table><tr><th>Date</th><th>Name</th><th>Class</th><th>Roll</th><th>Hazri</th></tr>'+att.slice(0,100).map(a=>'<tr><td>'+esc(String(a.att_date).slice(0,10))+'</td><td>'+esc(a.name||'')+'</td><td>'+esc(a.class||'')+'</td><td>'+esc(a.roll||'')+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent')+'</td></tr>').join('')+'</table>':'<p>Abhi koi hazri nahi.</p>';
+ let st=window.ALLSTUDENTS||[];
+ if(el('attSummary'))el('attSummary').innerHTML=st.length?'<table><tr><th>Name</th><th>Class</th><th>Roll</th><th>Present</th><th>Absent</th><th>Total Days</th><th>Attendance %</th></tr>'+st.map(x=>{let mine=att.filter(a=>String(a.student_id)===String(x.id));let pres=mine.filter(a=>a.status==='present').length;let abs=mine.length-pres;let pc=mine.length?Math.round(pres*100/mine.length):0;return '<tr><td>'+esc(x.name||'')+'</td><td>'+esc(x.class||'')+'</td><td>'+esc(x.roll||'')+'</td><td>'+pres+'</td><td>'+abs+'</td><td>'+mine.length+'</td><td><b>'+pc+'%</b></td></tr>'}).join('')+'</table>':'<p>Abhi koi student account nahi.</p>';
+ if(el('attAll'))el('attAll').innerHTML=att.length?'<table><tr><th>Date</th><th>Name</th><th>Class</th><th>Roll</th><th>Hazri</th></tr>'+att.slice(0,100).map(a=>'<tr><td>'+esc(String(a.att_date).slice(0,10))+'</td><td>'+esc(a.name||'')+'</td><td>'+esc(a.class||'')+'</td><td>'+esc(a.roll||'')+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent'+(a.method==='auto'?' (auto)':''))+'</td></tr>').join('')+'</table>':'<p>Abhi koi hazri nahi.</p>';
 }
 async function adminMarkAttendance(status){
  let code=el('attCode').value.trim();let m=el('attAdminMsg');

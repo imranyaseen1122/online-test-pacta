@@ -716,7 +716,7 @@ let correctCount=mcqScore;
 let breakdown=pl==='ur'
  ?`<div class="scorebox">سارا پیپر: ${totalScore} / ${totalMarks} نمبر (${pct}%)<br><span style="font-size:19px">معروضی: ${mcqScore} / ${mcqTotal} &nbsp;|&nbsp; تحریری: ${writtenScore} / ${writtenTotal}</span></div><p style="text-align:center" class="note">🤖 تحریری جواب فوراً خودکار لفظی چیکنگ سے چیک ہوئے ہیں، استاد کے نمبر مختلف ہو سکتے ہیں۔</p>`
  :`<div class="scorebox">Whole Paper: ${totalScore} / ${totalMarks} marks (${pct}%)<br><span style="font-size:19px">MCQ: ${mcqScore} / ${mcqTotal} &nbsp;|&nbsp; Written: ${writtenScore} / ${writtenTotal}</span></div><p style="text-align:center" class="note">🤖 Written answers were checked instantly by free automatic keyword checking — a teacher's marks may differ.</p>`;
-r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p>${breakdown}<div class="rings"><div class="ring"><small>Correct MCQs</small>${correctCount} / ${mcqTotal}</div><div class="ring big">${totalScore}<small>${T('obtained')} / ${totalMarks} (${pct}%)</small></div><div class="ring"><small>Written Marks</small>${writtenScore} / ${writtenTotal}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button class="noprint" onclick="printOnly('print-result')" style="background:#dc2626">⬇ Result PDF Download / Print</button><button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
+r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p>${breakdown}<div class="rings"><div class="ring"><small>Correct MCQs</small>${correctCount} / ${mcqTotal}</div><div class="ring big">${totalScore}<small>${T('obtained')} / ${totalMarks} (${pct}%)</small></div><div class="ring"><small>Written Marks</small>${writtenScore} / ${writtenTotal}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button class="noprint" onclick="downloadResultPDF(this)" style="background:#dc2626">⬇ Result PDF Download</button><p class="note noprint" style="text-align:center">Button dabao — Result PDF seedha download ho jayega.</p><button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
 navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0)}
 function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');navPush({v:'records',label:'My Record'});r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
 r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}
@@ -724,6 +724,74 @@ function backToResult(){if(el('result').innerHTML){hideAll();el('result').classL
 
 // ---- Student ID Card + Daily Attendance + Performance ----
 function printOnly(cls){let old=document.body.className;document.body.className=(old+' '+cls).trim();window.print();setTimeout(()=>{document.body.className=old},600)}
+// ---- Direct PDF download (no print dialog): draw result text on canvas (Urdu renders with phone fonts), embed pages as JPEG in a PDF blob ----
+function pdfFromJpegs(pages){ // pages: [{bytes:Uint8Array,w,h}]
+ let enc=new TextEncoder(),parts=[],offsets=[],len=0;
+ function push(x){let b=typeof x==='string'?enc.encode(x):x;parts.push(b);len+=b.length}
+ function obj(n,body){offsets[n]=len;push(n+' 0 obj\n');if(typeof body==='function')body();else push(body);push('\nendobj\n')}
+ let pageNums=pages.map((p,i)=>4+i*3),imgNums=pages.map((p,i)=>5+i*3),contNums=pages.map((p,i)=>6+i*3);
+ push('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');
+ obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+ obj(2,'<< /Type /Pages /Kids ['+pageNums.map(n=>n+' 0 R').join(' ')+'] /Count '+pages.length+' >>');
+ obj(3,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
+ pages.forEach((p,i)=>{
+  obj(pageNums[i],'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im'+i+' '+imgNums[i]+' 0 R >> >> /Contents '+contNums[i]+' 0 R >>');
+  obj(imgNums[i],()=>{push('<< /Type /XObject /Subtype /Image /Width '+p.w+' /Height '+p.h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+p.bytes.length+' >>\nstream\n');push(p.bytes);push('\nendstream')});
+  let content='q 595 0 0 842 0 0 cm /Im'+i+' Do Q';
+  obj(contNums[i],'<< /Length '+content.length+' >>\nstream\n'+content+'\nendstream');
+ });
+ let total=4+pages.length*3,xref=len;
+ push('xref\n0 '+total+'\n0000000000 65535 f \n');
+ for(let n=1;n<total;n++)push(String(offsets[n]).padStart(10,'0')+' 00000 n \n');
+ push('trailer\n<< /Size '+total+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF');
+ return new Blob(parts,{type:'application/pdf'})}
+function downloadResultPDF(btn){
+ try{
+  let r=el('result');if(!r||!r.innerText.trim())return;
+  if(btn){btn.disabled=true;btn.textContent='⏳ PDF ban raha hai…'}
+  let skip=/^(Share your score|✔ Link Copied|⬇ Result PDF|Button dabao|🏠 Home|Home|📊 View Record|View Record|⬅|Next:|Back:)/;
+  let raw=r.innerText.split('\n').map(x=>x.trim()).filter(x=>x&&!skip.test(x));
+  const W=1240,H=1754,M=80,maxW=W-2*M,fs=34,lh=50;
+  let meas=document.createElement('canvas').getContext('2d');
+  let lines=[];
+  raw.forEach(t=>{
+   let bold=/score is|Answer Keys|Whole Paper|سارا پیپر|Written Answers|تحریری جواب|Your score/i.test(t);
+   meas.font=(bold?'700 ':'400 ')+fs+'px system-ui,sans-serif';
+   let words=t.split(/\s+/),cur='';
+   words.forEach(w=>{
+    let test=cur?cur+' '+w:w;
+    if(meas.measureText(test).width>maxW&&cur){lines.push({t:cur,b:bold});cur=w;
+     while(meas.measureText(cur).width>maxW&&cur.length>1){let cut=cur.length-1;while(cut>1&&meas.measureText(cur.slice(0,cut)).width>maxW)cut--;lines.push({t:cur.slice(0,cut),b:bold});cur=cur.slice(cut)}}
+    else cur=test});
+   if(cur)lines.push({t:cur,b:bold});
+   lines.push({t:'',b:false})});
+  let perPage=Math.floor((H-230)/lh),pages=[];
+  for(let s0=0;s0<lines.length;s0+=perPage){
+   let c=document.createElement('canvas');c.width=W;c.height=H;let x=c.getContext('2d');
+   x.fillStyle='#ffffff';x.fillRect(0,0,W,H);
+   x.fillStyle='#0b2a5b';x.fillRect(0,0,W,120);
+   x.fillStyle='#ff7a1a';x.fillRect(0,120,W,10);
+   x.fillStyle='#ffffff';x.font='900 44px system-ui,sans-serif';x.textAlign='center';x.direction='ltr';
+   x.fillText('Pacta test 2027 — Result',W/2,78);
+   x.fillStyle='#17233b';let y=210;
+   lines.slice(s0,s0+perPage).forEach(L=>{
+    if(L.t){let rtl=/[\u0600-\u06FF]/.test(L.t);x.font=(L.b?'700 ':'400 ')+fs+'px system-ui,sans-serif';
+     x.direction=rtl?'rtl':'ltr';x.textAlign=rtl?'right':'left';
+     x.fillText(L.t,rtl?W-M:M,y)}
+    y+=lh});
+   x.fillStyle='#778';x.font='400 26px system-ui,sans-serif';x.direction='ltr';x.textAlign='center';
+   x.fillText('online-test-pacta.vercel.app',W/2,H-40);
+   let data=c.toDataURL('image/jpeg',0.85).split(',')[1],bin=atob(data),bytes=new Uint8Array(bin.length);
+   for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+   pages.push({bytes,w:W,h:H})}
+  let blob=pdfFromJpegs(pages);
+  let name='result-'+String(typeof subject!=='undefined'?subject:'test').replace(/[^a-z0-9]+/gi,'-')+'-'+new Date().toISOString().slice(0,10)+'.pdf';
+  let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+  if(btn){btn.disabled=false;btn.textContent='✔ PDF Download ho gaya'}
+ }catch(e){if(btn){btn.disabled=false;btn.textContent='⬇ Result PDF Download'}printOnly('print-result')}}
+
 function escCard(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
 async function showCardPage(which){
  let acc=requireAccount();if(!acc)return;

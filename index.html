@@ -802,7 +802,7 @@ async function showCardPage(which){
  let data={records:[],attendance:[],card_code:acc.card_code||''};
  try{
    if(acc.token){let r=await fetch(API+'/api/test-mydata?student_id='+acc.id+'&token='+encodeURIComponent(acc.token));let j=await r.json();
-     if(r.ok&&j.ok){data=j;if(j.card_code&&acc.card_code!==j.card_code){acc.card_code=j.card_code;localStorage.setItem('account',JSON.stringify(acc))}}}
+     if(r.ok&&j.ok){data=j;if(j.student){acc=Object.assign({},acc,j.student);localStorage.setItem('account',JSON.stringify(acc));updateNavAuth()}else if(j.card_code){acc.card_code=j.card_code;localStorage.setItem('account',JSON.stringify(acc))}}}
  }catch(e){}
  if(!data.records.length){try{data.records=(JSON.parse(localStorage.getItem('records')||'[]')).filter(x=>!x.accountId||String(x.accountId)===String(acc.id)).map(x=>({subject:x.subject,chapter:x.chapter,score:x.score,total:x.total,created_at:x.date}))}catch(e){}}
  renderCardPage(acc,data);
@@ -825,37 +825,57 @@ function renderCardPage(acc,data){
  let subjRows=Object.keys(bySubj).map(k=>{let v=bySubj[k],pc=v.t?Math.round(v.s*100/v.t):0;
    return '<p class="big"><b>'+escCard(k)+'</b> — '+v.n+' test(s) — '+v.s+'/'+v.t+' ('+pc+'%)</p><div class="perfbar"><i style="width:'+pc+'%"></i></div>'}).join('');
  let weak='';let wk=Object.keys(bySubj).sort((a,b)=>((bySubj[a].s/(bySubj[a].t||1))-(bySubj[b].s/(bySubj[b].t||1))))[0];
- if(wk&&Object.keys(bySubj).length>1)weak='<p class="big">⚠ Sab se zyada mehnat is book mein chahiye: <b>'+escCard(wk)+'</b></p>';
+ if(wk&&Object.keys(bySubj).length>1)weak='<p class="big">⚠ Work hardest on this book: <b>'+escCard(wk)+'</b></p>';
  el('cardBody').innerHTML=
  '<h2>🪪 My ID Card</h2>'+
  '<div class="idcard"><div class="row"><img class="photo" src="'+(acc.picture||'logo.png')+'" alt="Student photo"><div><h3>'+escCard(acc.name)+'</h3>'+
- '<p>Class '+escCard(acc.class)+' &nbsp;|&nbsp; Roll No. '+escCard(acc.roll)+'</p><p>'+escCard(acc.school)+'</p><p><b>Pacta test 2027</b></p></div></div>'+
- '<div class="row" style="margin-top:14px;justify-content:space-between"><div><p>Card Code:</p><p style="font-size:20px;font-weight:900;letter-spacing:1px">'+(code?escCard(code):'Login again to get your QR code')+'</p><p>Attendance ke liye ye QR Admin ko dikhao.</p></div>'+
+ '<p><b>Pacta test 2027</b> — Student ID Card</p></div></div>'+
+ '<div style="margin-top:14px">'+
+ '<p><b>Name:</b> '+escCard(acc.name)+'</p>'+
+ '<p><b>Class:</b> '+escCard(acc.class)+' &nbsp;|&nbsp; <b>Roll No:</b> '+escCard(acc.roll)+'</p>'+
+ '<p><b>School:</b> '+escCard(acc.school)+'</p>'+
+ (acc.address?'<p><b>Address:</b> '+escCard(acc.address)+'</p>':'')+
+ (acc.gender?'<p><b>Gender:</b> '+escCard(acc.gender)+'</p>':'')+
+ (acc.phone?'<p><b>Phone:</b> '+escCard(acc.phone)+'</p>':'')+
+ '</div>'+
+ '<div class="row" style="margin-top:14px;justify-content:space-between"><div><p>Card Code:</p><p style="font-size:20px;font-weight:900;letter-spacing:1px">'+(code?escCard(code):'Your QR code is loading…')+'</p><p>Show this QR code to Admin for attendance.</p></div>'+
  (qr?'<img class="qr" src="'+qr+'" alt="Student QR code">':'')+'</div></div>'+
+ (code?'':'<div class="noprint" style="max-width:520px;margin:10px auto;background:#fff7ed;border:2px solid #ff7a1a;border-radius:14px;padding:14px"><p class="big" style="margin:4px 0">Enter your password to load your photo and QR code:</p><input id="cardPass" type="password" placeholder="Your password" style="width:100%;box-sizing:border-box;padding:12px;font-size:17px;border-radius:10px;border:1px solid #ccc"><button type="button" onclick="loadCardWithPassword()" style="width:100%;margin-top:10px;background:#ff7a1a">Load My Photo and QR Code</button><p id="cardPassMsg" class="note"></p></div>')+
+ (acc.picture?'':'<p class="note noprint" style="text-align:center">No photo on your card yet. Tap your name at the top, add your photo in Profile, and it will show here on your card.</p>')+
  '<div id="cardBtns" class="noprint" style="text-align:center"><button type="button" onclick="printOnly(\'print-card\')" style="background:#dc2626">⬇ ID Card PDF Download / Print</button></div>'+
- '<div id="attBox"><h2>✔ Daily Attendance (Rozana Hazri)</h2>'+
- '<p class="big">Aaj ('+today+'): <b>'+(todayAtt?(todayAtt.status==='present'?'✔ Present':'✖ Absent'):'Abhi hazri nahi lagi')+'</b></p>'+
- '<button type="button" onclick="markAttendance()" style="width:100%;font-size:20px;padding:16px">✔ Mark Present Today — Aaj ki Hazri Lagao</button>'+
+ '<div id="attBox"><h2>✔ Daily Attendance</h2>'+
+ '<p class="big">Today ('+today+'): <b>'+(todayAtt?(todayAtt.status==='present'?'✔ Present':'✖ Absent'):'Attendance not marked yet')+'</b></p>'+
+ '<button type="button" onclick="markAttendance()" style="width:100%;font-size:20px;padding:16px">✔ Mark Present Today</button>'+
  '<p id="attMsg" class="note"></p>'+
  '<div class="statgrid"><div class="statbox">Present Days<br><b>'+present+'</b></div><div class="statbox">Total Days<br><b>'+att.length+'</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
- (att.length?'<table><tr><th>Date</th><th>Attendance</th></tr>'+att.slice(0,30).map(a=>'<tr><td>'+escCard(String(a.att_date).slice(0,10))+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent')+'</td></tr>').join('')+'</table>':'<p>Abhi koi hazri nahi lagi. Upar wala button dabao.</p>')+
+ (att.length?'<table><tr><th>Date</th><th>Attendance</th></tr>'+att.slice(0,30).map(a=>'<tr><td>'+escCard(String(a.att_date).slice(0,10))+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent')+'</td></tr>').join('')+'</table>':'<p>No attendance marked yet. Press the button above.</p>')+
  '</div>'+
- '<div id="perfBox"><h2>📈 My Performance (Meri Karkardagi)</h2>'+
+ '<div id="perfBox"><h2>📈 My Performance</h2>'+
  '<div class="statgrid"><div class="statbox">Tests Given<br><b>'+recs.length+'</b></div><div class="statbox">Total Marks<br><b>'+totScore+'/'+totOut+'</b></div><div class="statbox">Average<br><b>'+avg+'%</b></div><div class="statbox">Best Test<br><b>'+best+'%</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
- weak+(subjRows||'<p>Abhi koi test nahi diya. Pehle ek chapter test do, phir performance yahan ayegi.</p>')+
+ weak+(subjRows||'<p>No test given yet. Give a chapter test first, then your performance will show here.</p>')+
  (recs.length?'<h3>Recent Tests</h3><table><tr><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th></tr>'+recs.slice(0,15).map(x=>'<tr><td>'+escCard(x.subject)+'</td><td>'+escCard(x.chapter)+'</td><td><b>'+x.score+'/'+x.total+'</b></td><td>'+escCard(String(x.created_at||'').slice(0,10))+'</td></tr>').join('')+'</table>':'')+
  '</div>';
 }
+async function loadCardWithPassword(){
+ let acc=getAccount();let m=el('cardPassMsg');let pw=el('cardPass')?el('cardPass').value:'';
+ if(!acc||!acc.email){if(m)m.textContent='Please login first.';return}
+ if(!pw){if(m)m.textContent='Please write your password.';return}
+ if(m)m.textContent='Loading your card…';
+ try{let r=await fetch(API+'/api/test-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:acc.email,password:pw})});let j=await r.json();
+  if(r.ok&&j.ok&&j.student){localStorage.setItem('account',JSON.stringify(j.student));updateNavAuth();showCardPage('card')}
+  else if(m)m.textContent='Password is wrong. Write the same password you set at account creation.';
+ }catch(e){if(m)m.textContent='Check internet and try again.'}
+}
 async function markAttendance(){
  let acc=getAccount();if(!acc){showLoginPage();return}
- let m=el('attMsg');if(m)m.textContent='Hazri laga raha hoon…';
- if(!acc.token){if(m)m.textContent='Pehle Logout karke dobara Login karo, phir hazri lagegi.';return}
+ let m=el('attMsg');if(m)m.textContent='Marking attendance…';
+ if(!acc.token){if(m)m.textContent='Enter your password in the box above first, then mark attendance.';return}
  try{
   let r=await fetch(API+'/api/test-attendance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc.id,token:acc.token})});
   let j=await r.json();
   if(r.ok&&j.ok){await showCardPage('att');let m2=el('attMsg');if(m2)m2.textContent=j.message||'✔ Present marked.'}
-  else if(m)m.textContent=j.error||'Hazri nahi lagi. Dobara try karo.';
- }catch(e){if(m)m.textContent='Internet check karke dobara try karo.'}
+  else if(m)m.textContent=j.error||'Attendance not marked. Try again.';
+ }catch(e){if(m)m.textContent='Check internet and try again.'}
 }
 
 // ---- Student inbox + browser notifications (no personal number) ----
@@ -935,7 +955,7 @@ async function createAccount(){
  if(!el('accConsent').checked){msg.textContent='Please tick Yes for weekly test message.';return}
  msg.textContent='Creating account...';
  try{let r=await fetch(API+'/api/test-account',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});let j=await r.json();
-  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student||{id:j.id,name:b.name,class:b.class,school:b.school,roll:b.roll,email:b.email,phone:b.phone,picture:b.picture}));msg.textContent='✔ Account created! All Classes 1 to 10 papers are open for you. Weekly test message will come on email and phone/WhatsApp.';updateNavAuth();showAccount()}
+  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student||{id:j.id,name:b.name,class:b.class,school:b.school,roll:b.roll,email:b.email,phone:b.phone,picture:b.picture}));msg.textContent='✔ Account created! Your ID Card is ready.';updateNavAuth();showAccount();setTimeout(()=>showCardPage('card'),600)}
   else msg.textContent=j.error||'Could not create account.';
  }catch(e){msg.textContent='Could not create account. Check internet.'}
 }

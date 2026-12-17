@@ -389,7 +389,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <p id="attAdminMsg" class="note"></p>
 <h3>Aaj ki Hazri</h3><div id="attToday"></div>
 <h3>Sari Hazri (recent)</h3><div id="attAll"></div></section>
-<section class="card page" id="cardsPage"><h2>🪪 Student ID Cards (QR ke saath)</h2>
+<section class="card page" id="cardsPage"><h2>🪪 Student ID Cards (with QR Code)</h2>
 <p>Har student ka card. Print karke de sakte ho. QR scan karne se attendance lagti hai.</p>
 <button type="button" class="noprint" onclick="printOnlyAdmin('print-cards')" style="background:#dc2626">⬇ Sare Cards PDF / Print</button>
 <div id="cardsList"></div></section>
@@ -836,7 +836,7 @@ async function startQrScan(){
 }
 function renderCardsAdmin(){
  let st=window.ALLSTUDENTS||[];let d=el('cardsList');if(!d)return;
- d.innerHTML=st.length?st.map(s=>'<div class="minicard"><div style="display:flex;gap:12px;align-items:center"><img class="photo" src="'+(s.picture||'logo.png')+'" alt=""><div><b style="font-size:20px">'+esc(s.name)+'</b><br>Class '+esc(s.class)+' | Roll '+esc(s.roll)+'<br>'+esc(s.school)+'<br><b>Pacta test 2027</b></div></div><div style="display:flex;gap:12px;align-items:center;margin-top:12px;justify-content:space-between"><div>Card Code:<br><b>'+esc(s.card_code||'')+'</b></div>'+(s.card_code?'<img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&data='+encodeURIComponent(s.card_code)+'" alt="QR">':'')+'</div></div>').join(''):'<p>Abhi koi student account nahi.</p>';
+ d.innerHTML=st.length?st.map(s=>'<div class="minicard"><div style="display:flex;gap:12px;align-items:center"><img class="photo" src="'+(s.picture||'logo.png')+'" alt=""><div><b style="font-size:20px">'+esc(s.name)+'</b><br>Class: '+esc(s.class)+' | Roll No: '+esc(s.roll)+'<br>School: '+esc(s.school)+(s.address?'<br>Address: '+esc(s.address):'')+(s.gender?'<br>Gender: '+esc(s.gender):'')+(s.phone?'<br>Phone: '+esc(s.phone):'')+'<br><b>Pacta test 2027</b></div></div><div style="display:flex;gap:12px;align-items:center;margin-top:12px;justify-content:space-between"><div>Card Code:<br><b>'+esc(s.card_code||'')+'</b></div>'+(s.card_code?'<img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&data='+encodeURIComponent(s.card_code)+'" alt="QR">':'')+'</div></div>').join(''):'<p>Abhi koi student account nahi.</p>';
 }
 function renderPerformanceAdmin(){
  let st=window.ALLSTUDENTS||[],rc=window.ALLRECORDS||[],att=window.ALLATTENDANCE||[];let d=el('perfList');if(!d)return;

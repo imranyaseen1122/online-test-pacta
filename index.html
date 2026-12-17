@@ -619,23 +619,104 @@ p.innerHTML=navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult')
 ch.mcqs.map((m,i)=>`<div><p class="big">(${i+1}) ${trQ(m.q,m)} <span style="float:${ur?'left':'right'}">[1]</span></p>${m.o.map((o,j)=>`<label class="opt"><input type="radio" name="q${i}" value="${j}"${sel[i]==j?' checked':''}> ${'ABCD'[j]}. ${trO(o,m,j)}</label>`).join('')}</div>`).join('')+
 `<h3 class="sect">${L.partB} — ${pat.total-pat.obj} ${L.marks}</h3>
 <p class="big">${L.qno} 2. ${L.short} (${pat.short} × ${pat.shortMarks} = ${pat.short*pat.shortMarks}) — ${L.attemptShort}</p>`+
-ch._short.map((w,i)=>`<p class="big">(${i+1}) ${trWritten(w,i)} <span style="float:${ur?'left':'right'}">[${pat.shortMarks}]</span></p><textarea id="w${i}" rows="3" placeholder="${T('writeHere')}">${wr[i]||''}</textarea>`).join('')+
+ch._short.map((w,i)=>`<p class="big">(${i+1}) ${trWritten(w,i)} <span style="float:${ur?'left':'right'}">[${pat.shortMarks}]</span></p><textarea id="w${i}" rows="3" placeholder="${T('writeHere')}">${wr[i]||''}</textarea><button type="button" class="alt noprint" onclick="checkWrittenNow(${i},${pat.shortMarks},0)">🤖 ${ur?'جواب فوراً چیک کریں':'Check Answer Now'}</button><div id="aicheck${i}"></div>`).join('')+
 `<p class="big">${L.qno} 3. ${L.long} (${pat.long} × ${pat.longMarks} = ${pat.long*pat.longMarks}) — ${L.attemptLong}</p>`+
-ch._long.map((w,i)=>{let wi=ch._short.length+i;return `<p class="big">(${i+1}) ${trWritten(w,wi)} <span style="float:${ur?'left':'right'}">[${pat.longMarks}]</span></p><textarea id="w${wi}" rows="6" placeholder="${T('writeHere')}">${wr[wi]||''}</textarea>`}).join('')+
+ch._long.map((w,i)=>{let wi=ch._short.length+i;return `<p class="big">(${i+1}) ${trWritten(w,wi)} <span style="float:${ur?'left':'right'}">[${pat.longMarks}]</span></p><textarea id="w${wi}" rows="6" placeholder="${T('writeHere')}">${wr[wi]||''}</textarea><button type="button" class="alt noprint" onclick="checkWrittenNow(${wi},${pat.longMarks},1)">🤖 ${ur?'جواب فوراً چیک کریں':'Check Answer Now'}</button><div id="aicheck${wi}"></div>`}).join('')+
 `<button onclick="submitPaper()">${T('submit')}</button>`+navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))}
+
+// ---- Instant written-answer checking (free, on-device keyword checking) ----
+// Honest label: this is automatic keyword/point checking in the browser, not a
+// paid AI model and not a teacher. It compares the student's answer with the
+// key points of this chapter (written question + correct MCQ answers).
+const AI_STOP=new Set(('the a an and or of to in on for with is are was were be been being it its this that these those as at by from not no yes do does did can could will would should may might must have has had having i you he she we they my your his her our their me him them us what which who whom when where why how all any each every both few more most other some such only own same so than too very just also into over under again then once here there about between through during before after above below up down out off write writes written explain describe define give gives given list name names state mention discuss note short long answer answers question questions following four three five two one first second chapter test paper marks mark example examples use using used way ways thing things make makes made get gets take takes'.split(' ')));
+const AI_STOP_UR=new Set('ہے ہیں تھا تھی تھے کا کی کے کو سے میں پر اور یا یہ وہ اس ان جو کہ نہیں بھی تو ہی نے لیے ساتھ بعد پہلے کیا کون کیوں کیسے کب کہاں لکھیں لکھو بتائیں بتاؤ واضح کریں کرو بیان تعریف نام دیں مثال مثالیں چار تین پانچ دو ایک سوال جواب مختصر تفصیلی چیپٹر پیپر نمبر درست غلط درج ذیل مندرجہ کرتی کرتا کرتے ہوتی ہوتا ہوتے رہتی رہتا گئی گیا جائے جاتی جاتا دیتی دیتا لیتی لیتا'.split(' '));
+function aiNorm(x){return String(x||'').toLowerCase().replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[ة]/g,'ہ').replace(/[\u064b-\u0652\u0670]/g,'').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim()}
+function aiStem(w){if(/^[a-z]+$/.test(w)){w=w.replace(/(ing|edly|ed|es|s)$/,'');}return w}
+function aiTokens(x){return aiNorm(x).split(' ').filter(w=>w&&!AI_STOP.has(w)&&!AI_STOP_UR.has(w)&&(/^\d+$/.test(w)||w.length>=3))}
+function aiKeyPoints(idx,pl){
+ let counts={},display={};
+ function add(text,weight,lang){
+  aiTokens(text).forEach(w=>{let k=aiStem(w);counts[k]=(counts[k]||0)+weight;
+   if(!display[k]||(pl==='ur'&&/[\u0600-\u06ff]/.test(w))||(pl!=='ur'&&/^[a-z0-9]+$/.test(w)))display[k]=w})}
+ if(current){
+  add(current.written[idx]||'',3,'en');
+  if(current.writtenUr&&current.writtenUr[idx])add(current.writtenUr[idx],3,'ur');
+  add(current.ch||'',2,'en');
+  (current.mcqs||[]).forEach(m=>{add(m.o[m.a],3,'en');add(m.q,1,'en');
+   if(m.ou&&m.ou[m.a]!=null)add(m.ou[m.a],3,'ur');if(m.qu)add(m.qu,1,'ur')});
+ }
+ return Object.keys(counts).sort((a,b)=>counts[b]-counts[a]).slice(0,60).map(k=>({key:k,word:display[k]||k,weight:counts[k]}))}
+function aiCheckWritten(idx,answer,maxMarks,isLong,pl){
+ let text=String(answer||'').trim();
+ let ur=pl==='ur';
+ if(!text){let kp=aiKeyPoints(idx,pl);let same=kp.filter(k=>ur?/[\u0600-\u06ff]/.test(k.word):/^[a-z0-9]+$/.test(k.word));return{marks:0,max:maxMarks,matched:[],missing:(same.length>=3?same:kp).slice(0,5).map(x=>x.word),
+  verdict:ur?'جواب نہیں لکھا':'Not answered',
+  tip:ur?'جواب لکھیں، پھر دوبارہ چیک کریں۔':'Write an answer, then check again.'}};
+ let words=aiTokens(text),wordSet=new Set(words.map(aiStem));
+ let rawWords=aiNorm(text).split(' ').filter(Boolean);
+ let keys=aiKeyPoints(idx,pl);
+ let matched=keys.filter(k=>wordSet.has(k.key)||[...wordSet].some(w=>w.length>=4&&k.key.length>=4&&(w.startsWith(k.key)||k.key.startsWith(w))));
+ let matchedKeys=new Set(matched.map(k=>k.key));
+ let missingAll=keys.filter(k=>!matchedKeys.has(k.key));
+ let missingSame=missingAll.filter(k=>ur?/[\u0600-\u06ff]/.test(k.word):/^[a-z0-9]+$/.test(k.word));
+ let missing=(missingSame.length>=3?missingSame:missingAll).slice(0,5);
+ let targetMatches=isLong?Math.max(8,Math.round(maxMarks*1.2)):Math.max(4,Math.round(maxMarks*1.5));
+ let relevance=Math.min(1,matched.length/targetMatches);
+ let targetWords=isLong?110:35;
+ let completeness=Math.min(1,Math.sqrt(rawWords.length/targetWords));
+ let points=text.split(/[\n۔.!?؛;•\-–—]+/).map(x=>x.trim()).filter(x=>x.length>2).length;
+ let targetPoints=isLong?6:3;
+ let structure=Math.min(1,points/targetPoints);
+ let specificity=(/\d/.test(text)?0.5:0)+(/example|for instance|مثال|مثلاً|جیسے/i.test(text)?0.5:0);
+ let uniqueRatio=rawWords.length?new Set(rawWords).size/rawWords.length:0;
+ let ratio=relevance*0.55+completeness*0.25+structure*0.12+specificity*0.08;
+ if(uniqueRatio<0.45)ratio*=0.75;
+ if(rawWords.length<4)ratio=Math.min(ratio,0.1);
+ if(matched.length===0)ratio=Math.min(ratio,0.12);
+ else if(matched.length===1)ratio=Math.min(ratio,0.35);
+ let marks=Math.max(0,Math.min(maxMarks,Math.round(ratio*maxMarks)));
+ if(rawWords.length>=4&&matched.length>=2&&marks===0)marks=1;
+ let pct=maxMarks?marks*100/maxMarks:0;
+ let verdict=pct>=80?(ur?'بہترین جواب':'Excellent answer'):pct>=60?(ur?'اچھا جواب':'Good answer'):pct>=40?(ur?'ٹھیک جواب، مزید نکات لکھیں':'Fair answer, add more points'):(ur?'کمزور جواب، چیپٹر دوبارہ پڑھیں':'Weak answer, revise this chapter');
+ let tip=relevance<0.6?(ur?'چیپٹر کے اہم نکات اپنے جواب میں شامل کریں۔':'Include the main key points of this chapter in your answer.')
+  :completeness<0.7?(ur?'جواب تھوڑا لمبا اور تفصیل سے لکھیں۔':'Write a little longer, with more detail.')
+  :structure<0.7?(ur?'جواب الگ الگ نکات میں لکھیں۔':'Write your answer in separate points.')
+  :(ur?'بہت اچھا، اسی طرح لکھتے رہیں۔':'Very good, keep writing like this.');
+ return{marks:marks,max:maxMarks,matched:matched.slice(0,8).map(k=>k.word),missing:missing.map(k=>k.word),verdict:verdict,tip:tip,words:rawWords.length}}
+function aiFeedbackHtml(res,pl){
+ let ur=pl==='ur';
+ return '<div class="detail '+(res.marks*2>=res.max?'ok':'bad')+'" style="text-align:'+(ur?'right':'left')+'">'
+ +'<p class="badge">🤖 '+(ur?'فوری چیکنگ':'Instant Checking')+': '+res.marks+' / '+res.max+' '+(ur?'نمبر':'marks')+' — '+res.verdict+'</p>'
+ +(res.matched.length?'<p><b>'+(ur?'درست نکات ملے':'Correct points found')+':</b> '+res.matched.map(escH).join('، ')+'</p>':'')
+ +(res.missing.length?'<p><b>'+(ur?'یہ نکات بھی لکھیں':'Also write these points')+':</b> '+res.missing.map(escH).join('، ')+'</p>':'')
+ +'<p><b>'+(ur?'مشورہ':'Tip')+':</b> '+res.tip+'</p>'
+ +'<p class="note">'+(ur?'یہ مفت خودکار لفظی چیکنگ ہے، استاد کے نمبر اس سے مختلف ہو سکتے ہیں۔':'Free automatic keyword checking — a teacher\u2019s marks may differ.')+'</p></div>'}
+function checkWrittenNow(idx,maxMarks,isLong){
+ let pl=paperLang(),box=el('aicheck'+idx);if(!box)return;
+ let res=aiCheckWritten(idx,el('w'+idx)?el('w'+idx).value:'',maxMarks,!!isLong,pl);
+ box.innerHTML=aiFeedbackHtml(res,pl);box.scrollIntoView({behavior:'smooth',block:'nearest'})}
 function submitPaper(){if(!current)return;if(current._submitted){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0);return}current._submitted=true;
 let pl=paperLang(),T=k=>UI[pl][k],score=0;
 let details=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let chosen=sel?+sel.value:-1;let ok=chosen===m.a;if(ok)score++;
 let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('correct'):T('wrong'));
 return `<div class="detail ${cls}"><p class="badge"><span class="qnum">${i+1}</span> ${badge}</p><p class="big">${trQ(m.q,m)}</p><p><b>${T('yourAnswer')}:</b> ${chosen<0?T('notAnswered'):'ABCD'[chosen]+'. '+trO(m.o[chosen],m,chosen)}</p>${ok?'':`<p><b>${T('correctAnswer')}:</b> ${'ABCD'[m.a]}. ${trO(m.o[m.a],m,m.a)}</p>`}</div>`}).join('');
-let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?v.replace(/</g,'&lt;'):T('blank')}</p></div>`}).join('');
+let pat=current._pat||patternFor(selClass,subject);
+let writtenChecks=current.written.map((w,i)=>{let isLong=i>=(current._short?current._short.length:current.written.length);let max=isLong?pat.longMarks:pat.shortMarks;return aiCheckWritten(i,el('w'+i)?el('w'+i).value:'',max,isLong,pl)});
+let writtenScore=writtenChecks.reduce((a,x)=>a+x.marks,0);
+let writtenTotal=writtenChecks.reduce((a,x)=>a+x.max,0);
+let mcqScore=score,mcqTotal=current.mcqs.length;
+let totalScore=mcqScore+writtenScore,totalMarks=mcqTotal+writtenTotal;
+let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?escH(v):T('blank')}</p>${aiFeedbackHtml(writtenChecks[i],pl)}</div>`}).join('');
 let now=new Date();let late=(weeklyMode&&current._weekDate&&current._weekDate<now.toISOString().slice(0,10))?t('late'):t('onTime');
-let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,lang:pl,paperKey:current._paperKey||'',accountId:(getAccount()||{}).id||null,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
+let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score:totalScore,total:totalMarks,mcqScore,mcqTotal,writtenScore,writtenTotal,date:now.toLocaleString(),status:late,lang:pl,paperKey:current._paperKey||'',accountId:(getAccount()||{}).id||null,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})}).then(r=>r.json()).then(j=>{let n=document.getElementById('emailNote');if(n)n.textContent=j.email_queued?'📧 Your result will be emailed to your account email.':'📧 Login with your account so your result can be emailed to you.'}).catch(()=>{})}catch(e){}
 hideAll();let r=el('result');r.classList.remove('hide');r.dir=pl==='ur'?'rtl':'ltr';
-let pct=current.mcqs.length?Math.round(score*100/current.mcqs.length):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
-let correctCount=score;
-r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p><div class="rings"><div class="ring"><small>Correct Answers</small>${correctCount}</div><div class="ring big">${score}<small>${T('obtained')} / ${current.mcqs.length} (${pct}%)</small></div><div class="ring"><small>Total Questions</small>${current.mcqs.length}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button class="noprint" onclick="printOnly('print-result')" style="background:#dc2626">⬇ Result PDF Download / Print</button><button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
+let pct=totalMarks?Math.round(totalScore*100/totalMarks):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
+let correctCount=mcqScore;
+let breakdown=pl==='ur'
+ ?`<div class="scorebox">سارا پیپر: ${totalScore} / ${totalMarks} نمبر (${pct}%)<br><span style="font-size:19px">معروضی: ${mcqScore} / ${mcqTotal} &nbsp;|&nbsp; تحریری: ${writtenScore} / ${writtenTotal}</span></div><p style="text-align:center" class="note">🤖 تحریری جواب فوراً خودکار لفظی چیکنگ سے چیک ہوئے ہیں، استاد کے نمبر مختلف ہو سکتے ہیں۔</p>`
+ :`<div class="scorebox">Whole Paper: ${totalScore} / ${totalMarks} marks (${pct}%)<br><span style="font-size:19px">MCQ: ${mcqScore} / ${mcqTotal} &nbsp;|&nbsp; Written: ${writtenScore} / ${writtenTotal}</span></div><p style="text-align:center" class="note">🤖 Written answers were checked instantly by free automatic keyword checking — a teacher's marks may differ.</p>`;
+r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p>${breakdown}<div class="rings"><div class="ring"><small>Correct MCQs</small>${correctCount} / ${mcqTotal}</div><div class="ring big">${totalScore}<small>${T('obtained')} / ${totalMarks} (${pct}%)</small></div><div class="ring"><small>Written Marks</small>${writtenScore} / ${writtenTotal}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button class="noprint" onclick="printOnly('print-result')" style="background:#dc2626">⬇ Result PDF Download / Print</button><button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
 navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0)}
 function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');navPush({v:'records',label:'My Record'});r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
 r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}

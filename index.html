@@ -133,10 +133,27 @@ html,body{overflow-x:hidden}img{max-width:100%}
 .addots{text-align:center;margin:8px 0}.addots button{width:14px;height:14px;border-radius:50%;border:0;background:#cbd5e1;margin:0 4px;padding:0;cursor:pointer}.addots button.on{background:#e63946}
 @media(min-width:900px){.adslide .adname{font-size:40px}.adslide img{width:140px;height:140px}}
 </style><meta name="google-site-verification" content="N7v8CF_bi6tDaroBEtJliePiqy5mjWFWP9EzeMyjt98">
-<link rel="icon" type="image/png" href="logo.png"><link rel="apple-touch-icon" href="logo.png"></head>
+<style id="card-att-css">
+.idcard{max-width:520px;margin:14px auto;background:linear-gradient(135deg,#0b2a5b,#123a7a 60%,#ff7a1a 160%);color:#fff;border-radius:20px;padding:22px;box-shadow:0 8px 24px #0004;text-align:left}
+.idcard h3{margin:0 0 4px;font-size:26px}.idcard .row{display:flex;gap:16px;align-items:center}
+.idcard img.photo{width:110px;height:110px;border-radius:14px;object-fit:cover;background:#fff;border:3px solid #ff7a1a}
+.idcard img.qr{width:130px;height:130px;background:#fff;border-radius:12px;padding:6px}
+.idcard p{margin:5px 0;font-size:17px}.perfbar{background:#e2e8f0;border-radius:9px;height:22px;overflow:hidden;margin:4px 0 12px}
+.perfbar i{display:block;height:100%;background:linear-gradient(90deg,#0fb5ba,#16a34a)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.statbox{background:#eef4ff;border:2px solid #0b2a5b;border-radius:14px;padding:14px;text-align:center;font-size:18px}
+@media print{
+ .browserbar,.vnav,.searchbar,.vhead,.langbar,footer,.other,#homeAds,#youtubeChannelBox,.hero,.noprint,#announceBar{display:none!important}
+ body.print-paper section,body.print-card section,body.print-result section{display:none!important}
+ body.print-paper #paper{display:block!important}
+ body.print-card #cardPage{display:block!important}
+ body.print-card #attBox,body.print-card #perfBox,body.print-card #cardBtns{display:none!important}
+ body.print-result #result{display:block!important}
+}
+</style><link rel="icon" type="image/png" href="logo.png"><link rel="apple-touch-icon" href="logo.png"></head>
 <body><div class="browserbar"><button type="button" id="navBackBtn" class="bbtn" onclick="navBack()" title="Back" aria-label="Back" disabled>⬅</button><button type="button" id="navFwdBtn" class="bbtn" onclick="navForward()" title="Forward" aria-label="Forward" disabled>➡</button><button type="button" class="bbtn" onclick="navHome()" title="Home" aria-label="Home">🏠</button><div class="addr" id="navAddr">🔒 online-test-pacta.vercel.app — Home</div></div><div class="langbar hide" id="langBar"><div class="langrow"><span class="note" id="paperLangLocked">Paper language: اردو</span></div></div>
 <div id="announceBar" style="display:none;background:#facc15;color:#122;text-align:center;font-weight:900;padding:12px 16px"></div><div id="maintOverlay" style="display:none;position:fixed;inset:0;z-index:9999;background:#0b2a5b;color:#fff;text-align:center;padding:20vh 24px"><h1 id="maintTitle">🛠️ Website Maintenance</h1><p id="maintText" style="font-size:20px">Website is under maintenance. Please come back later.</p></div><div class="vhead"><div class="logo"><img id="siteLogo" src="logo.png" alt="Pacta test 2027 Logo" style="display:block;width:52px;height:52px;border-radius:12px;object-fit:cover"><span class="dots" id="logoDots" style="display:none"><i style="background:#0fb5ba"></i><i style="background:#ff7a1a"></i><i style="background:#ff4f9a"></i><i style="background:#0b2a5b"></i></span><span id="siteNameText">Pacta test 2027</span></div><div class="promo" id="bannerText">Chapter-wise tests — Classes 1 to 10, boost your score!</div></div>
-<nav class="vnav"><a href="#" onclick="back();return false" data-menu="home">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false" data-menu="groups">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false" data-menu="weekly">Weekly Test ▾</a><a href="#" onclick="showPactaPage();return false" data-menu="pectaa">PECTAA Papers ▾</a><a href="#" onclick="showTermPage();return false" data-menu="term">Term Papers ▾</a><a href="#" onclick="showRecords();return false" data-menu="records">Records ▾</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><a href="#" id="navUser" style="display:none" onclick="showProfilePage();return false" title="My Profile"></a><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
+<nav class="vnav"><a href="#" onclick="back();return false" data-menu="home">Home ▾</a><a href="#" onclick="back();setTimeout(()=>el('classes').scrollIntoView(),50);return false" data-menu="groups">Class Groups ▾</a><a href="#" onclick="showWeeklyPage();return false" data-menu="weekly">Weekly Test ▾</a><a href="#" onclick="showPactaPage();return false" data-menu="pectaa">PECTAA Papers ▾</a><a href="#" onclick="showTermPage();return false" data-menu="term">Term Papers ▾</a><a href="#" onclick="showRecords();return false" data-menu="records">Records ▾</a><a href="#" onclick="showCardPage('card');return false">🪪 ID Card</a><a href="#" onclick="showCardPage('att');return false">✔ Attendance</a><a href="#" onclick="showCardPage('perf');return false">📈 Performance</a><a href="#" id="navLogin" onclick="showLoginPage();return false">Login</a><a href="#" id="navUser" style="display:none" onclick="showProfilePage();return false" title="My Profile"></a><a href="#" id="navLogout" style="display:none" onclick="logoutAccount();return false">Logout</a></nav>
 <div class="searchbar"><div class="searchin"><input id="searchInput" type="search" aria-label="Search" placeholder="Search" onkeydown="if(event.key==='Enter')doSearch()"><button type="button" onclick="doSearch()">🔍 Search</button></div></div>
 <div class="crumb homeOnly">Home › <span class="siteNameCrumb">Pacta test 2027</span> › Chapter-wise Test</div>
 <div class="hero homeOnly"><div class="heroleft"><div class="thumb" id="heroThumb"><img id="heroPic" alt="Hero picture" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:16px"><span id="heroThumbText">📝<br>PACTA<br>TEST<br>2027</span></div><div><h2 id="heroTitle"><span class="siteNameCrumb">Pacta test 2027</span> — Classes 1 to 10</h2><div class="stars">★★★★★</div><p id="heroText"><b>574 chapters</b> · <b>5,740 MCQs</b> · Every chapter separate test</p><p id="heroText2">1st, 2nd and 3rd Term papers for Classes 1 to 8. Class 8: Science, Maths, Urdu, English. Other classes: all books.</p></div></div>
@@ -211,6 +228,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <section id="paper" class="card sheet hide"></section>
 <section id="result" class="card hide"></section>
 <section id="records" class="card hide"></section>
+<section id="cardPage" class="card hide"><div id="cardBody"></div><div class="navrow noprint"><button class="backb" onclick="back()">⬅ Back: Home</button><button class="next" onclick="showRecords()">Next: Records ➡</button></div></section>
 </main><div class="other homeOnly"><h3>Other tests in this site:</h3>
 <div class="ocol"><h4>📚 Chapter Test</h4><button class="t1" onclick="back();document.getElementById('home').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🗓️ Weekly Test</h4><button class="t2" onclick="showWeeklyPage()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
@@ -457,7 +475,7 @@ if(st.v==='paper'){if(current&&current._submitted&&window.ONE_ATTEMPT!==false){s
 if(st.v==='result'){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');window.scrollTo(0,0)}else back();return}
 back()}
 navUpdateBtns();
-function hideAll(){['home','groupPage','weeklyPage','pactaPage','termPage','loginPage','profilePage','searchPage','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));document.querySelectorAll('.homeOnly').forEach(x=>x.classList.add('hide'));el('langBar').classList.add('hide')}
+function hideAll(){['home','groupPage','weeklyPage','pactaPage','termPage','loginPage','profilePage','searchPage','form','paper','result','records','cardPage'].forEach(i=>el(i).classList.add('hide'));document.querySelectorAll('.homeOnly').forEach(x=>x.classList.add('hide'));el('langBar').classList.add('hide')}
 function showPage(id){hideAll();el(id).classList.remove('hide');if(id==='home'){document.querySelectorAll('.homeOnly').forEach(x=>x.classList.remove('hide'));navPush({v:'home',label:'Home'})}if(id==='weeklyPage')navPush({v:'weekly',label:'Weekly Test'});if(id==='pactaPage')navPush({v:'pacta',c:selClass,label:'PECTAA Papers'});if(id==='termPage')navPush({v:'term',c:selClass,term:termSel,label:'Term Papers'});window.scrollTo(0,0)}
 function showWeeklyPage(){renderWeekly();el('weeklyPageBody').innerHTML=el('weekly').innerHTML;showPage('weeklyPage')}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
@@ -588,7 +606,7 @@ let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelect
 p.dir=pl==='ur'?'rtl':'ltr';let ur=pl==='ur';let subj=subjNamePaper(subject);
 let L=ur?{board:'پنجاب ایجوکیشن، نصاب، تربیت و جائزہ اتھارٹی',partA:'حصہ اول (معروضی)',partB:'حصہ دوم (تحریری)',obj:'معروضی سوالات',short:'مختصر سوالات',long:'تفصیلی سوالات',total:'کل نمبر',time:'وقت',date:'تاریخ',attemptAll:'تمام سوالات حل کریں۔ ہر سوال کا 1 نمبر ہے۔ درست جواب پر نشان لگائیں۔',attemptShort:'مختصر جواب لکھیں۔',attemptLong:'تفصیلی جواب لکھیں۔',instr:'ہدایات: تمام سوالات غور سے پڑھیں۔ نیلے/کالے قلم کا استعمال کریں۔ معروضی حصے میں صرف ایک درست جواب منتخب کریں۔',qno:'سوال نمبر',marks:'نمبر'}:{board:pat.board+' — Annual Examination',partA:'PART – A (Objective Type)',partB:'PART – B (Subjective Type)',obj:'Multiple Choice Questions',short:'Short Questions',long:'Long Questions',total:'Total Marks',time:'Time Allowed',date:'Date',attemptAll:'Attempt all questions. Each question carries 1 mark. Encircle / tick the correct option.',attemptShort:'Write short answers.',attemptLong:'Write detailed answers.',instr:'Instructions: Read all questions carefully. Use blue/black ink. In Part-A select only one correct option for each question.',qno:'Q.No.',marks:'Marks'};
 let today=new Date().toLocaleDateString(ur?'ur-PK':'en-GB');
-p.innerHTML=navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))+paperYoutubeHtml()+
+p.innerHTML=navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))+'<div class="noprint" style="text-align:center;margin:10px 0"><button type="button" onclick="printOnly(\'print-paper\')" style="background:#dc2626">⬇ Paper PDF Download / Print</button><p class="note">Button dabao, phir Save as PDF choose karo — paper PDF mein mil jayega.</p></div>'+paperYoutubeHtml()+
 `<div class="paperhead"><div class="big">${L.board}</div><h2>${subj} — ${ur?'جماعت':'Class'} ${selClass}</h2>
 <p><b>Part-A: ${pat.obj} ${L.marks} &nbsp;|&nbsp; Part-B: ${pat.total-pat.obj} ${L.marks} &nbsp;|&nbsp; ${L.total}: ${pat.total}</b></p>
 <table><tr><td><b>${T('name')}:</b> ${el('studentName').value}</td><td><b>${T('roll')}:</b> ${el('rollNo').value}</td></tr>
@@ -617,11 +635,78 @@ let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localSto
 hideAll();let r=el('result');r.classList.remove('hide');r.dir=pl==='ur'?'rtl':'ltr';
 let pct=current.mcqs.length?Math.round(score*100/current.mcqs.length):0;let successMsg=pl==='ur'?(pct>=80?'🎉 شاندار! آپ بہترین نمبروں سے کامیاب ہوئے!':pct>=50?'🎉 مبارک ہو! آپ ٹیسٹ میں کامیاب ہوئے!':'💪 کوشش جاری رکھیں! اس چیپٹر کی دوبارہ مشق کریں، آپ کامیاب ہوں گے۔'):(pct>=80?'🎉 Excellent! You succeeded with great marks!':pct>=50?'🎉 Congratulations! You passed the test!':'💪 Keep trying! Practice this chapter again and you will succeed.');
 let correctCount=score;
-r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p><div class="rings"><div class="ring"><small>Correct Answers</small>${correctCount}</div><div class="ring big">${score}<small>${T('obtained')} / ${current.mcqs.length} (${pct}%)</small></div><div class="ring"><small>Total Questions</small>${current.mcqs.length}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
+r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p><div class="rings"><div class="ring"><small>Correct Answers</small>${correctCount}</div><div class="ring big">${score}<small>${T('obtained')} / ${current.mcqs.length} (${pct}%)</small></div><div class="ring"><small>Total Questions</small>${current.mcqs.length}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button class="noprint" onclick="printOnly('print-result')" style="background:#dc2626">⬇ Result PDF Download / Print</button><button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
 navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0)}
 function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');navPush({v:'records',label:'My Record'});r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
 r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}
 function backToResult(){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject})}else back()}
+
+// ---- Student ID Card + Daily Attendance + Performance ----
+function printOnly(cls){let old=document.body.className;document.body.className=(old+' '+cls).trim();window.print();setTimeout(()=>{document.body.className=old},600)}
+function escCard(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+async function showCardPage(which){
+ let acc=requireAccount();if(!acc)return;
+ hideAll();el('cardPage').classList.remove('hide');navPush({v:'card',label:'ID Card / Attendance / Performance'});window.scrollTo(0,0);
+ el('cardBody').innerHTML='<h2>🪪 My ID Card</h2><p class="big">Loading your card, attendance and performance…</p>';
+ let data={records:[],attendance:[],card_code:acc.card_code||''};
+ try{
+   if(acc.token){let r=await fetch(API+'/api/test-mydata?student_id='+acc.id+'&token='+encodeURIComponent(acc.token));let j=await r.json();
+     if(r.ok&&j.ok){data=j;if(j.card_code&&acc.card_code!==j.card_code){acc.card_code=j.card_code;localStorage.setItem('account',JSON.stringify(acc))}}}
+ }catch(e){}
+ if(!data.records.length){try{data.records=(JSON.parse(localStorage.getItem('records')||'[]')).filter(x=>!x.accountId||String(x.accountId)===String(acc.id)).map(x=>({subject:x.subject,chapter:x.chapter,score:x.score,total:x.total,created_at:x.date}))}catch(e){}}
+ renderCardPage(acc,data);
+ if(which==='att')setTimeout(()=>{let b=el('attBox');if(b)b.scrollIntoView()},80);
+ if(which==='perf')setTimeout(()=>{let b=el('perfBox');if(b)b.scrollIntoView()},80);
+}
+function renderCardPage(acc,data){
+ let code=data.card_code||acc.card_code||'';
+ let qr=code?'https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=8&data='+encodeURIComponent(code):'';
+ let today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Karachi'});
+ let att=data.attendance||[];
+ let todayAtt=att.find(a=>String(a.att_date).slice(0,10)===today);
+ let present=att.filter(a=>a.status==='present').length;
+ let attPct=att.length?Math.round(present*100/att.length):0;
+ let recs=data.records||[];
+ let totScore=recs.reduce((a,x)=>a+(+x.score||0),0),totOut=recs.reduce((a,x)=>a+(+x.total||0),0);
+ let avg=totOut?Math.round(totScore*100/totOut):0;
+ let best=recs.length?Math.max.apply(null,recs.map(x=>x.total?Math.round(x.score*100/x.total):0)):0;
+ let bySubj={};recs.forEach(x=>{let k=x.subject||'Test';bySubj[k]=bySubj[k]||{s:0,t:0,n:0};bySubj[k].s+=+x.score||0;bySubj[k].t+=+x.total||0;bySubj[k].n++});
+ let subjRows=Object.keys(bySubj).map(k=>{let v=bySubj[k],pc=v.t?Math.round(v.s*100/v.t):0;
+   return '<p class="big"><b>'+escCard(k)+'</b> — '+v.n+' test(s) — '+v.s+'/'+v.t+' ('+pc+'%)</p><div class="perfbar"><i style="width:'+pc+'%"></i></div>'}).join('');
+ let weak='';let wk=Object.keys(bySubj).sort((a,b)=>((bySubj[a].s/(bySubj[a].t||1))-(bySubj[b].s/(bySubj[b].t||1))))[0];
+ if(wk&&Object.keys(bySubj).length>1)weak='<p class="big">⚠ Sab se zyada mehnat is book mein chahiye: <b>'+escCard(wk)+'</b></p>';
+ el('cardBody').innerHTML=
+ '<h2>🪪 My ID Card</h2>'+
+ '<div class="idcard"><div class="row"><img class="photo" src="'+(acc.picture||'logo.png')+'" alt="Student photo"><div><h3>'+escCard(acc.name)+'</h3>'+
+ '<p>Class '+escCard(acc.class)+' &nbsp;|&nbsp; Roll No. '+escCard(acc.roll)+'</p><p>'+escCard(acc.school)+'</p><p><b>Pacta test 2027</b></p></div></div>'+
+ '<div class="row" style="margin-top:14px;justify-content:space-between"><div><p>Card Code:</p><p style="font-size:20px;font-weight:900;letter-spacing:1px">'+(code?escCard(code):'Login again to get your QR code')+'</p><p>Attendance ke liye ye QR Admin ko dikhao.</p></div>'+
+ (qr?'<img class="qr" src="'+qr+'" alt="Student QR code">':'')+'</div></div>'+
+ '<div id="cardBtns" class="noprint" style="text-align:center"><button type="button" onclick="printOnly(\'print-card\')" style="background:#dc2626">⬇ ID Card PDF Download / Print</button></div>'+
+ '<div id="attBox"><h2>✔ Daily Attendance (Rozana Hazri)</h2>'+
+ '<p class="big">Aaj ('+today+'): <b>'+(todayAtt?(todayAtt.status==='present'?'✔ Present':'✖ Absent'):'Abhi hazri nahi lagi')+'</b></p>'+
+ '<button type="button" onclick="markAttendance()" style="width:100%;font-size:20px;padding:16px">✔ Mark Present Today — Aaj ki Hazri Lagao</button>'+
+ '<p id="attMsg" class="note"></p>'+
+ '<div class="statgrid"><div class="statbox">Present Days<br><b>'+present+'</b></div><div class="statbox">Total Days<br><b>'+att.length+'</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
+ (att.length?'<table><tr><th>Date</th><th>Attendance</th></tr>'+att.slice(0,30).map(a=>'<tr><td>'+escCard(String(a.att_date).slice(0,10))+'</td><td>'+(a.status==='present'?'✔ Present':'✖ Absent')+'</td></tr>').join('')+'</table>':'<p>Abhi koi hazri nahi lagi. Upar wala button dabao.</p>')+
+ '</div>'+
+ '<div id="perfBox"><h2>📈 My Performance (Meri Karkardagi)</h2>'+
+ '<div class="statgrid"><div class="statbox">Tests Given<br><b>'+recs.length+'</b></div><div class="statbox">Total Marks<br><b>'+totScore+'/'+totOut+'</b></div><div class="statbox">Average<br><b>'+avg+'%</b></div><div class="statbox">Best Test<br><b>'+best+'%</b></div><div class="statbox">Attendance<br><b>'+attPct+'%</b></div></div>'+
+ weak+(subjRows||'<p>Abhi koi test nahi diya. Pehle ek chapter test do, phir performance yahan ayegi.</p>')+
+ (recs.length?'<h3>Recent Tests</h3><table><tr><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th></tr>'+recs.slice(0,15).map(x=>'<tr><td>'+escCard(x.subject)+'</td><td>'+escCard(x.chapter)+'</td><td><b>'+x.score+'/'+x.total+'</b></td><td>'+escCard(String(x.created_at||'').slice(0,10))+'</td></tr>').join('')+'</table>':'')+
+ '</div>';
+}
+async function markAttendance(){
+ let acc=getAccount();if(!acc){showLoginPage();return}
+ let m=el('attMsg');if(m)m.textContent='Hazri laga raha hoon…';
+ if(!acc.token){if(m)m.textContent='Pehle Logout karke dobara Login karo, phir hazri lagegi.';return}
+ try{
+  let r=await fetch(API+'/api/test-attendance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc.id,token:acc.token})});
+  let j=await r.json();
+  if(r.ok&&j.ok){await showCardPage('att');let m2=el('attMsg');if(m2)m2.textContent=j.message||'✔ Present marked.'}
+  else if(m)m.textContent=j.error||'Hazri nahi lagi. Dobara try karo.';
+ }catch(e){if(m)m.textContent='Internet check karke dobara try karo.'}
+}
+
 applyLang();
 
 async function registerReminder(){

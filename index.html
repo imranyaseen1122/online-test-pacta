@@ -233,8 +233,8 @@ html,body{overflow-x:hidden}img{max-width:100%}
 </main><div class="other homeOnly"><h3>Other tests in this site:</h3>
 <div class="ocol"><h4>📚 Chapter Test</h4><button class="t1" onclick="back();document.getElementById('home').scrollIntoView()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
 <div class="ocol"><h4>🗓️ Weekly Test</h4><button class="t2" onclick="showWeeklyPage()">✔ Take Test</button><button class="view" onclick="showRecords()">⚡ View Record</button></div>
-<div class="ocol"><h4>🏫 PECTAA Papers — Punjab Schools</h4><button class="t1" onclick="showPactaPage()">✔ PECTAA Pattern Papers</button><button class="view" onclick="showPactaPage(8)">⚡ Class 8 Papers</button></div>
-<div class="ocol"><h4>📅 Term Papers — Class 1 to 8</h4><button class="t2" onclick="showTermPage()">✔ 1st / 2nd / 3rd Term</button><button class="view" onclick="showTermPage(8,1)">⚡ Class 8 Term Paper</button></div>
+<div class="ocol"><h4>🏫 PECTAA Papers — Punjab Schools</h4><button class="t1" onclick="showPactaPage()">✔ PECTAA Pattern Papers</button><button class="view" id="otherPactaBtn" onclick="showPactaPage()">⚡ Class 8 Papers</button></div>
+<div class="ocol"><h4 id="otherTermHead">📅 Term Papers — Class 1 to 8</h4><button class="t2" onclick="showTermPage()">✔ 1st / 2nd / 3rd Term</button><button class="view" id="otherTermBtn" onclick="showTermPage(null,1)">⚡ Class 8 Term Paper</button></div>
 <div class="ocol"><h4>🏆 My Record</h4><button class="t3" onclick="showRecords()">✔ View Record</button><button class="view" onclick="showLoginPage()">⚡ Login</button></div></div>
 <div id="homeAds" class="homeads homeOnly" style="display:none"></div>
 <section id="youtubeChannelBox" class="homeOnly" style="max-width:900px;margin:22px auto 0;padding:0 14px"><div style="background:#fff;border:3px solid #ff0000;border-radius:16px;padding:22px;text-align:center;box-shadow:0 2px 10px #0002"><div style="font-size:44px;line-height:1">▶</div><h3 id="youtubeChannelName" style="margin:8px 0;font-size:26px;color:#c00">Online Test 2027</h3><p style="margin:6px 0 14px">Paper ki videos hamare YouTube channel par dekho.</p><div id="youtubeChannelBtn"><a href="https://www.youtube.com/@OnlineTest2027" target="_blank" rel="noopener" style="display:block;background:#ff0000;color:#fff;font-weight:bold;font-size:19px;padding:15px;border-radius:12px;text-decoration:none">▶ Open YouTube Channel</a></div></div></section>
@@ -244,8 +244,12 @@ html,body{overflow-x:hidden}img{max-width:100%}
 </script>
 
 <script>
-let DATA={},subject='',current=null,selClass='8',lang='en',paperLangSel=localStorage.getItem('paperLang')||'en',langExplicit=false,weeklyMode=false,selWeek=null,WEEKLY=[],weeklyEntry=null,PACTA=[],pactaMode=false,pactaEntry=null,pactaVariant=1,TERM=[],termMode=false,termEntry=null,termSel=1;
+let DATA={},subject='',current=null,selClass=(function(){try{let a=JSON.parse(localStorage.getItem('account')||'null');return(a&&a.class)?String(a.class):'8'}catch(e){return'8'}})(),lang='en',paperLangSel=localStorage.getItem('paperLang')||'en',langExplicit=false,weeklyMode=false,selWeek=null,WEEKLY=[],weeklyEntry=null,PACTA=[],pactaMode=false,pactaEntry=null,pactaVariant=1,TERM=[],termMode=false,termEntry=null,termSel=1;
 const el=id=>document.getElementById(id);
+function myClass(){let a=null;try{a=JSON.parse(localStorage.getItem('account')||'null')}catch(e){}return(a&&a.id&&a.email&&a.class)?String(a.class):null}
+function classAllowed(c){let m=myClass();return !m||String(c)===m}
+function lockToMyClass(){let m=myClass();if(m)selClass=m;return m}
+function guardMyClass(c){let m=myClass();if(!m)return true;if(String(c)===m)return true;selClass=m;alert('This paper is not for your class. Your class is Class '+m+'.');return false}
 const UI={
 en:{title:'📝 Pacta test 2027',sub:'Classes 5 to 10 — All Subjects, Separate Test for Each Class (Class 8: Science, Maths, Urdu, English) | All Chapters | Weekly Chapter-wise Test Every Thursday',langLabel:'Choose Language',langNote:'Only the English book paper is in English. All other subjects papers are in Urdu.',chooseClass:'Choose Class',chooseSubject:'Choose Subject',record:'📊 My Record',friend:'Send this link to a friend — they can enter their own name and take their own test. Records are saved on this phone/browser.',name:'Student Name',school:'School Name',roll:'Roll Number',cls:'Class',chapter:'Chapter',start:'▶ Start Paper',back:'Back',enterDetails:'Enter Your Details First',chapters:'chapters',alert:'Please enter name, school name and roll number',sheet:'TEST SHEET',marks:'Marks',mcqWritten:'MCQ + written',writtenQ:'Written Questions',writeHere:'Tap here and write your answer...',submit:'✔ Submit Paper',result:'Result',correct:'✔ Correct',wrong:'✘ Wrong',question:'Question',correctAnswer:'Correct Answer',home:'🏠 Home',viewRecord:'📊 View Record',testRecord:'📊 Test Record',noTest:'No test taken yet.',subject:'Subject',date:'Date',status:'Status',late:'Late',onTime:'On time / Practice',paperIn:'Paper language: English',paperInUr:'Paper language: Urdu',englishAlways:'English subject paper is always in English.',next:'Next',chooseSubjectFirst:'Please choose a subject first',navHome:'Home',navDetails:'Details',navPaper:'Paper',navResult:'Result',navRecord:'Record',yourAnswer:'Your Answer',skipped:'— Skipped / Not Answered',notAnswered:'Not answered',writtenAnswers:'Your Written Answers',obtained:'Marks Obtained',outOf:'out of',blank:'(blank)'},
 ur:{title:'📝 جماعت 5 سے 10 آن لائن ٹیسٹ',sub:'جماعت 5 سے 10 — سارے مضمون، ہر کلاس کا الگ ٹیسٹ (آٹھویں: سائنس، ریاضی، اردو، انگریزی) | سارے چیپٹر | ہر جمعرات چیپٹر وائز ٹیسٹ',langLabel:'🌐 زبان منتخب کریں / Choose Language',langNote:'ٹیسٹ اردو یا انگریزی میں دیں۔ صرف انگریزی مضمون کا پیپر ہمیشہ انگریزی میں ہوگا۔',chooseClass:'جماعت منتخب کریں',chooseSubject:'مضمون منتخب کریں',record:'📊 میرا ریکارڈ',friend:'یہ لنک دوست کو بھیجیں — وہ اپنا نام لکھ کر اپنا ٹیسٹ دے سکتا ہے۔ ریکارڈ اسی موبائل/براؤزر میں محفوظ ہوتا ہے۔',name:'طالب علم کا نام',school:'سکول کا نام',roll:'رول نمبر',cls:'جماعت',chapter:'چیپٹر',start:'▶ پیپر شروع کریں',back:'واپس',enterDetails:'پہلے اپنی معلومات لکھیں',chapters:'چیپٹر',alert:'براہ کرم نام، سکول کا نام اور رول نمبر لکھیں',sheet:'ٹیسٹ شیٹ',marks:'نمبر',mcqWritten:'معروضی + تحریری',writtenQ:'تحریری سوالات',writeHere:'یہاں دبائیں اور جواب لکھیں...',submit:'✔ پیپر جمع کریں',result:'نتیجہ',correct:'✔ درست',wrong:'✘ غلط',question:'سوال',correctAnswer:'درست جواب',home:'🏠 گھر',viewRecord:'📊 ریکارڈ دیکھیں',testRecord:'📊 ٹیسٹ ریکارڈ',noTest:'ابھی کوئی ٹیسٹ نہیں دیا۔',subject:'مضمون',date:'تاریخ',status:'حالت',late:'Late (دیر سے)',onTime:'وقت پر / مشق',paperIn:'پیپر کی زبان: انگریزی',paperInUr:'پیپر کی زبان: اردو',englishAlways:'انگریزی مضمون کا پیپر ہمیشہ انگریزی میں ہوتا ہے۔',next:'آگے',chooseSubjectFirst:'پہلے مضمون منتخب کریں',navHome:'گھر',navDetails:'معلومات',navPaper:'پیپر',navResult:'نتیجہ',navRecord:'ریکارڈ',yourAnswer:'آپ کا جواب',skipped:'— چھوڑ دیا / جواب نہیں دیا',notAnswered:'جواب نہیں دیا',writtenAnswers:'آپ کے تحریری جوابات',obtained:'حاصل کردہ نمبر',outOf:'میں سے',blank:'(خالی)'}};
@@ -298,7 +302,7 @@ el('lName').textContent=t('name');el('lSchool').textContent=t('school');el('lRol
 el('lClass').textContent=t('cls');el('lChapter').textContent=t('chapter');
 el('studentName').placeholder=t('name');el('schoolName').placeholder=t('school');el('rollNo').placeholder=t('roll');
 el('startBtn').textContent=t('start');renderNavs();
-if(DATA[selClass])renderClasses();
+if(Object.keys(DATA).length)renderClasses();
 if(subject&&!el('form').classList.contains('hide'))fillForm(false);
 if(current&&!el('paper').classList.contains('hide'))renderPaper(true);
 if(!el('records').classList.contains('hide'))showRecords()}
@@ -314,7 +318,7 @@ function shuffled(arr,rnd){let a=arr.slice();for(let i=a.length-1;i>0;i--){let j
 function weeklyChapterIdx(cls,subj,wi){let n=DATA[cls][subj].length;return ((wi*3+ +cls)%n+n)%n}
 
 function pactaPatternText(c){let pat=patternFor(c,'Science');return (c==8?'PECTAA Grade 8':'PECTAA SBA Class '+c)+' pattern — Total '+pat.total+' marks, '+pat.time+', Part-A '+pat.obj+' MCQs, Part-B short '+pat.short+'×'+pat.shortMarks+' + long '+pat.long+'×'+pat.longMarks}
-function showPactaPage(cls){if(cls)selClass=String(cls);renderPacta();showPage('pactaPage')}
+function showPactaPage(cls){let m=lockToMyClass();if(!m&&cls)selClass=String(cls);renderPacta();showPage('pactaPage')}
 
 function paperImgHtml(x){return x&&x.img?'<img src="'+x.img+'" alt="Paper picture" style="width:100%;max-width:640px;max-height:520px;object-fit:contain;border-radius:14px;border:2px solid #0b2a5b;display:block;margin:10px auto">':''}
 function paperPdfHtml(x){if(!x||!x.pdf)return'';let nm=escH(x.pdfName||'paper.pdf');if(!/\.pdf$/i.test(nm))nm+='.pdf';
@@ -325,11 +329,13 @@ function paperYoutubeHtml(){let u=(weeklyEntry&&weeklyEntry.youtube)||(pactaEntr
 function paperCardHtml(x,fn){return '<div class="groupbox" style="text-align:left">'+(x.img?'<img src="'+x.img+'" alt="" style="width:100%;max-height:240px;object-fit:cover;border-radius:10px">':'')
  +'<button onclick="'+fn+'('+x.id+')" style="width:100%">📄 '+escH(x.title)+(x.date?' ('+escH(x.date)+')':'')+'</button>'+ytHtml(x.youtube)+paperPdfHtml(x)+'</div>'}
 function renderPacta(){let b=el('pactaBody');if(!b)return;
+ let m=lockToMyClass();
+ if(m&&![5,6,7,8].includes(+m)){b.innerHTML='<h2>🏫 PECTAA Papers — Class '+m+'</h2><p class="big">No PECTAA paper for Class '+m+'.</p>';return}
  let h='<h2>🏫 PECTAA Papers — Punjab Schools</h2>'
- +'<p class="big">Class-wise PECTAA pattern practice papers for Punjab school students. Class 8 papers first, Classes 5–7 SBA pattern also.</p>'
+ +'<p class="big">'+(m?'PECTAA pattern practice papers for your Class '+m+'.':'Class-wise PECTAA pattern practice papers for Punjab school students. Class 8 papers first, Classes 5–7 SBA pattern also.')+'</p>'
  +'<p><b>Note:</b> These are <b>practice papers on the PECTAA pattern</b>, made from your chapter questions. They are <b>not official PECTAA papers</b>.</p>'
- +'<div class="classtabs" style="display:flex;flex-wrap:wrap;gap:6px">'+[8,5,6,7].map(c=>'<button type="button" class="'+(String(c)===selClass?'':'alt')+'" style="flex:1" onclick="showPactaPage('+c+')">Class '+c+'</button>').join('')+'</div>';
- let c=selClass; if(![5,6,7,8].includes(+c))c='8';
+ +(m?'':'<div class="classtabs" style="display:flex;flex-wrap:wrap;gap:6px">'+[8,5,6,7].map(c=>'<button type="button" class="'+(String(c)===selClass?'':'alt')+'" style="flex:1" onclick="showPactaPage('+c+')">Class '+c+'</button>').join('')+'</div>');
+ let c=m||selClass; if(![5,6,7,8].includes(+c))c='8'; selClass=c;
  h+='<p class="big">👥 Class '+c+' — '+pactaPatternText(c)+'</p>';
  let admin=PACTA.filter(x=>String(x.cls)===String(c));
  if(admin.length)h+='<p class="big">📌 Papers added by Admin — Class '+c+'</p>'+admin.map(x=>paperCardHtml(x,'choosePactaEntry')).join('');
@@ -338,19 +344,19 @@ function renderPacta(){let b=el('pactaBody');if(!b)return;
   +[1,2,3].map(v=>'<button onclick="startPactaFull(\''+c+'\',\''+sub.replace(/'/g,"\\'")+'\','+v+')">🏫 PECTAA Pattern Full Paper '+v+' — '+escH(sub)+'</button>').join('')
   +'<button class="alt" onclick="startPactaChapter(\''+c+'\',\''+sub.replace(/'/g,"\\'")+'\')">📚 Chapter-wise PECTAA Practice — '+escH(sub)+'</button></div>'});
  b.innerHTML=h}
-function startPactaFull(c,sub,v){let acc=requireAccount();if(!acc)return;selClass=String(c);pactaVariant=v||1;
+function startPactaFull(c,sub,v){let acc=requireAccount();if(!acc)return;if(!guardMyClass(c))return;selClass=String(c);pactaVariant=v||1;
  pactaEntry={id:'full'+c+sub+v,cls:String(c),subject:sub,title:'Class '+c+' '+sub+' Full Paper '+pactaVariant,full:true,chapterIdx:-1};pactaMode=true;weeklyMode=false;weeklyEntry=null;choose(sub)}
-function startPactaChapter(c,sub){let acc=requireAccount();if(!acc)return;selClass=String(c);
+function startPactaChapter(c,sub){let acc=requireAccount();if(!acc)return;if(!guardMyClass(c))return;selClass=String(c);
  pactaEntry={id:'chap'+c+sub,cls:String(c),subject:sub,title:'Class '+c+' '+sub+' Chapter Practice',full:false,chapterIdx:0};pactaMode=true;weeklyMode=false;weeklyEntry=null;choose(sub);
  el('chapterSel').innerHTML=DATA[selClass][subject].map((ch,i)=>'<option value="'+i+'">🏫 PECTAA Pattern — '+t('chapter')+' '+(i+1)+': '+chName(ch.ch,ch)+'</option>').join('')}
-function choosePactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
+function choosePactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;if(!guardMyClass(x.cls))return;
  selClass=String(x.cls);
  if(x.img||x.pdf||x.youtube){hideAll();let b=el('pactaBody');b.innerHTML='<h2>🏫 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+(x.full?'Full Paper':'Chapter Paper')+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+ytHtml(x.youtube)+paperPdfHtml(x)
   +'<button style="width:100%" onclick="startPactaEntry('+x.id+')">✔ Start Paper</button>'
   +'<button class="alt" style="width:100%" onclick="showPactaPage('+x.cls+')">⬅ Back: PECTAA Papers</button>';
   el('pactaPage').classList.remove('hide');navPush({v:'pacta',c:selClass,label:x.title});window.scrollTo(0,0);return}
  startPactaEntry(id)}
-function startPactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
+function startPactaEntry(id){let x=PACTA.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;if(!guardMyClass(x.cls))return;
  selClass=String(x.cls);pactaEntry=x;pactaMode=true;pactaVariant=x.variant||1;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
 function buildPactaFullPaper(){let pat=patternFor(selClass,subject);
  let rnd=seedRand('pacta'+selClass+subject+pactaVariant+(pactaEntry?pactaEntry.title:''));
@@ -370,10 +376,12 @@ function buildPactaFullPaper(){let pat=patternFor(selClass,subject);
 
 function termName(t){return ['','1st Term','2nd Term','3rd Term'][t]||t+' Term'}
 function termChapters(c,sub,t){let all=DATA[c][sub]||[];let n=all.length;let a=Math.floor((t-1)*n/3),b=t===3?n:Math.floor(t*n/3);if(b<=a)b=Math.min(n,a+1);return all.slice(a,b)}
-function showTermPage(cls,term){if(cls)selClass=String(cls);if(term)termSel=+term;renderTerm();showPage('termPage')}
-function renderTerm(){let b=el('termBody');if(!b)return;let c=[1,2,3,4,5,6,7,8].includes(+selClass)?String(selClass):'8';selClass=c;
- let h='<h2>📅 Term Papers — Class 1 to 8</h2><p class="big">1st Term, 2nd Term and 3rd Term — every class, every term separate. Papers are added by Admin himself, every paper separate.</p>'
- +'<div class="classtabs" style="display:flex;flex-wrap:wrap;gap:6px">'+[1,2,3,4,5,6,7,8].map(x=>'<button type="button" class="'+(String(x)===c?'':'alt')+'" style="flex:1" onclick="showTermPage('+x+','+termSel+')">Class '+x+'</button>').join('')+'</div>'
+function showTermPage(cls,term){let m=lockToMyClass();if(!m&&cls)selClass=String(cls);if(term)termSel=+term;renderTerm();showPage('termPage')}
+function renderTerm(){let b=el('termBody');if(!b)return;let m=lockToMyClass();
+ if(m&&![1,2,3,4,5,6,7,8].includes(+m)){b.innerHTML='<h2>📅 Term Papers — Class '+m+'</h2><p class="big">No term paper for Class '+m+'.</p>';return}
+ let c=m||([1,2,3,4,5,6,7,8].includes(+selClass)?String(selClass):'8');selClass=c;
+ let h='<h2>📅 Term Papers'+(m?' — Class '+m:' — Class 1 to 8')+'</h2><p class="big">1st Term, 2nd Term and 3rd Term'+(m?' for your class':' — every class')+', every term separate. Papers are added by Admin himself, every paper separate.</p>'
+ +(m?'':'<div class="classtabs" style="display:flex;flex-wrap:wrap;gap:6px">'+[1,2,3,4,5,6,7,8].map(x=>'<button type="button" class="'+(String(x)===c?'':'alt')+'" style="flex:1" onclick="showTermPage('+x+','+termSel+')">Class '+x+'</button>').join('')+'</div>')
  +'<div class="classtabs" style="display:flex;flex-wrap:wrap;gap:6px">'+[1,2,3].map(t=>'<button type="button" class="'+(t===termSel?'':'alt')+'" style="flex:1" onclick="showTermPage('+c+','+t+')">'+termName(t)+'</button>').join('')+'</div>';
  let pat=patternFor(c,'Science');
  h+='<p class="big">👥 Class '+c+' — '+termName(termSel)+' — Total '+pat.total+' marks, '+pat.time+', Part-A '+pat.obj+' MCQs, Part-B short '+pat.short+'×'+pat.shortMarks+' + long '+pat.long+'×'+pat.longMarks+'</p>';
@@ -381,13 +389,13 @@ function renderTerm(){let b=el('termBody');if(!b)return;let c=[1,2,3,4,5,6,7,8].
  if(!admin.length)h+='<div class="groupbox"><div class="grouphead">Class '+c+' — '+termName(termSel)+'</div><p>No paper added yet. Admin will add '+termName(termSel)+' papers for Class '+c+' here — every paper separate.</p></div>';
  else{let subs=[...new Set(admin.map(x=>x.subject))];subs.forEach(sub=>{h+='<div class="groupbox"><div class="grouphead">Class '+c+' — '+subjName(sub)+' — '+termName(termSel)+'</div>'+admin.filter(x=>x.subject===sub).map(x=>paperCardHtml(x,'chooseTermEntry')).join('')+'</div>'})}
  b.innerHTML=h}
-function startTermPaper(c,sub,t){let acc=requireAccount();if(!acc)return;selClass=String(c);termSel=+t;
+function startTermPaper(c,sub,t){let acc=requireAccount();if(!acc)return;if(!guardMyClass(c))return;selClass=String(c);termSel=+t;
  termEntry={id:'term'+c+sub+t,cls:String(c),subject:sub,term:+t,title:'Class '+c+' '+sub+' '+termName(t)+' Paper'};termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(sub)}
-function chooseTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
+function chooseTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;if(!guardMyClass(x.cls))return;
  selClass=String(x.cls);termSel=+x.term||1;termEntry=x;
  if(x.text||x.img||x.pdf||x.youtube||!DATA[x.cls]||!DATA[x.cls][x.subject]){hideAll();let b=el('termBody');b.innerHTML='<h2>📅 '+escH(x.title)+'</h2><p class="big">Class '+x.cls+' — '+subjName(x.subject)+' — '+termName(x.term)+(x.date?' — '+escH(x.date):'')+'</p>'+paperImgHtml(x)+ytHtml(x.youtube)+paperPdfHtml(x)+(x.text?'<div class="preview" style="white-space:pre-wrap;text-align:left">'+escH(x.text)+'</div>':(x.img||x.pdf?'':'<p>No questions added in this paper yet. Admin will add them.</p>'))+((DATA[x.cls]&&DATA[x.cls][x.subject]&&!x.text)?'<button style="width:100%" onclick="startTermEntry('+x.id+')">✔ Start Paper</button>':'')+'<button class="alt" style="width:100%" onclick="showTermPage('+x.cls+','+x.term+')">⬅ Back: Term Papers</button>';el('termPage').classList.remove('hide');navPush({v:'term',c:selClass,term:termSel,label:x.title});window.scrollTo(0,0);return}
  termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
-function startTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;
+function startTermEntry(id){let x=TERM.find(y=>String(y.id)===String(id));if(!x)return;let acc=requireAccount();if(!acc)return;if(!guardMyClass(x.cls))return;
  selClass=String(x.cls);termSel=+x.term||1;termEntry=x;termMode=true;pactaMode=false;pactaEntry=null;weeklyMode=false;weeklyEntry=null;choose(x.subject)}
 function buildTermPaper(){let pat=patternFor(selClass,subject);let t=termEntry?+termEntry.term:termSel;
  let rnd=seedRand('term'+selClass+subject+t+(termEntry?termEntry.title:''));
@@ -406,22 +414,32 @@ function buildTermPaper(){let pat=patternFor(selClass,subject);let t=termEntry?+
  return{ch:termName(t)+' Paper — Class '+selClass+' '+subject,mcqs:mcqs,written:[...short,...long],writtenUr:[...shortUr,...longUr],_short:short,_long:long,_pat:pat}}
 
 function renderWeekly(){let w=el('weekly');if(!w)return;
-w.innerHTML=`<div class="weekly"><p class="big">🗓️ Weekly Tests — Every Class Group</p>
+let m=lockToMyClass();
+w.innerHTML=`<div class="weekly"><p class="big">🗓️ Weekly Tests${m?' — Class '+m+' Group':' — Every Class Group'}</p>
 <p>Weekly test is prepared by Admin himself. A missed weekly test stays here — you can take it any day, late, until Admin deletes it.</p>`+
-[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+(m?[+m]:[1,2,3,4,5,6,7,8,9,10]).map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 return `<div class="groupbox"><button type="button" class="grouphead" style="width:100%;cursor:pointer" onclick="openGroup(${c})">👥 Class ${c} Group — Weekly Test ➡</button>`+
 (list.length?list.map(x=>`<button onclick="chooseWeeklyEntry(${x.id})">🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date})</button>`+ytHtml(x.youtube)).join(''):'<p>No weekly test for Class '+c+' yet.</p>')+'</div>'}).join('')+'</div>'}
-function chooseWeeklyEntry(id){let x=WEEKLY.find(y=>y.id===id);if(!x)return;selClass=String(x.cls);weeklyEntry=x;weeklyMode=true;renderClasses();choose(x.subject)}
-function renderClasses(){let cs=['1','2','3','4','5','6','7','8','9','10'];
+function chooseWeeklyEntry(id){let x=WEEKLY.find(y=>y.id===id);if(!x)return;if(!guardMyClass(x.cls))return;selClass=String(x.cls);weeklyEntry=x;weeklyMode=true;renderClasses();choose(x.subject)}
+function renderClasses(){let m=lockToMyClass();let cs=m?[m]:['1','2','3','4','5','6','7','8','9','10'];
+if(el('chooseClass'))el('chooseClass').textContent=m?('👥 My Class '+m+' Group'):t('chooseClass');
+if(m){if(el('bannerText'))el('bannerText').textContent='Chapter-wise tests — Class '+m+', boost your score!';
+if(el('heroTitle'))el('heroTitle').textContent='Pacta test 2027 — Class '+m;
+if(el('heroText2'))el('heroText2').textContent='Chapter, weekly, PECTAA and term papers for your Class '+m+' only.';
+if(el('otherPactaBtn'))el('otherPactaBtn').textContent='⚡ Class '+m+' Papers';
+if(el('otherTermHead'))el('otherTermHead').textContent='📅 Term Papers — Class '+m;
+if(el('otherTermBtn'))el('otherTermBtn').textContent='⚡ Class '+m+' Term Paper';
+if(el('aboutText'))el('aboutText').textContent='Pacta test 2027 — chapter-wise tests for Class '+m+', Mailsi, District Vehari.';
+if(el('footerText'))el('footerText').textContent='Pacta test 2027 — chapter-wise tests for Class '+m+'.';}
 el('classes').className='classgrid';
 el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="openGroup('${c}')">${lang==='ur'?'جماعت':'Class'} ${c} Group</button>`).join('');
 el('chooseSubject').textContent=t('chooseSubject')+' — '+(lang==='ur'?'جماعت':'Class')+' '+selClass;
-el('subjects').innerHTML=(DATA[selClass]?Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;weeklyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join(''):'<p>Class '+selClass+' term papers are below — tap Term Papers. Chapter tests: Classes 5 to 10.</p><button class="alt" style="width:100%" onclick="showTermPage('+selClass+',1)">📅 Term Papers — Class '+selClass+'</button>');renderWeekly()}
+el('subjects').innerHTML=(DATA[selClass]?Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;weeklyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join(''):'<p>Class '+selClass+' term papers are below — tap Term Papers.</p><button class="alt" style="width:100%" onclick="showTermPage('+selClass+',1)">📅 Term Papers — Class '+selClass+'</button>');renderWeekly()}
 
 let ADIDX=0,ADTIMER=null;
 function adEscH(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
 function renderHomeAds(list){
- let ads=(list||[]).filter(a=>a&&a.on&&a.name);let box=el('homeAds');if(!box)return;
+ let ads=(list||[]).filter(a=>a&&a.on&&a.name&&classAllowed(a.cls));let box=el('homeAds');if(!box)return;
  if(!ads.length){box.style.display='none';box.innerHTML='';return}
  box.style.display='';
  box.innerHTML=ads.map((a,i)=>'<div class="adslide'+(i===0?' on':'')+'"><div style="font-size:20px;font-weight:900">🏆 FULL MARKS 🏆</div>'
@@ -442,8 +460,8 @@ fetch('data.json?v=20261217j',{cache:'no-store'}).then(r=>r.json()).then(async d
 try{let j=await (await fetch('https://ronaq-deals.vercel.app/api/test-questions')).json();
 renderHomeAds([].concat((j.overrides&&j.overrides.home_ads&&j.overrides.home_ads.list)||[],Object.keys(j.overrides||{}).filter(k=>k.indexOf('home_ad_')===0).map(k=>j.overrides[k]).filter(a=>a&&!a.deleted)));WEEKLY=(j.overrides&&j.overrides.weekly_list&&j.overrides.weekly_list.list)||[];PACTA=(j.overrides&&j.overrides.pacta_papers&&j.overrides.pacta_papers.list)||[];TERM=(j.overrides&&j.overrides.term_papers&&j.overrides.term_papers.list)||[];Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'||k==='pacta_papers'||k==='term_papers'||k==='home_ads'||k.indexOf('home_ad_')===0)return;let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
 applyLang()});
-function setClass(c){selClass=String(c);renderClasses()}
-function openGroup(c){selClass=String(c);renderClasses();hideAll();let g=el('groupPage');g.classList.remove('hide');
+function setClass(c){if(!classAllowed(c)){lockToMyClass()}else selClass=String(c);renderClasses()}
+function openGroup(c){let m=myClass();if(m)c=m;selClass=String(c);renderClasses();hideAll();let g=el('groupPage');g.classList.remove('hide');
 let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 let prev=+c>1?+c-1:10,next=+c<10?+c+1:1;
 g.innerHTML='<div class="grouphead">👥 Class '+c+' Group</div>'
@@ -451,7 +469,7 @@ g.innerHTML='<div class="grouphead">👥 Class '+c+' Group</div>'
 +(list.length?list.map(x=>'<button onclick="chooseWeeklyEntry('+x.id+')">🗓️ '+x.title+' — '+subjName(x.subject)+': '+chName(x.chapterName)+' ('+x.date+')</button>').join(''):'<p>No weekly test for Class '+c+' yet. Admin will prepare and publish it here.</p>')
 +(+c<=8?'<button class="alt" style="width:100%" onclick="showTermPage('+c+',1)">📅 Term Papers — Class '+c+' (1st / 2nd / 3rd Term)</button>':'')+'<p class="big">📚 Subjects & Chapters — Class '+c+'</p>'
 +Object.keys(DATA[selClass]||{}).map(s=>'<button onclick="weeklyMode=false;weeklyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;choose(\''+s+'\')">'+subjName(s)+' ('+DATA[selClass][s].length+' '+t('chapters')+')</button>').join('')
-+(DATA[selClass]?'':'<p>Class '+c+' papers are in Term Papers above. All classes 1 to 10 are open for you.</p>')+'<div class="navrow"><button class="backb" onclick="openGroup('+prev+')">⬅ Back: Class '+prev+' Group</button><button class="next" onclick="openGroup('+next+')">Next: Class '+next+' Group ➡</button></div>'
+ +(DATA[selClass]?'':'<p>Class '+c+' papers are in Term Papers above.</p>')+(m?'':'<div class="navrow"><button class="backb" onclick="openGroup('+prev+')">⬅ Back: Class '+prev+' Group</button><button class="next" onclick="openGroup('+next+')">Next: Class '+next+' Group ➡</button></div>')
 +'<button class="alt" style="width:100%" onclick="back()">⬅ Home</button>';
 navPush({v:'group',c:String(c),label:'Class '+c+' Group'});window.scrollTo(0,0)}
 let NAV_STACK=[{v:'home',label:'Home'}],NAV_IDX=0,NAV_RESTORING=false;
@@ -472,7 +490,7 @@ if(st.v==='profile')return showProfilePage();
 if(st.v==='search'){el('searchInput').value=st.q||'';return doSearch(true)}
 if(st.v==='records')return showRecords();
 if(st.v==='inbox')return showInboxPage();
-if(st.v==='form'){subject=st.subject;selClass=String(st.c||selClass);weeklyMode=!!st.weekly;weeklyEntry=null;if(st.weeklyId){let x=WEEKLY.find(y=>y.id===st.weeklyId);if(x)weeklyEntry=x}hideAll();el('form').classList.remove('hide');applyLang();fillForm(false);let acc=getAccount();if(acc){el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}window.scrollTo(0,0);return}
+if(st.v==='form'){subject=st.subject;selClass=String(st.c||selClass);lockToMyClass();weeklyMode=!!st.weekly;weeklyEntry=null;if(st.weeklyId){let x=WEEKLY.find(y=>y.id===st.weeklyId);if(x)weeklyEntry=x}hideAll();el('form').classList.remove('hide');applyLang();fillForm(false);let acc=getAccount();if(acc){el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}window.scrollTo(0,0);return}
 if(st.v==='paper'){if(current&&current._submitted&&window.ONE_ATTEMPT!==false){showAlreadyGiven(current.ch)}else if(current){showPaper();window.scrollTo(0,0)}else back();return}
 if(st.v==='result'){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');window.scrollTo(0,0)}else back();return}
 back()}
@@ -493,7 +511,7 @@ function nextFromHome(){if(!subject){alert(t('chooseSubjectFirst'));return}choos
 function backToForm(){hideAll();el('form').classList.remove('hide');applyLang();navPush({v:'form',subject:subject,c:selClass,weekly:weeklyMode,weeklyId:weeklyEntry?weeklyEntry.id:null,label:subject+' — Class '+selClass})}
 function backToPaper(){if(current&&current._submitted&&window.ONE_ATTEMPT!==false){showAlreadyGiven(current.ch)}else if(current){showPaper();navPush({v:'paper',label:'Paper — '+subject})}else back()}
 
-function choose(s){let acc=requireAccount();if(!acc)return;subject=s;selClass=String(DATA[selClass]&&DATA[selClass][s]?selClass:(acc.class||selClass)); /* logged-in student can give any class 1-10 test */
+function choose(s){let acc=requireAccount();if(!acc)return;subject=s;selClass=String(acc.class||selClass); /* student sees only the class chosen in the account */ if(DATA[selClass]&&!DATA[selClass][s]&&!weeklyMode&&!termMode){alert('This subject is not in your Class '+selClass+'.');back();return}
 hideAll();el('form').classList.remove('hide');applyLang();fillForm(true);
 el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||'';navPush({v:'form',subject:s,c:selClass,weekly:weeklyMode,weeklyId:weeklyEntry?weeklyEntry.id:null,label:s+' — Class '+selClass})}
 function fillForm(resetChapter){let prev=el('chapterSel').value;
@@ -721,7 +739,7 @@ let breakdown=pl==='ur'
 r.innerHTML=`<h2 style="text-align:center">Your score is:</h2><p style="text-align:center" class="big">${successMsg}</p>${breakdown}<div class="rings"><div class="ring"><small>Correct MCQs</small>${correctCount} / ${mcqTotal}</div><div class="ring big">${totalScore}<small>${T('obtained')} / ${totalMarks} (${pct}%)</small></div><div class="ring"><small>Written Marks</small>${writtenScore} / ${writtenTotal}</div></div><p style="text-align:center"><button onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='✔ Link Copied'">Share your score — Copy Link</button></p><p id="emailNote" style="text-align:center" class="big">📧 Your result is being saved to your account record...</p><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch,current)}<br>${rec.date} — ${late}</p><h3>✔ Answer Keys:</h3><div class="akgrid">${details}</div><h3>${T('writtenAnswers')}</h3>${writtenAns}<button class="noprint" onclick="downloadResultPDF(this)" style="background:#dc2626">⬇ Result PDF Download</button><p class="note noprint" style="text-align:center">Button dabao — Result PDF seedha download ho jayega.</p><button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
 navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0)}
 function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');navPush({v:'records',label:'My Record'});r.dir='ltr';let all=JSON.parse(localStorage.getItem('records')||'[]');
-r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}
+r.innerHTML='<h2>'+t('testRecord')+' — Class Groups</h2>'+(all.length?(myClass()?[+myClass()]:[1,2,3,4,5,6,7,8,9,10]).map(c=>{let list=all.filter(x=>String(x.cls||8)===String(c)).slice().reverse();return list.length?`<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Records (${list.length})</div><table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${list.map(x=>`<tr><td>${x.name} (${x.roll})</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table></div>`:''}).join(''):'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}
 function backToResult(){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject})}else back()}
 
 // ---- Student ID Card + Daily Attendance + Performance ----
@@ -951,7 +969,7 @@ function updateNavAuth(){let s=null;try{s=JSON.parse(localStorage.getItem('accou
  if(s&&s.name){if(nl)nl.style.display='none';if(fl)fl.style.display='none';if(nu){nu.style.display='';nu.innerHTML=(s.picture?'<img class="profimg" src="'+s.picture+'" alt="">':'👤 ')+s.name.replace(/</g,'&lt;')}if(no)no.style.display=''}
  else{if(nl)nl.style.display='';if(fl)fl.style.display='';if(nu)nu.style.display='none';if(no)no.style.display='none'}}
 function showAccount(){updateNavAuth();let s=JSON.parse(localStorage.getItem('account')||'null');
- if(s){el('accStatus').textContent='✔ Logged in: '+s.name+' — Class '+s.class+' — '+s.school+' — Roll '+s.roll;el('accForm').style.display='none';el('accMsg').innerHTML='All Classes 1 to 10 papers are open for you — chapter, weekly, PECTAA and term papers. <button class="alt" onclick="logoutAccount()">Logout</button>';
+ if(s){el('accStatus').textContent='✔ Logged in: '+s.name+' — Class '+s.class+' — '+s.school+' — Roll '+s.roll;el('accForm').style.display='none';el('accMsg').innerHTML='Only your Class '+s.class+' papers are open for you — chapter, weekly, PECTAA and term papers. <button class="alt" onclick="logoutAccount()">Logout</button>';lockToMyClass();if(Object.keys(DATA).length)renderClasses();
   if(el('studentName')){el('studentName').value=s.name;el('schoolName').value=s.school;el('rollNo').value=s.roll}}}
 let accPicData='';
 function accPicChosen(inp){let f=inp.files&&inp.files[0];if(!f)return;let img=new Image(),url=URL.createObjectURL(f);
@@ -980,17 +998,17 @@ async function loginAccount(){
  if(!password){msg.textContent='Please write your password.';el('loginPass').focus();return}
  msg.textContent='Logging in...';
  try{let r=await fetch(API+'/api/test-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,password:password})});let j=await r.json();
-  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Login done. Welcome, '+j.student.name+'!';showAccount();back()}
+  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Login done. Welcome, '+j.student.name+'!';showAccount();if(Object.keys(DATA).length)renderClasses();back()}
   else msg.textContent='Email or password is wrong. Check the same email and password you set at account creation. Forgot password? Ask Admin to reset it.';
  }catch(e){msg.textContent='Login failed. Check internet and try again.'}
 }
 el('loginPass').addEventListener('keydown',e=>{if(e.key==='Enter')loginAccount()});
 el('loginEmail').addEventListener('keydown',e=>{if(e.key==='Enter')el('loginPass').focus()});
 function escH(x){return String(x||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-function doSearch(restore){let q=el('searchInput').value.trim();if(!q){alert('Write search: Class 8 paper, Science, or chapter name');return}
+function doSearch(restore){let q=el('searchInput').value.trim();if(!q){alert('Write search: '+(myClass()?'Class '+myClass()+' paper':'Class 8 paper')+', Science, or chapter name');return}
  let ql=q.toLowerCase();
  let urduClass={'پہلی':'1','دوسری':'2','تیسری':'3','چوتھی':'4','پانچویں':'5','چھٹی':'6','ساتویں':'7','آٹھویں':'8','نویں':'9','دسویں':'10'};
- let cls=null;for(let k in urduClass)if(ql.includes(k))cls=urduClass[k];
+ let cls=myClass();if(!cls){for(let k in urduClass)if(ql.includes(k))cls=urduClass[k];}
  let m=ql.match(/\b(10|[1-9])(?:th|st|nd|rd)?\b/);if(!cls&&m)cls=m[1];
  let syn={'science':'سائنس','maths':'ریاضی','math':'ریاضی','english':'انگریزی','urdu':'اردو','history':'تاریخ','geography':'جغرافیہ','arabic':'عربی','islamiat':'اسلامیات','computer':'کمپیوٹر','physics':'طبیعیات','chemistry':'کیمیا','biology':'حیاتیات'};
  let pactaQ=/pacta|pectaa|پیکٹا/.test(ql);let termM=ql.match(/\b(1st|2nd|3rd|first|second|third|1|2|3)\s*(term|tram)\b/)||ql.match(/\b(term|tram)\s*(1|2|3)\b/);let termQ=!!termM||/term paper|tram paper|ٹرم/.test(ql);let termNo=termM?({'1st':1,'first':1,'2nd':2,'second':2,'3rd':3,'third':3}[termM[1]]||+termM[1]||+termM[2]||1):1;if(termQ&&cls&&+cls<=3&&!ql.match(/class\s*\d/))cls=null;let words=ql.replace(/\b(class|paper|test|chapter|weekly|pacta|pectaa|term|tram|1st|2nd|3rd|first|second|third|the|of|in|th)\b/g,' ').replace(/پیکٹا/g,' ').replace(/\b(10|[1-9])\b/g,' ').split(/\s+/).filter(w=>w.length>1);
@@ -1008,7 +1026,7 @@ function doSearch(restore){let q=el('searchInput').value.trim();if(!q){alert('Wr
  let h='';
  if(pactaQ){h+='<button class="alt sres" onclick="showPactaPage('+(cls||8)+')">🏫 Open PECTAA Papers — Punjab Schools (Class '+(cls||8)+')</button>';
   pactaList.forEach(x=>{h+='<button class="sres" onclick="choosePactaEntry('+x.id+')">🏫 PECTAA Paper — Class '+x.cls+' '+escH(x.subject)+': '+escH(x.title)+'</button>'});
-  [8,5,6,7].filter(c=>!cls||String(c)===cls).forEach(c=>{Object.keys(DATA[c]||{}).forEach(sub=>{if(words.length&&!words.every(w=>sub.toLowerCase().includes(w)))return;
+  [8,5,6,7].filter(c=>classAllowed(c)&&(!cls||String(c)===cls)).forEach(c=>{Object.keys(DATA[c]||{}).forEach(sub=>{if(words.length&&!words.every(w=>sub.toLowerCase().includes(w)))return;
    h+='<button class="sres" onclick="startPactaFull(\''+c+'\',\''+sub.replace(/'/g,"\\'")+'\',1)">🏫 PECTAA Pattern Full Paper — Class '+c+' '+escH(sub)+'</button>'})})}
  if(termQ){h+='<button class="alt sres" onclick="showTermPage('+(cls&&+cls<=8?cls:8)+','+termNo+')">📅 Open '+termName(termNo)+' Papers — Class '+(cls&&+cls<=8?cls:8)+'</button>';
   termList.forEach(x=>{h+='<button class="sres" onclick="chooseTermEntry('+x.id+')">📅 '+termName(x.term)+' Paper — Class '+x.cls+' '+escH(x.subject)+': '+escH(x.title)+'</button>'})}
@@ -1019,9 +1037,9 @@ function doSearch(restore){let q=el('searchInput').value.trim();if(!q){alert('Wr
   if(key!==last){last=key;h+='<p class="big">Class '+r.c+' — '+escH(subjName(r.sub))+'</p>'}
   h+='<button class="sres" onclick="searchOpen(\''+r.c+'\',\''+r.sub.replace(/'/g,"\\'")+'\','+r.i+')">📝 Class '+r.c+' '+escH(r.sub)+' — Chapter '+(r.i+1)+': '+escH(r.ch)+(r.chu?' / '+escH(r.chu):'')+'</button>'});
  if(out.length>300)h+='<p>Showing first 300. Write subject or chapter name to find quickly.</p>';
- if(!out.length&&!wk.length&&!pactaQ&&!termQ)h='<p>No paper found. Try: Class 8 paper, Science, Maths, or chapter name.</p>';
+ if(!out.length&&!wk.length&&!pactaQ&&!termQ)h='<p>No paper found. Try: '+(myClass()?'Class '+myClass()+' paper':'Class 8 paper')+', Science, Maths, or chapter name.</p>';
  el('searchResults').innerHTML=h;window.scrollTo(0,0)}
-function searchOpen(c,sub,ci){let acc=requireAccount();if(!acc)return;selClass=String(c);subject=sub;weeklyMode=false;weeklyEntry=null;renderClasses();
+function searchOpen(c,sub,ci){let acc=requireAccount();if(!acc)return;if(!guardMyClass(c))return;selClass=String(c);subject=sub;weeklyMode=false;weeklyEntry=null;renderClasses();
  hideAll();el('form').classList.remove('hide');applyLang();fillForm(true);el('chapterSel').value=String(ci);
  el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||'';
  navPush({v:'form',subject:sub,c:selClass,weekly:false,label:sub+' — Class '+selClass});window.scrollTo(0,0)}
@@ -1047,7 +1065,7 @@ async function saveProfile(){let s=getAccount(),msg=el('profMsg');if(!s){showLog
  if(b.new_password&&!b.current_password){msg.textContent='Write current password to change password.';return}
  msg.textContent='Saving...';
  try{let r=await fetch(API+'/api/test-profile',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});let j=await r.json();
-  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Profile saved! Picture is now on home page.';updateNavAuth();showAccount();setTimeout(()=>{back()},900)}
+  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Profile saved! Picture is now on home page.';updateNavAuth();showAccount();if(Object.keys(DATA).length)renderClasses();setTimeout(()=>{back()},900)}
   else msg.textContent=j.error||'Could not save profile.';
  }catch(e){msg.textContent='Could not save. Check internet and try again.'}}
 
@@ -1094,6 +1112,7 @@ function applyDesign(d){if(!d)return;try{
  var af=document.getElementById('accForm'),as=document.getElementById('accStatus');
  if(d.registrationOff){if(af)af.style.display='none';if(as)as.textContent='🔒 Registration is closed by Admin. If you already have an account, please Login.'}
  else{if(af)af.style.display='';}
+ if(typeof renderClasses==='function'&&typeof DATA!=='undefined'&&Object.keys(DATA).length)renderClasses();
 }catch(e){}}
 try{applyDesign(JSON.parse(localStorage.getItem('siteDesign')||'null'))}catch(e){}
 fetch('https://ronaq-deals.vercel.app/api/test-questions').then(function(r){return r.json()}).then(function(j){var d=j&&j.overrides&&j.overrides.site_design;if(d){localStorage.setItem('siteDesign',JSON.stringify(d));applyDesign(d)}else{localStorage.removeItem('siteDesign')}}).catch(function(){});

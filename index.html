@@ -580,6 +580,17 @@ function buildFullPaper(base){let pat=patternFor(selClass,subject);
  let long=(base.written||[]).slice(2,3);
  pat=Object.assign({},pat,{obj:mcqs.length,short:short.length,long:long.length,total:mcqs.length+short.length*pat.shortMarks+long.length*pat.longMarks});
  let wu=base.wu||[];return{ch:base.ch,chu:base.chu,mcqs:mcqs,written:[...short,...long],writtenUr:[...wu.slice(0,2),...wu.slice(2,3)],_short:short,_long:long,_pat:pat}}
+
+function buildCustomWeekly(paper){
+ let mcqs=paper.mcqs.map(m=>({q:m.q,o:m.o,a:m.a,qu:m.q,ou:m.o}));
+ let written=[],keys=[],marks=[],sections=[];
+ (paper.sections||[]).forEach(sec=>{
+  let idxs=[];
+  sec.items.forEach(it=>{idxs.push(written.length);written.push(it.q);keys.push(it.ans||'');marks.push(it.marks||sec.marksEach||10)});
+  sections.push({title:sec.title,note:sec.note||'',choose:sec.choose||0,items:idxs,total:sec.total});
+ });
+ let pat={board:'Weekly Test',total:paper.total||100,time:paper.time||'3 Hours',obj:mcqs.length,short:0,shortMarks:0,long:0,longMarks:0,objTime:'30 Minutes'};
+ return{ch:paper.chapter||'Weekly Test',mcqs:mcqs,written:written,writtenUr:written.slice(),_short:[],_long:[],_pat:pat,_custom:true,_sections:sections,_marks:marks,_keys:keys}}
 window.ONE_ATTEMPT=true; /* Admin setting, default ON: one account opens one paper only once */
 function paperKeyNow(){
  if(weeklyMode&&weeklyEntry)return 'weekly:'+weeklyEntry.id;
@@ -604,7 +615,7 @@ function showAlreadyGiven(title){
 async function startPaper(){let acc=requireAccount();if(!acc)return;if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
 let base=DATA[selClass][subject][Math.max(0,+el('chapterSel').value)];
-current=termMode?buildTermPaper():(pactaMode&&pactaEntry&&pactaEntry.full)?buildPactaFullPaper():buildFullPaper(base);
+current=(weeklyMode&&weeklyEntry&&weeklyEntry.paper)?buildCustomWeekly(weeklyEntry.paper):termMode?buildTermPaper():(pactaMode&&pactaEntry&&pactaEntry.full)?buildPactaFullPaper():buildFullPaper(base);
 if(pactaMode&&pactaEntry&&!pactaEntry.full)current.ch=base.ch+' — PECTAA Pattern Practice Paper: '+pactaEntry.title;
 if(weeklyMode&&weeklyEntry){current.ch=base.ch+' — Weekly Test: '+weeklyEntry.title+' ('+weeklyEntry.date+')';current._weekDate=weeklyEntry.date}
 current._paperKey=paperKeyNow();
@@ -637,11 +648,13 @@ p.innerHTML=navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult')
 <h3 class="sect">${L.partA}<br>${L.obj} — ${pat.obj} × 1 = ${pat.obj} ${L.marks} &nbsp;|&nbsp; ${L.time}: ${pat.objTime}</h3>
 <p class="big">${L.qno} 1. ${L.attemptAll}</p>`+
 ch.mcqs.map((m,i)=>`<div><p class="big">(${i+1}) ${trQ(m.q,m)} <span style="float:${ur?'left':'right'}">[1]</span></p>${m.o.map((o,j)=>`<label class="opt"><input type="radio" name="q${i}" value="${j}"${sel[i]==j?' checked':''}> ${'ABCD'[j]}. ${trO(o,m,j)}</label>`).join('')}</div>`).join('')+
-`<h3 class="sect">${L.partB} — ${pat.total-pat.obj} ${L.marks}</h3>
-<p class="big">${L.qno} 2. ${L.short} (${pat.short} × ${pat.shortMarks} = ${pat.short*pat.shortMarks}) — ${L.attemptShort}</p>`+
+`<h3 class="sect">${L.partB} — ${pat.total-pat.obj} ${L.marks}</h3>`+
+(ch._custom?ch._sections.map((sec,si)=>`<p class="big">${L.qno} ${si+2}. ${sec.title} (${sec.total} ${L.marks})${sec.note?' — '+sec.note:''}</p>`+
+ sec.items.map((wi,ii)=>`<p class="big">(${ii+1}) ${trWritten(ch.written[wi],wi)} <span style="float:${ur?'left':'right'}">[${ch._marks[wi]}]</span></p><textarea id="w${wi}" rows="${ch._marks[wi]>=10?7:3}" placeholder="${T('writeHere')}">${wr[wi]||''}</textarea><button type="button" class="alt noprint" onclick="checkWrittenNow(${wi},${ch._marks[wi]},${ch._marks[wi]>=10?1:0})">🤖 ${ur?'جواب فوراً چیک کریں':'Check Answer Now'}</button><div id="aicheck${wi}"></div>`).join('')).join('')
+:`<p class="big">${L.qno} 2. ${L.short} (${pat.short} × ${pat.shortMarks} = ${pat.short*pat.shortMarks}) — ${L.attemptShort}</p>`+
 ch._short.map((w,i)=>`<p class="big">(${i+1}) ${trWritten(w,i)} <span style="float:${ur?'left':'right'}">[${pat.shortMarks}]</span></p><textarea id="w${i}" rows="3" placeholder="${T('writeHere')}">${wr[i]||''}</textarea><button type="button" class="alt noprint" onclick="checkWrittenNow(${i},${pat.shortMarks},0)">🤖 ${ur?'جواب فوراً چیک کریں':'Check Answer Now'}</button><div id="aicheck${i}"></div>`).join('')+
 `<p class="big">${L.qno} 3. ${L.long} (${pat.long} × ${pat.longMarks} = ${pat.long*pat.longMarks}) — ${L.attemptLong}</p>`+
-ch._long.map((w,i)=>{let wi=ch._short.length+i;return `<p class="big">(${i+1}) ${trWritten(w,wi)} <span style="float:${ur?'left':'right'}">[${pat.longMarks}]</span></p><textarea id="w${wi}" rows="6" placeholder="${T('writeHere')}">${wr[wi]||''}</textarea><button type="button" class="alt noprint" onclick="checkWrittenNow(${wi},${pat.longMarks},1)">🤖 ${ur?'جواب فوراً چیک کریں':'Check Answer Now'}</button><div id="aicheck${wi}"></div>`}).join('')+
+ch._long.map((w,i)=>{let wi=ch._short.length+i;return `<p class="big">(${i+1}) ${trWritten(w,wi)} <span style="float:${ur?'left':'right'}">[${pat.longMarks}]</span></p><textarea id="w${wi}" rows="6" placeholder="${T('writeHere')}">${wr[wi]||''}</textarea><button type="button" class="alt noprint" onclick="checkWrittenNow(${wi},${pat.longMarks},1)">🤖 ${ur?'جواب فوراً چیک کریں':'Check Answer Now'}</button><div id="aicheck${wi}"></div>`}).join(''))+
 `<button onclick="submitPaper()">${T('submit')}</button>`+navRow('backToForm()',t('navDetails'),'submitPaper()',t('navResult'))}
 
 // ---- Instant written-answer checking (free, on-device keyword checking) ----
@@ -660,6 +673,7 @@ function aiKeyPoints(idx,pl){
    if(!display[k]||(pl==='ur'&&/[\u0600-\u06ff]/.test(w))||(pl!=='ur'&&/^[a-z0-9]+$/.test(w)))display[k]=w})}
  if(current){
   add(current.written[idx]||'',3,'en');
+  if(current._keys&&current._keys[idx])add(current._keys[idx],6,'ur');
   if(current.writtenUr&&current.writtenUr[idx])add(current.writtenUr[idx],3,'ur');
   add(current.ch||'',2,'en');
   (current.mcqs||[]).forEach(m=>{add(m.o[m.a],3,'en');add(m.q,1,'en');
@@ -721,9 +735,10 @@ let details=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=
 let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('correct'):T('wrong'));
 return `<div class="detail ${cls}"><p class="badge"><span class="qnum">${i+1}</span> ${badge}</p><p class="big">${trQ(m.q,m)}</p><p><b>${T('yourAnswer')}:</b> ${chosen<0?T('notAnswered'):'ABCD'[chosen]+'. '+trO(m.o[chosen],m,chosen)}</p>${ok?'':`<p><b>${T('correctAnswer')}:</b> ${'ABCD'[m.a]}. ${trO(m.o[m.a],m,m.a)}</p>`}</div>`}).join('');
 let pat=current._pat||patternFor(selClass,subject);
-let writtenChecks=current.written.map((w,i)=>{let isLong=i>=(current._short?current._short.length:current.written.length);let max=isLong?pat.longMarks:pat.shortMarks;return aiCheckWritten(i,el('w'+i)?el('w'+i).value:'',max,isLong,pl)});
-let writtenScore=writtenChecks.reduce((a,x)=>a+x.marks,0);
-let writtenTotal=writtenChecks.reduce((a,x)=>a+x.max,0);
+let writtenChecks=current.written.map((w,i)=>{let max=current._custom?current._marks[i]:((i>=(current._short?current._short.length:current.written.length))?pat.longMarks:pat.shortMarks);return aiCheckWritten(i,el('w'+i)?el('w'+i).value:'',max,max>=10,pl)});
+let writtenScore,writtenTotal;
+if(current._custom){writtenScore=0;writtenTotal=0;current._sections.forEach(sec=>{let ms=sec.items.map(i=>writtenChecks[i].marks).sort((a,b)=>b-a);let take=sec.choose?ms.slice(0,sec.choose):ms;writtenScore+=take.reduce((a,x)=>a+x,0);writtenTotal+=sec.total})}
+else{writtenScore=writtenChecks.reduce((a,x)=>a+x.marks,0);writtenTotal=writtenChecks.reduce((a,x)=>a+x.max,0)}
 let mcqScore=score,mcqTotal=current.mcqs.length;
 let totalScore=mcqScore+writtenScore,totalMarks=mcqTotal+writtenTotal;
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?escH(v):T('blank')}</p>${aiFeedbackHtml(writtenChecks[i],pl)}</div>`}).join('');

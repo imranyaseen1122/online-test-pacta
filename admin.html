@@ -275,7 +275,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <h3>📷 Published Monthly Tests</h3>
 <div id="monthlyList">Loading...</div>
 <h3>📋 Monthly Test Report — Kis ne test shuru kiya, kis ka paper cancel hua, kis ne khatam kiya</h3>
-<p>🚫 <b>Cancelled</b> ka matlab hai student ne test chhor kar doosri app/tab kholi, paper cancel ho gaya aur dobara nahi khulega. ⚠️ <b>leave</b> ka matlab hai camera band kiya (sirf warning).</p>
+<p>🚫 <b>Cancelled</b> ka matlab hai student ne test chhor kar doosri app/tab kholi, paper cancel ho gaya aur dobara nahi khulega — lekin agar call aa gayi ho ya galti se app band ho gayi ho to Cancelled wali line par <b>🔓 Dobara Kholo</b> button se sirf aap (Admin) paper dobara khol sakte hain, student khud nahi khol sakta. ⚠️ <b>leave</b> ka matlab hai camera band kiya (sirf warning).</p>
 <div id="monthlyEvents">Loading...</div>
 </section>
 <section class="card page" id="pactaPage"><div class="pagenav" data-for="pactaPage"></div>
@@ -850,13 +850,23 @@ function renderMonthlyList(){
   +MONTHLY.slice().sort((a,b)=>String(a.datetime).localeCompare(String(b.datetime))).map(x=>'<tr><td>'+adEsc(x.title)+'</td><td>'+adEsc(x.cls)+'</td><td>'+adEsc(x.subject)+'</td><td>'+adEsc(x.chapterName)+'</td><td>'+new Date(x.datetime).toLocaleString('en-GB',{timeZone:'Asia/Karachi'})+'</td><td>'+(x.durationMin||60)+'</td><td><button class="del" onclick="delMonthly('+x.id+')">Delete</button></td></tr>').join('')+'</table>'
   :'<p>No monthly test yet. Upar form bhar kar Publish karo.</p>';
 }
+async function reopenMonthly(sid,mid,btn){
+ if(!confirm('Is student ka cancelled paper dobara khol dein? Wo ye monthly test ek dafa phir de sakega.'))return;
+ btn.disabled=true;btn.textContent='Khol raha hoon...';
+ try{let r=await fetch(API+'/api/test-admin/monthly-reopen',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({student_id:sid,monthly_id:mid})});
+  let j=await r.json();
+  if(r.ok&&j.ok){el('mMsg').textContent='✔ '+(j.name||'Student')+' ka paper dobara khul gaya. Student Monthly Test page se test phir de sakta hai.';loadData()}
+  else{btn.disabled=false;btn.textContent='🔓 Dobara Kholo (Reopen)';el('mMsg').textContent=j.error||'Paper nahi khula.'}
+ }catch(e){btn.disabled=false;btn.textContent='🔓 Dobara Kholo (Reopen)';el('mMsg').textContent='Internet check karke dobara try karo.'}}
 function renderMonthlyEvents(){
  let d=el('monthlyEvents');if(!d)return;
  let ev=window.MONTHLYEVENTS||[],rem=window.MONTHLYREMINDERS||[];
  let queued=rem.filter(x=>!x.sent).length,sent=rem.filter(x=>x.sent).length;
  let h='<p>✉️ Reminder emails: <b>'+sent+' sent</b>, <b>'+queued+' queued</b> (site email reconnect honay par jayengi).</p>';
  h+=ev.length?'<table><tr><th>Student</th><th>Class</th><th>Roll</th><th>Event</th><th>Detail</th><th>Time</th></tr>'
-  +ev.map(x=>'<tr'+((x.event==='leave'||x.event==='cancelled')?' style="background:#fef2f2"':'')+'><td>'+adEsc(x.name||'')+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(x.roll||'')+'</td><td><b>'+(x.event==='start'?'▶ Start':x.event==='cancelled'?'🚫 Cancelled (app chhori)':x.event==='leave'?'⚠️ Leave (camera)':'✔ Finish')+'</b></td><td>'+adEsc(x.detail||'')+'</td><td>'+new Date(x.created_at).toLocaleString()+'</td></tr>').join('')+'</table>'
+  +ev.map(x=>{let reopenedLater=x.event==='cancelled'&&ev.some(y=>String(y.student_id)===String(x.student_id)&&String(y.monthly_id)===String(x.monthly_id)&&y.event==='reopened'&&new Date(y.created_at)>=new Date(x.created_at));
+   let btn=(x.event==='cancelled'&&!reopenedLater)?'<br><button class="alt" onclick="reopenMonthly('+x.student_id+',\''+adEsc(x.monthly_id)+'\',this)">🔓 Dobara Kholo (Reopen)</button>':(reopenedLater?'<br>✔ Dobara khola gaya':'');
+   return '<tr'+((x.event==='leave'||x.event==='cancelled')?' style="background:#fef2f2"':'')+'><td>'+adEsc(x.name||'')+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(x.roll||'')+'</td><td><b>'+(x.event==='start'?'▶ Start':x.event==='cancelled'?'🚫 Cancelled (app chhori)':x.event==='leave'?'⚠️ Leave (camera)':x.event==='reopened'?'🔓 Reopened (admin)':'✔ Finish')+'</b>'+btn+'</td><td>'+adEsc(x.detail||'')+'</td><td>'+new Date(x.created_at).toLocaleString()+'</td></tr>'}).join('')+'</table>'
   :'<p>Abhi kisi student ne monthly test shuru nahi kiya.</p>';
  d.innerHTML=h;
 }

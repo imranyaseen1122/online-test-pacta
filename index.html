@@ -509,7 +509,19 @@ function monthlyDurMs(x){return (parseInt(x.durationMin)||60)*60000}
 function monthlyFmtLeft(ms){if(ms<0)ms=0;let s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),ss=s%60;return (d?d+' din ':'')+h+' ghante '+m+' minute '+ss+' second'}
 function monthlyResult(x){try{return JSON.parse(localStorage.getItem('monthlyResult_'+x.id)||'null')}catch(e){return null}}
 function monthlyCancelled(x){try{return !!localStorage.getItem('monthlyCancelled_'+x.id)}catch(e){return false}}
-function showMonthlyPage(){renderMonthly();showPage('monthlyPage')}
+let monthlySyncDone=false;
+async function monthlySyncReopen(){
+ let acc=getAccount();if(!acc)return;
+ try{let r=await fetch(API+'/api/test-monthly-status',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc.id,token:acc.token||''})});
+  if(!r.ok)return;let j=await r.json();let changed=false;
+  Object.keys(j.status||{}).forEach(mid=>{
+   if(j.status[mid]==='reopened'&&localStorage.getItem('monthlyCancelled_'+mid)){
+    localStorage.removeItem('monthlyCancelled_'+mid);
+    let list=openedList(acc).filter(k=>k!=='monthly:'+mid);
+    localStorage.setItem('openedPapers_'+acc.id,JSON.stringify(list));changed=true}});
+  if(changed&&!el('monthlyPage').classList.contains('hide'))renderMonthly();
+ }catch(e){}}
+function showMonthlyPage(){renderMonthly();showPage('monthlyPage');monthlySyncReopen()}
 function renderMonthly(){
  let m=myClass(),now=Date.now();
  let list=MONTHLY.filter(x=>!m||String(x.cls)===m).slice().sort((a,b)=>monthlyStartMs(a)-monthlyStartMs(b));
@@ -540,7 +552,7 @@ function renderMonthly(){
  let tick=()=>{document.querySelectorAll('[data-mcount]').forEach(n=>{n.textContent=monthlyFmtLeft(+n.getAttribute('data-mcount')-Date.now())})};
  tick();monthlyTimer=setInterval(()=>{tick();if(!el('monthlyPage').classList.contains('hide')&&MONTHLY.some(x=>{let st=monthlyStartMs(x);return Math.abs(Date.now()-st)<1500}))renderMonthly()},1000);
 }
-function chooseMonthlyEntry(id){
+async function chooseMonthlyEntry(id){await monthlySyncReopen();
  let acc=requireAccount();if(!acc)return;
  let x=MONTHLY.find(y=>y.id===id);if(!x)return;if(!guardMyClass(x.cls))return;
  let now=Date.now(),st=monthlyStartMs(x),en=st+monthlyDurMs(x);

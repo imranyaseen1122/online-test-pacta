@@ -260,7 +260,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <section class="card page" id="monthlyPage"><div class="pagenav" data-for="monthlyPage"></div>
 <h2>📷 Monthly Test — Camera Wala Test</h2>
 <p><b>Har class ka monthly test yahan banao. Date aur time set karo — student usi time par test dega.</b></p>
-<p>📷 Test ke doran student ke apne mobile/computer par camera khula rahega aur usay apni chhoti tasveer nazar aayegi. <b>Video record nahi hogi, kahin nahi jayegi.</b> Agar student test chhor kar doosri app/tab khole to neeche <b>Monthly Test Report</b> mein Admin ko pata chal jayega.</p>
+<p>📷 Test ke doran student ke apne mobile/computer par camera khula rahega aur usay apni chhoti tasveer nazar aayegi. <b>Video record nahi hogi, kahin nahi jayegi.</b> Agar student test chhor kar doosri app/tab khole to <b>uska paper foran cancel ho jayega</b>, dobara nahi khulega, aur neeche <b>Monthly Test Report</b> mein <b>Cancelled</b> nazar aayega.</p>
 <p>✉️ Test se <b>1 ghanta pehle</b> us class ke sab students ko email + website inbox mein message jayega (email sirf site wali email se jayegi; agar woh dobara connect na ho to email queue mein ruk jayegi, inbox message phir bhi jayega).</p>
 <p>🏆 Marks student ko <b>1 ghante baad</b> nazar aayenge. Admin ko marks Records mein foran nazar aayenge.</p>
 <label>Monthly Test Title<input id="mTitle" placeholder="Example: December Monthly Test"></label>
@@ -274,8 +274,8 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <p id="mMsg" class="note"></p>
 <h3>📷 Published Monthly Tests</h3>
 <div id="monthlyList">Loading...</div>
-<h3>📋 Monthly Test Report — Kis ne test shuru kiya, kis ne app chhori, kis ne khatam kiya</h3>
-<p>⚠️ <b>leave</b> ka matlab hai student ne test chhor kar doosri app/tab kholi ya camera band kiya.</p>
+<h3>📋 Monthly Test Report — Kis ne test shuru kiya, kis ka paper cancel hua, kis ne khatam kiya</h3>
+<p>🚫 <b>Cancelled</b> ka matlab hai student ne test chhor kar doosri app/tab kholi, paper cancel ho gaya aur dobara nahi khulega. ⚠️ <b>leave</b> ka matlab hai camera band kiya (sirf warning).</p>
 <div id="monthlyEvents">Loading...</div>
 </section>
 <section class="card page" id="pactaPage"><div class="pagenav" data-for="pactaPage"></div>
@@ -856,7 +856,7 @@ function renderMonthlyEvents(){
  let queued=rem.filter(x=>!x.sent).length,sent=rem.filter(x=>x.sent).length;
  let h='<p>✉️ Reminder emails: <b>'+sent+' sent</b>, <b>'+queued+' queued</b> (site email reconnect honay par jayengi).</p>';
  h+=ev.length?'<table><tr><th>Student</th><th>Class</th><th>Roll</th><th>Event</th><th>Detail</th><th>Time</th></tr>'
-  +ev.map(x=>'<tr'+(x.event==='leave'?' style="background:#fef2f2"':'')+'><td>'+adEsc(x.name||'')+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(x.roll||'')+'</td><td><b>'+(x.event==='start'?'▶ Start':x.event==='leave'?'⚠️ Leave':'✔ Finish')+'</b></td><td>'+adEsc(x.detail||'')+'</td><td>'+new Date(x.created_at).toLocaleString()+'</td></tr>').join('')+'</table>'
+  +ev.map(x=>'<tr'+((x.event==='leave'||x.event==='cancelled')?' style="background:#fef2f2"':'')+'><td>'+adEsc(x.name||'')+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(x.roll||'')+'</td><td><b>'+(x.event==='start'?'▶ Start':x.event==='cancelled'?'🚫 Cancelled (app chhori)':x.event==='leave'?'⚠️ Leave (camera)':'✔ Finish')+'</b></td><td>'+adEsc(x.detail||'')+'</td><td>'+new Date(x.created_at).toLocaleString()+'</td></tr>').join('')+'</table>'
   :'<p>Abhi kisi student ne monthly test shuru nahi kiya.</p>';
  d.innerHTML=h;
 }

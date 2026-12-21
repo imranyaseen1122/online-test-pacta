@@ -508,6 +508,7 @@ function monthlyStartMs(x){return Date.parse(x.datetime||'')}
 function monthlyDurMs(x){return (parseInt(x.durationMin)||60)*60000}
 function monthlyFmtLeft(ms){if(ms<0)ms=0;let s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),ss=s%60;return (d?d+' din ':'')+h+' ghante '+m+' minute '+ss+' second'}
 function monthlyResult(x){try{return JSON.parse(localStorage.getItem('monthlyResult_'+x.id)||'null')}catch(e){return null}}
+function monthlyCancelled(x){try{return !!localStorage.getItem('monthlyCancelled_'+x.id)}catch(e){return false}}
 function showMonthlyPage(){renderMonthly();showPage('monthlyPage')}
 function renderMonthly(){
  let m=myClass(),now=Date.now();
@@ -515,7 +516,7 @@ function renderMonthly(){
  let h='<p class="big">📷 Monthly Test'+(m?' — Class '+m:'')+'</p>'
  +'<div class="instr"><p class="big">⚠️ ٹیسٹ کیمرے کے سامنے ہوگا۔ کسی قسم کی نقل کرنا منع ہے۔</p>'
  +'<p>Camera will stay open on your own mobile/computer during the test. <b>Video is NOT recorded and NOT sent anywhere</b> — you will see your own small picture on the screen.</p>'
- +'<p>ٹیسٹ چھوڑ کر دوسری ایپ یا ٹیب کھولنے پر ایڈمن کو پتہ چل جائے گا۔ نمبر ایک گھنٹے بعد چیک کر کے بتائے جائیں گے۔</p>'
+ +'<p>ٹیسٹ چھوڑ کر دوسری ایپ یا ٹیب کھولنے پر <b>پیپر فوراً کینسل ہو جائے گا</b> اور دوبارہ نہیں کھلے گا۔ نمبر ایک گھنٹے بعد چیک کر کے بتائے جائیں گے۔</p>'
  +'<p>One hour before the test, a message will come on your email and website inbox.</p></div>';
  if(!m)h+='<p class="big">🔒 Login first — monthly test is only for your own class.</p><button onclick="showLoginPage()">Login</button>';
  if(!list.length)h+='<p>No monthly test yet. Admin will set the date and time here.</p>';
@@ -523,7 +524,8 @@ function renderMonthly(){
   let st=monthlyStartMs(x),en=st+monthlyDurMs(x),res=monthlyResult(x);
   let when=new Date(st).toLocaleString('en-GB',{timeZone:'Asia/Karachi'});
   let state,btn='';
-  if(res&&Date.now()>=res.revealAt)state='🏆 <b>Your marks: '+res.score+' / '+res.total+'</b>';
+  if(monthlyCancelled(x))state='🚫 <b>پیپر کینسل ہو گیا تھا</b> — ٹیسٹ چھوڑ کر دوسری ایپ/ٹیب کھولی گئی تھی۔ یہ ٹیسٹ دوبارہ نہیں کھلے گا۔';
+  else if(res&&Date.now()>=res.revealAt)state='🏆 <b>Your marks: '+res.score+' / '+res.total+'</b>';
   else if(res)state='✔ Test submitted. Marks after 1 hour — <span data-mcount="'+res.revealAt+'"></span> baqi.';
   else if(now<st)state='⏳ Test shuru honay mein: <b><span data-mcount="'+st+'"></span></b>';
   else if(now<=en){state='🟢 <b>Test abhi chal raha hai!</b> Khatam honay mein: <span data-mcount="'+en+'"></span>';
@@ -544,6 +546,7 @@ function chooseMonthlyEntry(id){
  let now=Date.now(),st=monthlyStartMs(x),en=st+monthlyDurMs(x);
  if(now<st){alert('Test abhi shuru nahi hua. Time par aao: '+new Date(st).toLocaleString());return}
  if(now>en){alert('Test ka time khatam ho gaya hai.');return}
+ if(monthlyCancelled(x)){alert('🚫 Aap ka paper cancel ho gaya tha — test chhor kar doosri app/tab kholi gayi thi. Ye monthly test dobara nahi khulega.');return}
  if(monthlyResult(x)){alert('Aap ye monthly test de chuke hain.');return}
  selClass=String(x.cls);monthlyEntry=x;monthlyMode=true;weeklyMode=false;weeklyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;
  renderClasses();choose(x.subject);
@@ -579,14 +582,36 @@ function monthlyWarn(msg){
  w.textContent='⚠️ '+msg+' (Admin ko pata chal gaya hai — '+monthlyLeaveCount+' dafa)';
  w.style.display='block';setTimeout(()=>{w.style.display='none'},6000);
 }
+function showMonthlyCancelled(){
+ hideAll();let r=el('result');r.classList.remove('hide');r.dir='ltr';
+ r.innerHTML='<div style="text-align:center;padding:24px 8px"><div style="font-size:64px">🚫</div>'
+ +'<h2>Paper Cancel Ho Gaya</h2>'
+ +'<p class="big">آپ نے ٹیسٹ چھوڑ کر دوسری ایپ یا ٹیب کھولی، اس لیے آپ کا پیپر کینسل کر دیا گیا ہے۔</p>'
+ +'<p class="big">یہ منتھلی ٹیسٹ دوبارہ نہیں کھلے گا۔ ایڈمن کو بھی پتہ چل گیا ہے۔</p>'
+ +'<button onclick="showMonthlyPage()">📷 Monthly Test</button> <button class="alt" onclick="back()">🏠 Home</button></div>'
+ +navRow('back()',t('navHome'),'showMonthlyPage()','Monthly Test');
+ navPush({v:'result',label:'Monthly Test Cancelled'});window.scrollTo(0,0)}
+function monthlyCancelPaper(reason){
+ if(!monthlyMode||!monthlyEntry||!current||current._submitted||current._cancelled)return;
+ current._cancelled=true;current._submitted=true; /* submit locked */
+ monthlyLeaveCount++;
+ monthlyLog('cancelled','app/tab chhoda ('+reason+') — paper cancel');
+ try{localStorage.setItem('monthlyCancelled_'+monthlyEntry.id,JSON.stringify({at:Date.now(),reason:reason}))}catch(e){}
+ try{let acc=getAccount();if(acc){let list=openedList(acc);let key='monthly:'+monthlyEntry.id;
+  if(!list.includes(key)){list.push(key);localStorage.setItem('openedPapers_'+acc.id,JSON.stringify(list))}}}catch(e){}
+ if(monthlyStream){monthlyStream.getTracks().forEach(t=>t.stop());monthlyStream=null}
+ let box=el('monthlyCamBox');if(box)box.remove();
+ let w=el('monthlyWarn');if(w)w.style.display='none';
+ showMonthlyCancelled();
+}
 function monthlyBegin(){
  monthlyLeaveCount=0;monthlyLog('start','camera-on');
  if(!window._monthlyWatch){
   window._monthlyWatch=true;
   document.addEventListener('visibilitychange',()=>{
-   if(monthlyMode&&current&&!current._submitted&&document.hidden){monthlyLeaveCount++;monthlyLog('leave','tab/app chhoda');monthlyWarn('Test chhor kar doosri app/tab kholi gayi! Naqal karna mana hai.') }});
+   if(monthlyMode&&current&&!current._submitted&&document.hidden)monthlyCancelPaper('tab/app chhoda')});
   window.addEventListener('blur',()=>{
-   if(monthlyMode&&current&&!current._submitted){monthlyLeaveCount++;monthlyLog('leave','window blur');monthlyWarn('Test wali screen chhor di gayi! Naqal karna mana hai.') }});
+   if(monthlyMode&&current&&!current._submitted)monthlyCancelPaper('window blur')});
  }
 }
 function monthlyFinish(score,total){
@@ -831,7 +856,7 @@ function checkWrittenNow(idx,maxMarks,isLong){
  let pl=paperLang(),box=el('aicheck'+idx);if(!box)return;
  let res=aiCheckWritten(idx,el('w'+idx)?el('w'+idx).value:'',maxMarks,!!isLong,pl);
  box.innerHTML=aiFeedbackHtml(res,pl);box.scrollIntoView({behavior:'smooth',block:'nearest'})}
-function submitPaper(){if(!current)return;if(current._submitted){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0);return}current._submitted=true;
+function submitPaper(){if(!current)return;if(current._cancelled){showMonthlyCancelled();return}if(current._submitted){hideAll();el('result').classList.remove('hide');navPush({v:'result',label:'Result — '+subject});window.scrollTo(0,0);return}current._submitted=true;
 let pl=paperLang(),T=k=>UI[pl][k],score=0;
 let details=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let chosen=sel?+sel.value:-1;let ok=chosen===m.a;if(ok)score++;
 let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('correct'):T('wrong'));

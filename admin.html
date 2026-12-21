@@ -251,11 +251,15 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <p><b>Chapter-wise tests are already prepared on the site. The weekly test is prepared by you (Admin) here — nothing auto-changes it.</b></p>
 <p>How: 1) Press <b>➕ Add Test</b> or <b>🧪 Make Test</b> under your class group below. 2) Choose Subject and Chapter. 3) Write/edit the questions. 4) Write Weekly Test Title and Date. 5) Press <b>Publish Weekly Test</b>. It will appear on the site for that class.</p>
 <p><b>Missed weekly test stays on the site</b> — students can take it any day, late, <b>until you (Admin) delete it</b> from the list below. Only Admin can delete it.</p>
+<p>📷 <b>Monthly test wale rules weekly test par bhi hain:</b> test ke doran student ke apne mobile/computer/laptop par camera khula rahega, <b>video record nahi hogi</b>. Student test chhor kar doosri app/tab khole to <b>paper foran cancel</b> ho jayega, dobara nahi khulega — sirf Admin neeche report se <b>🔓 Dobara Kholo</b> kar sakta hai. Test se <b>1 din pehle aur 1 ghanta pehle</b> auto email + inbox message jayega (book/chapter/date/time/link, naqal mana).</p>
 <label>Weekly Test Title<input id="weeklyTitle" placeholder="e.g. Weekly Test 1"></label>
 <label>Weekly Test Date<input id="weeklyDate" type="date"></label>
+<label>Weekly Test Time (Pakistan time — 1 din pehle aur 1 ghanta pehle auto email/inbox jayega)<input id="weeklyTime" type="time" value="09:00"></label>
 <label>▶ YouTube Video Link (weekly test ki video, optional)<input id="weeklyYoutube" placeholder="https://www.youtube.com/watch?v=..."></label>
 <h3>Published Weekly Tests by Class Group (stay until Admin deletes)</h3>
 <div id="weeklyList">Loading...</div>
+<h3>📋 Weekly Test Report — Kis ne test shuru kiya, kis ka paper cancel hua, kis ne khatam kiya</h3>
+<div id="weeklyEvents">Loading...</div>
 </section>
 <section class="card page" id="monthlyPage"><div class="pagenav" data-for="monthlyPage"></div>
 <h2>📷 Monthly Test — Camera Wala Test</h2>
@@ -376,6 +380,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <p><b>For Weekly Test:</b> write title and date, then publish weekly.</p>
 <label>Weekly Test Title<input id="weeklyTitle2" placeholder="Example: Weekly Test 1"></label>
 <label>Weekly Test Date<input id="weeklyDate2" type="date"></label>
+<label>Weekly Test Time (Pakistan time)<input id="weeklyTime2" type="time" value="09:00"></label>
 <label>▶ YouTube Video Link (is weekly test ki video, optional)<input id="weeklyYoutube2" placeholder="https://www.youtube.com/watch?v=..."></label>
 <button class="alt bigbtn" onclick="qWeekly()">🗓️ Publish Weekly Test</button>
 <p id="qMsg" class="note"></p></div>
@@ -533,7 +538,7 @@ function showDash(){el('loginCard').classList.add('hide');el('dash').classList.r
 async function loadData(){
  let r,j;try{r=await fetch(API+'/api/test-admin/data',{headers:{'X-Test-Admin':TOKEN}});j=await r.json()}catch(e){el('sMsg').textContent='Load failed. Check internet.';return}
  if(!r.ok){TOKEN='';sessionStorage.removeItem('testAdmin');el('dash').classList.add('hide');el('loginCard').classList.remove('hide');el('aMsg').textContent='Login again: '+(j.error||'session ended');return}
- window.ALLSTUDENTS=j.students;window.MONTHLYEVENTS=j.monthly_events||[];window.MONTHLYREMINDERS=j.monthly_reminders||[];renderMonthlyEvents();window.ALLRECORDS=j.records;window.ALLATTENDANCE=j.attendance||[];renderAttendanceAdmin();renderCardsAdmin();renderPerformanceAdmin();
+ window.ALLSTUDENTS=j.students;window.MONTHLYEVENTS=j.monthly_events||[];window.MONTHLYREMINDERS=j.monthly_reminders||[];renderMonthlyEvents();renderWeeklyEvents();window.ALLRECORDS=j.records;window.ALLATTENDANCE=j.attendance||[];renderAttendanceAdmin();renderCardsAdmin();renderPerformanceAdmin();
  el('students').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=j.students.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Students (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th><th></th></tr>'+list.map(s=>`<tr><td>${s.picture?'<img src="'+s.picture+'" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle"> ':''}${s.name}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>')+'</div>'}).join('');
  el('records').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=j.records.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">📊 Class ${c} Group — Records (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.name||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td><td><button class="del" onclick="delRecord(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No record in Class '+c+' group yet.</p>')+'</div>'}).join('');renderClassGroups();
  window.RESULTEMAILS=j.result_emails||[];
@@ -791,7 +796,7 @@ function renderGroupPages(){[1,2,3,4,5,6,7,8,9,10].forEach(c=>{
  let st=groupStudents(c),rc=(window.ALLRECORDS||[]).filter(x=>String(x.class)===String(c)),wk=WEEKLY.filter(x=>String(x.cls)===String(c));
  if(el('groupStudents'+c))el('groupStudents'+c).innerHTML=st.length?'<table><tr><th>Name</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th></tr>'+st.map(s=>`<tr><td>${s.picture?'<img src="'+s.picture+'" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle"> ':''}${s.name}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>';
  if(el('groupRecords'+c))el('groupRecords'+c).innerHTML=rc.length?'<table><tr><th>Name</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th></tr>'+rc.map(x=>`<tr><td>${x.name||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td></tr>`).join('')+'</table>':'<p>No record in Class '+c+' group yet.</p>';
- if(el('groupWeekly'+c))el('groupWeekly'+c).innerHTML=wk.length?'<table><tr><th>Title</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+wk.map(x=>`<tr><td>${x.title}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No weekly paper for Class '+c+' yet. Press Make Paper above.</p>';
+ if(el('groupWeekly'+c))el('groupWeekly'+c).innerHTML=wk.length?'<table><tr><th>Title</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+wk.map(x=>`<tr><td>${x.title}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}${x.time?' '+x.time:''}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No weekly paper for Class '+c+' yet. Press Make Paper above.</p>';
 })}
 function renderWeeklyList(){renderGroupPages();let d=el('weeklyList');if(el('cWeekly'))el('cWeekly').textContent=WEEKLY.length;renderClassGroups();
  let tabs=el('weeklyClassTabs');if(tabs)tabs.innerHTML=[1,2,3,4,5,6,7,8,9,10].map(c=>`<button type="button" class="${WEEKLYCLS===String(c)?'on':''}" onclick="showWeeklyClass(${c})">Class ${c}</button>`).join('');
@@ -799,7 +804,7 @@ function renderWeeklyList(){renderGroupPages();let d=el('weeklyList');if(el('cWe
  d.innerHTML=[1,2,3,4,5,6,7,8,9,10].filter(c=>WEEKLYCLS==='all'||WEEKLYCLS===String(c)).map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  return `<div class="groupbox"><div class="grouphead">🗓️ Class ${c} Group — Weekly Test Page (${list.length})</div>
  <button type="button" class="bigbtn" onclick="prepareWeekly(${c})">➕ Add Test — Class ${c}</button> <button type="button" class="alt bigbtn" onclick="prepareWeekly(${c})">🧪 Make Test — Class ${c}</button>`+
- (list.length?'<table><tr><th>Title</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.title}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete Weekly Test</button></td></tr>`).join('')+'</table>':'<p>No weekly test for Class '+c+' yet. Press ➕ Add Test or 🧪 Make Test above.</p>')+'</div>'}).join('')}
+ (list.length?'<table><tr><th>Title</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.title}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}${x.time?' '+x.time:''}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete Weekly Test</button></td></tr>`).join('')+'</table>':'<p>No weekly test for Class '+c+' yet. Press ➕ Add Test or 🧪 Make Test above.</p>')+'</div>'}).join('')}
 async function saveWeeklyList(){
  let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'weekly_list',value:{list:WEEKLY}})});
  return r.ok}
@@ -809,13 +814,14 @@ async function delWeekly(id){if(!confirm('Delete this weekly test? Students will
  renderWeeklyList()}
 async function qWeekly(){
  let title=(el('weeklyTitle2').value||el('weeklyTitle').value).trim(),date=el('weeklyDate2').value||el('weeklyDate').value;
+ let wtime=(el('weeklyTime2')&&el('weeklyTime2').value)||(el('weeklyTime')&&el('weeklyTime').value)||'09:00';
  if(!title||!date){el('qMsg').textContent='Step 10: Write Weekly Test Title and Date first.';return}
  let yt=(el('weeklyYoutube2').value||el('weeklyYoutube').value).trim();
  if(!ytOk(yt)){el('qMsg').textContent='YouTube link sahi nahi. youtube.com ya youtu.be wala link do.';return}
  if(!await qPublish())return;
  let cls=el('qClass').value,subj=el('qSubject').value,ci=+el('qChapter').value;
- WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date,youtube:yt});
- el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test published. It will stay on the site until you delete it.':'Weekly publish failed.';
+ WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date,time:wtime,datetime:date+'T'+wtime+':00+05:00',youtube:yt});
+ el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test published. 1 din pehle aur 1 ghanta pehle auto email + inbox jayega. It will stay on the site until you delete it.':'Weekly publish failed.';
  renderWeeklyList();
 }
 
@@ -851,16 +857,16 @@ function renderMonthlyList(){
   :'<p>No monthly test yet. Upar form bhar kar Publish karo.</p>';
 }
 async function reopenMonthly(sid,mid,btn){
- if(!confirm('Is student ka cancelled paper dobara khol dein? Wo ye monthly test ek dafa phir de sakega.'))return;
+ if(!confirm('Is student ka cancelled paper dobara khol dein? Wo ye test ek dafa phir de sakega.'))return;
  btn.disabled=true;btn.textContent='Khol raha hoon...';
  try{let r=await fetch(API+'/api/test-admin/monthly-reopen',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({student_id:sid,monthly_id:mid})});
   let j=await r.json();
-  if(r.ok&&j.ok){el('mMsg').textContent='✔ '+(j.name||'Student')+' ka paper dobara khul gaya. Student Monthly Test page se test phir de sakta hai.';loadData()}
+  if(r.ok&&j.ok){if(el('mMsg'))el('mMsg').textContent='✔ '+(j.name||'Student')+' ka paper dobara khul gaya.';alert('✔ '+(j.name||'Student')+' ka paper dobara khul gaya. Student test phir de sakta hai.');loadData()}
   else{btn.disabled=false;btn.textContent='🔓 Dobara Kholo (Reopen)';el('mMsg').textContent=j.error||'Paper nahi khula.'}
  }catch(e){btn.disabled=false;btn.textContent='🔓 Dobara Kholo (Reopen)';el('mMsg').textContent='Internet check karke dobara try karo.'}}
 function renderMonthlyEvents(){
  let d=el('monthlyEvents');if(!d)return;
- let ev=window.MONTHLYEVENTS||[],rem=window.MONTHLYREMINDERS||[];
+ let ev=(window.MONTHLYEVENTS||[]).filter(x=>String(x.monthly_id).indexOf('weekly:')!==0),rem=window.MONTHLYREMINDERS||[];
  let queued=rem.filter(x=>!x.sent).length,sent=rem.filter(x=>x.sent).length;
  let h='<p>✉️ Reminder emails: <b>'+sent+' sent</b>, <b>'+queued+' queued</b> (site email reconnect honay par jayengi).</p>';
  h+=ev.length?'<table><tr><th>Student</th><th>Class</th><th>Roll</th><th>Event</th><th>Detail</th><th>Time</th></tr>'
@@ -869,6 +875,17 @@ function renderMonthlyEvents(){
    return '<tr'+((x.event==='leave'||x.event==='cancelled')?' style="background:#fef2f2"':'')+'><td>'+adEsc(x.name||'')+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(x.roll||'')+'</td><td><b>'+(x.event==='start'?'▶ Start':x.event==='cancelled'?'🚫 Cancelled (app chhori)':x.event==='leave'?'⚠️ Leave (camera)':x.event==='reopened'?'🔓 Reopened (admin)':'✔ Finish')+'</b>'+btn+'</td><td>'+adEsc(x.detail||'')+'</td><td>'+new Date(x.created_at).toLocaleString()+'</td></tr>'}).join('')+'</table>'
   :'<p>Abhi kisi student ne monthly test shuru nahi kiya.</p>';
  d.innerHTML=h;
+}
+function renderWeeklyEvents(){
+ let d=el('weeklyEvents');if(!d)return;
+ let ev=(window.MONTHLYEVENTS||[]).filter(x=>String(x.monthly_id).indexOf('weekly:')===0);
+ let names={start:'▶️ Shuru kiya',leave:'⚠️ Camera band / chhoda',finish:'✔ Khatam kiya',cancelled:'🚫 Cancelled — app/tab chhoda',reopened:'🔓 Admin ne dobara khola'};
+ d.innerHTML=ev.length?'<table><tr><th>Student</th><th>Class</th><th>Weekly Test</th><th>Event</th><th>Time</th></tr>'
+  +ev.map(x=>{let reopenedLater=x.event==='cancelled'&&ev.some(y=>String(y.student_id)===String(x.student_id)&&String(y.monthly_id)===String(x.monthly_id)&&y.event==='reopened'&&new Date(y.created_at)>=new Date(x.created_at));
+   let btn=(x.event==='cancelled'&&!reopenedLater)?'<br><button class="alt" onclick="reopenMonthly('+x.student_id+',\''+adEsc(x.monthly_id)+'\',this)">🔓 Dobara Kholo (Reopen)</button>':(reopenedLater?'<br>✔ Dobara khola gaya':'');
+   let wt=WEEKLY.find(w=>'weekly:'+w.id===String(x.monthly_id));
+   return '<tr><td>'+adEsc(x.name||('#'+x.student_id))+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(wt?wt.title:x.monthly_id)+'</td><td>'+(names[x.event]||adEsc(x.event))+(x.detail?'<br><small>'+adEsc(x.detail)+'</small>':'')+btn+'</td><td>'+new Date(x.created_at).toLocaleString('en-GB',{timeZone:'Asia/Karachi'})+'</td></tr>'}).join('')+'</table>'
+  :'<p>Abhi kisi student ne weekly test shuru nahi kiya.</p>';
 }
 
 // ---- Attendance / ID Cards / Performance / Paper PDF ----

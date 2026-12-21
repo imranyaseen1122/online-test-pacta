@@ -417,11 +417,12 @@ function buildTermPaper(){let pat=patternFor(selClass,subject);let t=termEntry?+
 function renderWeekly(){let w=el('weekly');if(!w)return;
 let m=lockToMyClass();
 w.innerHTML=`<div class="weekly"><p class="big">🗓️ Weekly Tests${m?' — Class '+m+' Group':' — Every Class Group'}</p>
-<p>Weekly test is prepared by Admin himself. A missed weekly test stays here — you can take it any day, late, until Admin deletes it.</p>`+
+<p>Weekly test is prepared by Admin himself. A missed weekly test stays here — you can take it any day, late, until Admin deletes it.</p><div class="instr"><p class="big">📷 ⚠️ ٹیسٹ کیمرے کے سامنے ہوگا۔ کسی قسم کی نقل کرنا منع ہے۔</p><p>Camera will stay open on your own mobile/computer/laptop during the test. <b>Video is NOT recorded and NOT sent anywhere.</b> ٹیسٹ چھوڑ کر دوسری ایپ یا ٹیب کھولنے پر <b>پیپر فوراً کینسل ہو جائے گا</b> اور دوبارہ نہیں کھلے گا۔ ایک دن پہلے اور ایک گھنٹہ پہلے ای میل + ویب ان باکس میں پیغام خود آئے گا۔</p></div>`+
 (m?[+m]:[1,2,3,4,5,6,7,8,9,10]).map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 return `<div class="groupbox"><button type="button" class="grouphead" style="width:100%;cursor:pointer" onclick="openGroup(${c})">👥 Class ${c} Group — Weekly Test ➡</button>`+
-(list.length?list.map(x=>`<button onclick="chooseWeeklyEntry(${x.id})">🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date})</button>`+ytHtml(x.youtube)).join(''):'<p>No weekly test for Class '+c+' yet.</p>')+'</div>'}).join('')+'</div>'}
-function chooseWeeklyEntry(id){let x=WEEKLY.find(y=>y.id===id);if(!x)return;if(!guardMyClass(x.cls))return;selClass=String(x.cls);weeklyEntry=x;weeklyMode=true;renderClasses();choose(x.subject)}
+(list.length?list.map(x=>weeklyCancelled(x)?`<p class="big">🚫 ${x.title} — پیپر کینسل ہو گیا تھا، یہ ٹیسٹ دوبارہ نہیں کھلے گا۔</p>`:`<button onclick="chooseWeeklyEntry(${x.id})">📷 🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date}${x.time?' '+x.time:''})</button>`+ytHtml(x.youtube)).join(''):'<p>No weekly test for Class '+c+' yet.</p>')+'</div>'}).join('')+'</div>'}
+async function chooseWeeklyEntry(id){await monthlySyncReopen();let x=WEEKLY.find(y=>y.id===id);if(!x)return;if(!guardMyClass(x.cls))return;if(weeklyCancelled(x)){alert('🚫 Aap ka paper cancel ho gaya tha — test chhor kar doosri app/tab kholi gayi thi. Ye weekly test dobara nahi khulega.');renderWeekly();return}selClass=String(x.cls);weeklyEntry=x;weeklyMode=true;monthlyMode=false;monthlyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;renderClasses();choose(x.subject)}
+function weeklyCancelled(x){try{return !!localStorage.getItem('monthlyCancelled_weekly:'+x.id)}catch(e){return false}}
 function renderClasses(){let m=lockToMyClass();let cs=m?[m]:['1','2','3','4','5','6','7','8','9','10'];
 if(el('chooseClass'))el('chooseClass').textContent=m?('👥 My Class '+m+' Group'):t('chooseClass');
 if(m){if(el('bannerText'))el('bannerText').textContent='Chapter-wise tests — Class '+m+', boost your score!';
@@ -467,7 +468,7 @@ let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(
 let prev=+c>1?+c-1:10,next=+c<10?+c+1:1;
 g.innerHTML='<div class="grouphead">👥 Class '+c+' Group</div>'
 +'<p class="big">🗓️ Weekly Test — Class '+c+'</p>'
-+(list.length?list.map(x=>'<button onclick="chooseWeeklyEntry('+x.id+')">🗓️ '+x.title+' — '+subjName(x.subject)+': '+chName(x.chapterName)+' ('+x.date+')</button>').join(''):'<p>No weekly test for Class '+c+' yet. Admin will prepare and publish it here.</p>')
++(list.length?list.map(x=>weeklyCancelled(x)?'<p class="big">🚫 '+x.title+' — پیپر کینسل ہو گیا تھا، دوبارہ نہیں کھلے گا۔</p>':'<button onclick="chooseWeeklyEntry('+x.id+')">📷 🗓️ '+x.title+' — '+subjName(x.subject)+': '+chName(x.chapterName)+' ('+x.date+(x.time?' '+x.time:'')+')</button>').join(''):'<p>No weekly test for Class '+c+' yet. Admin will prepare and publish it here.</p>')
 +(+c<=8?'<button class="alt" style="width:100%" onclick="showTermPage('+c+',1)">📅 Term Papers — Class '+c+' (1st / 2nd / 3rd Term)</button>':'')+'<p class="big">📚 Subjects & Chapters — Class '+c+'</p>'
 +Object.keys(DATA[selClass]||{}).map(s=>'<button onclick="weeklyMode=false;weeklyEntry=null;monthlyMode=false;monthlyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;choose(\''+s+'\')">'+subjName(s)+' ('+DATA[selClass][s].length+' '+t('chapters')+')</button>').join('')
  +(DATA[selClass]?'':'<p>Class '+c+' papers are in Term Papers above.</p>')+(m?'':'<div class="navrow"><button class="backb" onclick="openGroup('+prev+')">⬅ Back: Class '+prev+' Group</button><button class="next" onclick="openGroup('+next+')">Next: Class '+next+' Group ➡</button></div>')
@@ -517,7 +518,7 @@ async function monthlySyncReopen(){
   Object.keys(j.status||{}).forEach(mid=>{
    if(j.status[mid]==='reopened'&&localStorage.getItem('monthlyCancelled_'+mid)){
     localStorage.removeItem('monthlyCancelled_'+mid);
-    let list=openedList(acc).filter(k=>k!=='monthly:'+mid);
+    let list=openedList(acc).filter(k=>k!=='monthly:'+mid&&k!==mid);
     localStorage.setItem('openedPapers_'+acc.id,JSON.stringify(list));changed=true}});
   if(changed&&!el('monthlyPage').classList.contains('hide'))renderMonthly();
  }catch(e){}}
@@ -563,10 +564,11 @@ async function chooseMonthlyEntry(id){await monthlySyncReopen();
  selClass=String(x.cls);monthlyEntry=x;monthlyMode=true;weeklyMode=false;weeklyEntry=null;pactaMode=false;pactaEntry=null;termMode=false;termEntry=null;
  renderClasses();choose(x.subject);
 }
+function procActive(){if(monthlyMode&&monthlyEntry)return{kind:'monthly',entry:monthlyEntry,id:String(monthlyEntry.id)};if(weeklyMode&&weeklyEntry)return{kind:'weekly',entry:weeklyEntry,id:'weekly:'+weeklyEntry.id};return null}
 function monthlyLog(ev,detail){
- try{let acc=getAccount();if(!acc||!monthlyEntry)return;
+ try{let acc=getAccount();let pa=procActive();if(!acc||!pa)return;
  fetch(API+'/api/test-monthly-event',{method:'POST',headers:{'Content-Type':'application/json'},
-  body:JSON.stringify({student_id:acc.id,token:acc.token||'',monthly_id:String(monthlyEntry.id),event:ev,detail:detail||''})}).catch(()=>{})}catch(e){}
+  body:JSON.stringify({student_id:acc.id,token:acc.token||'',monthly_id:pa.id,event:ev,detail:detail||''})}).catch(()=>{})}catch(e){}
 }
 async function monthlyCameraStart(){
  if(monthlyStream)return true;
@@ -574,7 +576,7 @@ async function monthlyCameraStart(){
  try{
   monthlyStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'},audio:false});
  }catch(e){
-  alert('📷 Camera ki ijazat zaroori hai. Camera ON karo, phir Start Paper dabao.\nCamera permission is required for the monthly test.');
+  alert('📷 Camera ki ijazat zaroori hai. Camera ON karo, phir Start Paper dabao.\nCamera permission is required for this test.');
   return false;
  }
  let box=document.createElement('div');box.id='monthlyCamBox';
@@ -583,7 +585,7 @@ async function monthlyCameraStart(){
  let v=document.createElement('video');v.id='monthlyCamVideo';v.autoplay=true;v.muted=true;v.playsInline=true;
  v.style.cssText='width:110px;height:82px;object-fit:cover;border-radius:8px;display:block';
  v.srcObject=monthlyStream;box.prepend(v);document.body.appendChild(box);
- monthlyStream.getVideoTracks().forEach(tr=>{tr.onended=()=>{if(monthlyMode&&current&&!current._submitted){monthlyLeaveCount++;monthlyLog('leave','camera-off');monthlyWarn('Camera band ho gaya hai! Camera ON rakho.')}}});
+ monthlyStream.getVideoTracks().forEach(tr=>{tr.onended=()=>{if(procActive()&&current&&!current._submitted){monthlyLeaveCount++;monthlyLog('leave','camera-off');monthlyWarn('Camera band ho gaya hai! Camera ON rakho.')}}});
  return true;
 }
 function monthlyWarn(msg){
@@ -599,17 +601,17 @@ function showMonthlyCancelled(){
  r.innerHTML='<div style="text-align:center;padding:24px 8px"><div style="font-size:64px">🚫</div>'
  +'<h2>Paper Cancel Ho Gaya</h2>'
  +'<p class="big">آپ نے ٹیسٹ چھوڑ کر دوسری ایپ یا ٹیب کھولی، اس لیے آپ کا پیپر کینسل کر دیا گیا ہے۔</p>'
- +'<p class="big">یہ منتھلی ٹیسٹ دوبارہ نہیں کھلے گا۔ ایڈمن کو بھی پتہ چل گیا ہے۔</p>'
- +'<button onclick="showMonthlyPage()">📷 Monthly Test</button> <button class="alt" onclick="back()">🏠 Home</button></div>'
- +navRow('back()',t('navHome'),'showMonthlyPage()','Monthly Test');
- navPush({v:'result',label:'Monthly Test Cancelled'});window.scrollTo(0,0)}
+ +'<p class="big">یہ ٹیسٹ دوبارہ نہیں کھلے گا۔ ایڈمن کو بھی پتہ چل گیا ہے۔</p>'
+ +'<button onclick="showWeeklyPage()">🗓️ Weekly Test</button> <button onclick="showMonthlyPage()">📷 Monthly Test</button> <button class="alt" onclick="back()">🏠 Home</button></div>'
+ +navRow('back()',t('navHome'),'showWeeklyPage()','Weekly Test');
+ navPush({v:'result',label:'Test Cancelled'});window.scrollTo(0,0)}
 function monthlyCancelPaper(reason){
- if(!monthlyMode||!monthlyEntry||!current||current._submitted||current._cancelled)return;
+ let pa=procActive();if(!pa||!current||current._submitted||current._cancelled)return;
  current._cancelled=true;current._submitted=true; /* submit locked */
  monthlyLeaveCount++;
  monthlyLog('cancelled','app/tab chhoda ('+reason+') — paper cancel');
- try{localStorage.setItem('monthlyCancelled_'+monthlyEntry.id,JSON.stringify({at:Date.now(),reason:reason}))}catch(e){}
- try{let acc=getAccount();if(acc){let list=openedList(acc);let key='monthly:'+monthlyEntry.id;
+ try{localStorage.setItem('monthlyCancelled_'+pa.id,JSON.stringify({at:Date.now(),reason:reason}))}catch(e){}
+ try{let acc=getAccount();if(acc){let list=openedList(acc);let key=pa.kind==='weekly'?pa.id:'monthly:'+pa.id;
   if(!list.includes(key)){list.push(key);localStorage.setItem('openedPapers_'+acc.id,JSON.stringify(list))}}}catch(e){}
  if(monthlyStream){monthlyStream.getTracks().forEach(t=>t.stop());monthlyStream=null}
  let box=el('monthlyCamBox');if(box)box.remove();
@@ -621,19 +623,19 @@ function monthlyBegin(){
  if(!window._monthlyWatch){
   window._monthlyWatch=true;
   document.addEventListener('visibilitychange',()=>{
-   if(monthlyMode&&current&&!current._submitted&&document.hidden)monthlyCancelPaper('tab/app chhoda')});
+   if(procActive()&&current&&!current._submitted&&document.hidden)monthlyCancelPaper('tab/app chhoda')});
   window.addEventListener('blur',()=>{
-   if(monthlyMode&&current&&!current._submitted)monthlyCancelPaper('window blur')});
+   if(procActive()&&current&&!current._submitted)monthlyCancelPaper('window blur')});
  }
 }
 function monthlyFinish(score,total){
  monthlyLog('finish','leave-count='+monthlyLeaveCount);
- try{localStorage.setItem('monthlyResult_'+monthlyEntry.id,JSON.stringify({score:score,total:total,revealAt:Date.now()+3600000}))}catch(e){}
+ if(monthlyMode&&monthlyEntry){try{localStorage.setItem('monthlyResult_'+monthlyEntry.id,JSON.stringify({score:score,total:total,revealAt:Date.now()+3600000}))}catch(e){}}
  if(monthlyStream){monthlyStream.getTracks().forEach(t=>t.stop());monthlyStream=null}
  let box=el('monthlyCamBox');if(box)box.remove();
 }
 
-function showWeeklyPage(){renderWeekly();el('weeklyPageBody').innerHTML=el('weekly').innerHTML;showPage('weeklyPage')}
+function showWeeklyPage(){renderWeekly();el('weeklyPageBody').innerHTML=el('weekly').innerHTML;showPage('weeklyPage');monthlySyncReopen().then(()=>{renderWeekly();if(!el('weeklyPage').classList.contains('hide'))el('weeklyPageBody').innerHTML=el('weekly').innerHTML})}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
 function back(){showPage('home')}
 function getAccount(){try{let a=JSON.parse(localStorage.getItem('account')||'null');return(a&&a.id&&a.email)?a:null}catch(e){return null}}
@@ -750,7 +752,7 @@ function showAlreadyGiven(title){
  +'<button onclick="back()">🏠 Home</button> <button class="alt" onclick="showRecords()">📊 View Record</button></div>'
  +navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
  navPush({v:'result',label:'Already Given'});window.scrollTo(0,0)}
-async function startPaper(){let acc=requireAccount();if(!acc)return;if(monthlyMode&&monthlyEntry){let okCam=await monthlyCameraStart();if(!okCam)return}if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
+async function startPaper(){let acc=requireAccount();if(!acc)return;if(procActive()){let okCam=await monthlyCameraStart();if(!okCam)return}if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
 let base=DATA[selClass][subject][Math.max(0,+el('chapterSel').value)];
 current=(weeklyMode&&weeklyEntry&&weeklyEntry.paper)?buildCustomWeekly(weeklyEntry.paper):termMode?buildTermPaper():(pactaMode&&pactaEntry&&pactaEntry.full)?buildPactaFullPaper():buildFullPaper(base);
@@ -770,7 +772,7 @@ if(window.ONE_ATTEMPT!==false){
   /* Other errors (old session / network): local mark above still blocks reopening here. */
  }catch(e){}
 }
-current._submitted=false;showPaper();if(monthlyMode&&monthlyEntry)monthlyBegin();renderPaper(false);navPush({v:'paper',label:'Paper — '+subject});window.scrollTo(0,0)}
+current._submitted=false;showPaper();if(procActive())monthlyBegin();renderPaper(false);navPush({v:'paper',label:'Paper — '+subject});window.scrollTo(0,0)}
 function renderPaper(preserve){let ch=current,pl=paperLang(),p=el('paper'),T=k=>UI[pl][k],pat=ch._pat||patternFor(selClass,subject);
 let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelector(`input[name=q${i}]:checked`);if(s)sel[i]=s.value});ch.written.forEach((w,i)=>{if(el('w'+i))wr[i]=el('w'+i).value})}
 p.dir=pl==='ur'?'rtl':'ltr';let ur=pl==='ur';let subj=subjNamePaper(subject);
@@ -881,7 +883,7 @@ else{writtenScore=writtenChecks.reduce((a,x)=>a+x.marks,0);writtenTotal=writtenC
 let mcqScore=score,mcqTotal=current.mcqs.length;
 let totalScore=mcqScore+writtenScore,totalMarks=mcqTotal+writtenTotal;
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w,i)}</p><p><b>${T('yourAnswer')}:</b> ${v?escH(v):T('blank')}</p>${aiFeedbackHtml(writtenChecks[i],pl)}</div>`}).join('');
-if(monthlyMode&&monthlyEntry)monthlyFinish(totalScore,totalMarks);
+if(procActive())monthlyFinish(totalScore,totalMarks);
 let now=new Date();let late=(weeklyMode&&current._weekDate&&current._weekDate<now.toISOString().slice(0,10))?t('late'):t('onTime');
 let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score:totalScore,total:totalMarks,mcqScore,mcqTotal,writtenScore,writtenTotal,date:now.toLocaleString(),status:late,lang:pl,paperKey:current._paperKey||'',accountId:(getAccount()||{}).id||null,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})}).then(r=>r.json()).then(j=>{let n=document.getElementById('emailNote');if(n)n.textContent=j.email_queued?'📧 Result email par bhi jayega aur 🔔 inbox mein bhi aa gaya hai.':'📧 Login with your account so your result can be emailed to you.';checkNotifications(true)}).catch(()=>{})}catch(e){}

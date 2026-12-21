@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pacta test 2027 Admin</title><meta name="robots" content="noindex,nofollow">
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}.groupbox{border:3px solid #7f1d1d;border-radius:14px;padding:14px;margin:14px 0;background:#fff}.grouphead{background:#7f1d1d;color:#fff;border-radius:10px;padding:12px;font-size:21px;font-weight:800;text-align:center}.classtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.classtabs button{flex:1 1 30%;margin:0;background:#fff;color:#7f1d1d;border:2px solid #7f1d1d}.classtabs button.on{background:#facc15;color:#111}.pagenav{display:flex;gap:10px;margin:14px 0}.pagenav button{flex:1;margin:0}</style><script>var PAGE_ORDER=['dashboard','group5','group6','group7','group8','group9','group10','testMaker','weeklyPage','pactaPage','termPage','studentsPage','recordsPage','attendancePage','cardsPage','performancePage','paperPdfPage','messagesPage','adsPage','settingsPage'];
-var PAGE_NAMES={dashboard:'Dashboard',group5:'Class 5 Group',group6:'Class 6 Group',group7:'Class 7 Group',group8:'Class 8 Group',group9:'Class 9 Group',group10:'Class 10 Group',testMaker:'Test Maker',weeklyPage:'Weekly Test',pactaPage:'PECTAA Papers',termPage:'Term Papers',studentsPage:'Students',recordsPage:'Records',attendancePage:'Attendance',cardsPage:'ID Cards',performancePage:'Performance',paperPdfPage:'Paper PDF',messagesPage:'Messages',adsPage:'Home Ads',settingsPage:'Settings'};
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}.groupbox{border:3px solid #7f1d1d;border-radius:14px;padding:14px;margin:14px 0;background:#fff}.grouphead{background:#7f1d1d;color:#fff;border-radius:10px;padding:12px;font-size:21px;font-weight:800;text-align:center}.classtabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.classtabs button{flex:1 1 30%;margin:0;background:#fff;color:#7f1d1d;border:2px solid #7f1d1d}.classtabs button.on{background:#facc15;color:#111}.pagenav{display:flex;gap:10px;margin:14px 0}.pagenav button{flex:1;margin:0}</style><script>var PAGE_ORDER=['dashboard','group5','group6','group7','group8','group9','group10','testMaker','weeklyPage','monthlyPage','pactaPage','termPage','studentsPage','recordsPage','attendancePage','cardsPage','performancePage','paperPdfPage','messagesPage','adsPage','settingsPage'];
+var PAGE_NAMES={dashboard:'Dashboard',group5:'Class 5 Group',group6:'Class 6 Group',group7:'Class 7 Group',group8:'Class 8 Group',group9:'Class 9 Group',group10:'Class 10 Group',testMaker:'Test Maker',weeklyPage:'Weekly Test',monthlyPage:'Monthly Test',pactaPage:'PECTAA Papers',termPage:'Term Papers',studentsPage:'Students',recordsPage:'Records',attendancePage:'Attendance',cardsPage:'ID Cards',performancePage:'Performance',paperPdfPage:'Paper PDF',messagesPage:'Messages',adsPage:'Home Ads',settingsPage:'Settings'};
 var NAV_STACK=[],NAV_IDX=-1,NAV_RESTORING=false;
 function navUpdateBtns(){var b=document.getElementById('navBackBtn'),f=document.getElementById('navFwdBtn'),a=document.getElementById('navAddr');if(!b)return;b.disabled=NAV_IDX<=0;f.disabled=NAV_IDX>=NAV_STACK.length-1;if(a&&NAV_STACK[NAV_IDX])a.textContent='🔒 online-test-pacta.vercel.app/admin — '+PAGE_NAMES[NAV_STACK[NAV_IDX]]}
 function navPushAdmin(id){if(NAV_RESTORING)return;if(!NAV_STACK.length){NAV_STACK=[id];NAV_IDX=0;try{history.replaceState({navIdx:0},'','#'+id)}catch(e){}navUpdateBtns();return}if(NAV_STACK[NAV_IDX]===id){navUpdateBtns();return}NAV_STACK=NAV_STACK.slice(0,NAV_IDX+1);NAV_STACK.push(id);NAV_IDX++;try{history.pushState({navIdx:NAV_IDX},'','#'+id)}catch(e){}navUpdateBtns()}
@@ -134,6 +134,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <button type="button" data-p="studentsPage" onclick="showPage('studentsPage')">👥 Students</button>
 <button type="button" data-p="testMaker" onclick="showPage('testMaker')">🧪 Test Maker</button>
 <button type="button" data-p="weeklyPage" onclick="showPage('weeklyPage')">🗓️ Weekly Test</button>
+<button type="button" data-p="monthlyPage" onclick="showPage('monthlyPage')">📷 Monthly Test</button>
 <button type="button" data-p="pactaPage" onclick="showPage('pactaPage')">🏫 PECTAA Papers</button>
 <button type="button" data-p="termPage" onclick="showPage('termPage')">📅 Term Papers</button>
 <button type="button" data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
@@ -150,6 +151,7 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <div class="tile" onclick="showPage('studentsPage')">👥 Students<br><span id="cStudents">-</span></div>
 <div class="tile" onclick="showPage('recordsPage')">📊 Records<br><span id="cRecords">-</span></div>
 <div class="tile" onclick="showPage('weeklyPage')">🗓️ Weekly Tests<br><span id="cWeekly">-</span></div>
+<div class="tile" onclick="showPage('monthlyPage')">📷 Monthly Tests<br><span id="cMonthly">-</span></div>
 <div class="tile" onclick="showPage('testMaker')">🧪 Test Maker</div>
 <div class="tile" onclick="showPage('pactaPage')">🏫 PECTAA Papers<br><span id="cPacta">-</span></div>
 <div class="tile" onclick="showPage('termPage')">📅 Term Papers<br><span id="cTerm">-</span></div>
@@ -254,6 +256,27 @@ html,body{overflow-x:hidden}img{max-width:100%}
 <label>▶ YouTube Video Link (weekly test ki video, optional)<input id="weeklyYoutube" placeholder="https://www.youtube.com/watch?v=..."></label>
 <h3>Published Weekly Tests by Class Group (stay until Admin deletes)</h3>
 <div id="weeklyList">Loading...</div>
+</section>
+<section class="card page" id="monthlyPage"><div class="pagenav" data-for="monthlyPage"></div>
+<h2>📷 Monthly Test — Camera Wala Test</h2>
+<p><b>Har class ka monthly test yahan banao. Date aur time set karo — student usi time par test dega.</b></p>
+<p>📷 Test ke doran student ke apne mobile/computer par camera khula rahega aur usay apni chhoti tasveer nazar aayegi. <b>Video record nahi hogi, kahin nahi jayegi.</b> Agar student test chhor kar doosri app/tab khole to neeche <b>Monthly Test Report</b> mein Admin ko pata chal jayega.</p>
+<p>✉️ Test se <b>1 ghanta pehle</b> us class ke sab students ko email + website inbox mein message jayega (email sirf site wali email se jayegi; agar woh dobara connect na ho to email queue mein ruk jayegi, inbox message phir bhi jayega).</p>
+<p>🏆 Marks student ko <b>1 ghante baad</b> nazar aayenge. Admin ko marks Records mein foran nazar aayenge.</p>
+<label>Monthly Test Title<input id="mTitle" placeholder="Example: December Monthly Test"></label>
+<label>Class<select id="mClass" onchange="mSubjects()"><option value="5">Class 5</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8" selected>Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option></select></label>
+<label>Subject<select id="mSubject" onchange="mChapters()"></select></label>
+<label>Chapter<select id="mChapter"></select></label>
+<label>Test Date<input id="mDate" type="date"></label>
+<label>Test Time (Pakistan time)<input id="mTime" type="time"></label>
+<label>Test Time Kitna (minutes)<input id="mDur" type="number" value="60" min="10" max="300"></label>
+<button class="bigbtn" onclick="publishMonthly()">📷 Publish Monthly Test</button>
+<p id="mMsg" class="note"></p>
+<h3>📷 Published Monthly Tests</h3>
+<div id="monthlyList">Loading...</div>
+<h3>📋 Monthly Test Report — Kis ne test shuru kiya, kis ne app chhori, kis ne khatam kiya</h3>
+<p>⚠️ <b>leave</b> ka matlab hai student ne test chhor kar doosri app/tab kholi ya camera band kiya.</p>
+<div id="monthlyEvents">Loading...</div>
 </section>
 <section class="card page" id="pactaPage"><div class="pagenav" data-for="pactaPage"></div>
 <h2>🏫 PECTAA Papers — Punjab Schools</h2>
@@ -510,7 +533,7 @@ function showDash(){el('loginCard').classList.add('hide');el('dash').classList.r
 async function loadData(){
  let r,j;try{r=await fetch(API+'/api/test-admin/data',{headers:{'X-Test-Admin':TOKEN}});j=await r.json()}catch(e){el('sMsg').textContent='Load failed. Check internet.';return}
  if(!r.ok){TOKEN='';sessionStorage.removeItem('testAdmin');el('dash').classList.add('hide');el('loginCard').classList.remove('hide');el('aMsg').textContent='Login again: '+(j.error||'session ended');return}
- window.ALLSTUDENTS=j.students;window.ALLRECORDS=j.records;window.ALLATTENDANCE=j.attendance||[];renderAttendanceAdmin();renderCardsAdmin();renderPerformanceAdmin();
+ window.ALLSTUDENTS=j.students;window.MONTHLYEVENTS=j.monthly_events||[];window.MONTHLYREMINDERS=j.monthly_reminders||[];renderMonthlyEvents();window.ALLRECORDS=j.records;window.ALLATTENDANCE=j.attendance||[];renderAttendanceAdmin();renderCardsAdmin();renderPerformanceAdmin();
  el('students').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=j.students.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Students (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th><th></th></tr>'+list.map(s=>`<tr><td>${s.picture?'<img src="'+s.picture+'" style="width:36px;height:36px;border-radius:50%;object-fit:cover;vertical-align:middle"> ':''}${s.name}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>')+'</div>'}).join('');
  el('records').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(c=>{let list=j.records.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">📊 Class ${c} Group — Records (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.name||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td><td><button class="del" onclick="delRecord(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No record in Class '+c+' group yet.</p>')+'</div>'}).join('');renderClassGroups();
  window.RESULTEMAILS=j.result_emails||[];
@@ -624,7 +647,7 @@ async function resetDesign(){
 let QDATA=null,QOVR={};
 async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
- try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];PACTA=(QOVR.pacta_papers&&QOVR.pacta_papers.list)||[];TERM=(QOVR.term_papers&&QOVR.term_papers.list)||[];ADS=[].concat((QOVR.home_ads&&QOVR.home_ads.list)||[],Object.keys(QOVR).filter(k=>k.indexOf('home_ad_')===0).map(k=>QOVR[k]).filter(a=>a&&!a.deleted))}catch(e){}fillDesign(QOVR.site_design);renderWeeklyList();renderAds();qSubjects();fillPaperPdf();pactaSubjects();renderPactaList();termSubjects();renderTermList();
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[];PACTA=(QOVR.pacta_papers&&QOVR.pacta_papers.list)||[];TERM=(QOVR.term_papers&&QOVR.term_papers.list)||[];MONTHLY=(QOVR.monthly_list&&QOVR.monthly_list.list)||[];ADS=[].concat((QOVR.home_ads&&QOVR.home_ads.list)||[],Object.keys(QOVR).filter(k=>k.indexOf('home_ad_')===0).map(k=>QOVR[k]).filter(a=>a&&!a.deleted))}catch(e){}fillDesign(QOVR.site_design);renderWeeklyList();renderMonthlyList();mSubjects();renderAds();qSubjects();fillPaperPdf();pactaSubjects();renderPactaList();termSubjects();renderTermList();
 }
 
 let PAPERFILE={pacta:{img:'',pdf:'',pdfName:''},term:{img:'',pdf:'',pdfName:''}};
@@ -794,6 +817,48 @@ async function qWeekly(){
  WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date,youtube:yt});
  el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test published. It will stay on the site until you delete it.':'Weekly publish failed.';
  renderWeeklyList();
+}
+
+
+// ---- Monthly camera test (Admin) ----
+let MONTHLY=[];
+function mSubjects(){if(!QDATA||!QDATA[el('mClass').value])return;el('mSubject').innerHTML=Object.keys(QDATA[el('mClass').value]).map(s=>'<option>'+s+'</option>').join('');mChapters()}
+function mChapters(){if(!QDATA||!QDATA[el('mClass').value]||!QDATA[el('mClass').value][el('mSubject').value])return;let c=el('mClass').value,s=el('mSubject').value;el('mChapter').innerHTML=QDATA[c][s].map((ch,i)=>'<option value="'+i+'">'+ch.ch+'</option>').join('')}
+async function saveMonthlyList(){
+ let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'monthly_list',value:{list:MONTHLY}})});
+ return r.ok}
+async function publishMonthly(){
+ let title=el('mTitle').value.trim(),date=el('mDate').value,time=el('mTime').value;
+ if(!title||!date||!time){el('mMsg').textContent='Title, Date aur Time likho pehle.';return}
+ let cls=el('mClass').value,subj=el('mSubject').value,ci=+el('mChapter').value;
+ if(!QDATA||!QDATA[cls]||!QDATA[cls][subj]){el('mMsg').textContent='Subject/Chapter load nahi hua. Page dobara kholo.';return}
+ MONTHLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,
+  title:title,datetime:date+'T'+time+':00+05:00',durationMin:Math.max(10,parseInt(el('mDur').value)||60)});
+ el('mMsg').textContent=await saveMonthlyList()
+  ?'✔ Monthly test publish ho gaya. Student ko 1 ghanta pehle email + inbox message jayega.'
+  :'Publish nahi hua. Login check karo.';
+ renderMonthlyList();
+}
+async function delMonthly(id){if(!confirm('Delete this monthly test? Students will no longer see it.'))return;
+ MONTHLY=MONTHLY.filter(x=>x.id!==id);
+ el('mMsg').textContent=await saveMonthlyList()?'✔ Monthly test deleted.':'Delete failed.';
+ renderMonthlyList()}
+function renderMonthlyList(){
+ if(el('cMonthly'))el('cMonthly').textContent=MONTHLY.length;
+ let d=el('monthlyList');if(!d)return;
+ d.innerHTML=MONTHLY.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Date/Time</th><th>Minutes</th><th></th></tr>'
+  +MONTHLY.slice().sort((a,b)=>String(a.datetime).localeCompare(String(b.datetime))).map(x=>'<tr><td>'+adEsc(x.title)+'</td><td>'+adEsc(x.cls)+'</td><td>'+adEsc(x.subject)+'</td><td>'+adEsc(x.chapterName)+'</td><td>'+new Date(x.datetime).toLocaleString('en-GB',{timeZone:'Asia/Karachi'})+'</td><td>'+(x.durationMin||60)+'</td><td><button class="del" onclick="delMonthly('+x.id+')">Delete</button></td></tr>').join('')+'</table>'
+  :'<p>No monthly test yet. Upar form bhar kar Publish karo.</p>';
+}
+function renderMonthlyEvents(){
+ let d=el('monthlyEvents');if(!d)return;
+ let ev=window.MONTHLYEVENTS||[],rem=window.MONTHLYREMINDERS||[];
+ let queued=rem.filter(x=>!x.sent).length,sent=rem.filter(x=>x.sent).length;
+ let h='<p>✉️ Reminder emails: <b>'+sent+' sent</b>, <b>'+queued+' queued</b> (site email reconnect honay par jayengi).</p>';
+ h+=ev.length?'<table><tr><th>Student</th><th>Class</th><th>Roll</th><th>Event</th><th>Detail</th><th>Time</th></tr>'
+  +ev.map(x=>'<tr'+(x.event==='leave'?' style="background:#fef2f2"':'')+'><td>'+adEsc(x.name||'')+'</td><td>'+adEsc(x.class||'')+'</td><td>'+adEsc(x.roll||'')+'</td><td><b>'+(x.event==='start'?'▶ Start':x.event==='leave'?'⚠️ Leave':'✔ Finish')+'</b></td><td>'+adEsc(x.detail||'')+'</td><td>'+new Date(x.created_at).toLocaleString()+'</td></tr>').join('')+'</table>'
+  :'<p>Abhi kisi student ne monthly test shuru nahi kiya.</p>';
+ d.innerHTML=h;
 }
 
 // ---- Attendance / ID Cards / Performance / Paper PDF ----
